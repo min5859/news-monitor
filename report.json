@@ -2,7 +2,7 @@
   "schema_version": 2,
   "sample": true,
   "human_reviewed": false,
-  "status": "partial",
+  "status": "ok",
   "target": {
     "name": "회장님",
     "organization": "효성"
@@ -13,20 +13,18 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-11-30T09:02:38.862626+00:00",
-  "collection_checked_at": "2026-11-30T09:00:31.450489+00:00",
-  "window_start": "2026-10-31T15:00:00+00:00",
-  "window_end": "2026-11-30T09:00:31.450489+00:00",
+  "generated_at": "2026-11-30T22:02:35.559628+00:00",
+  "collection_checked_at": "2026-11-30T22:00:21.458814+00:00",
+  "window_start": "2026-11-01T15:00:00+00:00",
+  "window_end": "2026-11-30T22:00:21.458814+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
   "selection": "latest_published_target_in_headline",
-  "article_count": 64,
+  "article_count": 63,
   "publisher_count": 21,
   "publisher_goal": 5,
-  "warnings": [
-    "upstream_limit_reached"
-  ],
+  "warnings": [],
   "source_attribution": {
     "name": "Tavily 뉴스 검색 · 언론사 사이트맵·RSS · 원문 언론사",
     "url": "https://tavily.com/"
@@ -35,31 +33,31 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
-    "model_calls": 4,
-    "cache_hits": 60,
+    "model_calls": 1,
+    "cache_hits": 62,
     "failed_articles": 0
   },
   "statistics": {
     "counts": {
-      "positive": 36,
-      "negative": 8,
-      "neutral": 13,
-      "mixed": 4
+      "positive": 37,
+      "negative": 6,
+      "neutral": 12,
+      "mixed": 5
     },
-    "denominator": 61,
+    "denominator": 60,
     "percentages": {
-      "positive": 59.0,
-      "negative": 13.1,
-      "neutral": 21.3,
-      "mixed": 6.6
+      "positive": 61.7,
+      "negative": 10.0,
+      "neutral": 20.0,
+      "mixed": 8.3
     },
     "abstained": 3,
     "unrelated": 0,
     "positive_negative_only": {
-      "denominator": 44,
+      "denominator": 43,
       "percentages": {
-        "positive": 81.8,
-        "negative": 18.2
+        "positive": 86.0,
+        "negative": 14.0
       }
     }
   },
@@ -87,32 +85,6 @@
         "percentages": {
           "positive": 100.0,
           "negative": 0.0
-        }
-      }
-    },
-    {
-      "publisher": "bizjoongang.co.kr",
-      "article_count": 1,
-      "counts": {
-        "positive": 0,
-        "negative": 1,
-        "neutral": 0,
-        "mixed": 0
-      },
-      "denominator": 1,
-      "percentages": {
-        "positive": 0.0,
-        "negative": 100.0,
-        "neutral": 0.0,
-        "mixed": 0.0
-      },
-      "abstained": 0,
-      "unrelated": 0,
-      "positive_negative_only": {
-        "denominator": 1,
-        "percentages": {
-          "positive": 0.0,
-          "negative": 100.0
         }
       }
     },
@@ -274,40 +246,40 @@
     },
     {
       "publisher": "google.com",
-      "article_count": 33,
+      "article_count": 32,
       "counts": {
         "positive": 15,
-        "negative": 5,
+        "negative": 4,
         "neutral": 8,
         "mixed": 3
       },
-      "denominator": 31,
+      "denominator": 30,
       "percentages": {
-        "positive": 48.4,
-        "negative": 16.1,
-        "neutral": 25.8,
-        "mixed": 9.7
+        "positive": 50.0,
+        "negative": 13.3,
+        "neutral": 26.7,
+        "mixed": 10.0
       },
       "abstained": 2,
       "unrelated": 0,
       "positive_negative_only": {
-        "denominator": 20,
+        "denominator": 19,
         "percentages": {
-          "positive": 75.0,
-          "negative": 25.0
+          "positive": 78.9,
+          "negative": 21.1
         }
       }
     },
     {
       "publisher": "huffingtonpost.kr",
-      "article_count": 1,
+      "article_count": 2,
       "counts": {
         "positive": 0,
         "negative": 0,
         "neutral": 0,
-        "mixed": 1
+        "mixed": 2
       },
-      "denominator": 1,
+      "denominator": 2,
       "percentages": {
         "positive": 0.0,
         "negative": 0.0,
@@ -404,18 +376,18 @@
     },
     {
       "publisher": "mk.co.kr",
-      "article_count": 2,
+      "article_count": 1,
       "counts": {
         "positive": 1,
         "negative": 0,
-        "neutral": 1,
+        "neutral": 0,
         "mixed": 0
       },
-      "denominator": 2,
+      "denominator": 1,
       "percentages": {
-        "positive": 50.0,
+        "positive": 100.0,
         "negative": 0.0,
-        "neutral": 50.0,
+        "neutral": 0.0,
         "mixed": 0.0
       },
       "abstained": 0,
@@ -503,6 +475,32 @@
         "percentages": {
           "positive": null,
           "negative": null
+        }
+      }
+    },
+    {
+      "publisher": "newstopkorea.com",
+      "article_count": 1,
+      "counts": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "denominator": 1,
+      "percentages": {
+        "positive": 100.0,
+        "negative": 0.0,
+        "neutral": 0.0,
+        "mixed": 0.0
+      },
+      "abstained": 0,
+      "unrelated": 0,
+      "positive_negative_only": {
+        "denominator": 1,
+        "percentages": {
+          "positive": 100.0,
+          "negative": 0.0
         }
       }
     },
@@ -618,13 +616,13 @@
       "url": "https://www.smartbizn.com/news/articleView.html?idxno=161064",
       "publisher": "smartbizn.com",
       "language": "ko",
-      "indexed_at": "2026-11-30T09:00:31.450489+00:00",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
         "reused": false
       },
       "classification": {
@@ -637,18 +635,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "a1e72f094f3383fd9b1d",
+      "title": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49406",
+      "publisher": "newstopkorea.com",
+      "language": "ko",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
+      "published_at": "2026-11-30",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-11-30T22:00:21.458814+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치",
+        "reason": "제목만 보면 회장님이 이끄는 효성이 독립경영을 본궤도에 올리고 핵심 인력을 전진 배치한다는 긍정적 경영 행보를 전달함. 본문은 확인하지 않았음.",
+        "relevance": "related",
+        "sentiment": "positive"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "1d2cda244eac72a3d106",
       "title": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사",
       "url": "https://www.newsis.com/view/NISX20261130_0003889222",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-11-30T09:00:31.450489+00:00",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
         "reused": false
       },
       "classification": {
@@ -666,13 +688,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260093",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-11-30T09:00:31.450489+00:00",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
         "reused": false
       },
       "classification": {
@@ -697,7 +719,7 @@
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
         "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
@@ -721,7 +743,7 @@
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
         "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님식 '성과주의' 통했다",
@@ -997,30 +1019,6 @@
       "evidence_omitted_for_display": false
     },
     {
-      "id": "b09324357da19b75223c",
-      "title": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음' : 네이버 블로그",
-      "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
-      "publisher": "naver.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-16",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음'",
-        "reason": "제목만 보면 회장님 리더십이 흔들리는지를 묻는 형식으로, 효성중공업 노사 성과급 갈등을 그의 리더십과 연결해 부정적으로 다룹니다. 다만 의문형이라 단정은 아니며 본문은 확인하지 않았습니다.",
-        "relevance": "related",
-        "sentiment": "negative"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
       "id": "8bdada0533688aeb48c9",
       "title": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음'",
       "url": "https://www.google.com/url?opi=89978449&q=CAESkgEBxCJF13Y-hPjS9cJrMi19xzMI-ki4Bbp3u3bO5_t3t3OXICuMmpjd2tmjjUnI9M-Ri08UscrjMPxkSaBwQYLByof0WIITjDzCZiN9LrbbfyhmZxQnv9sXcjbFdzXRMz2beoPfFYHrZ_U9aDm8ibVaRTW6Wqki7KMCsGJWItY8thb2dF-AGmm0tebKEjKrv_IuXQ&sa=U&uoh=3&usg=AOvVaw3SsklpDPc1Lhz9gWsNaV9b&ved=2ahUKEwiTzbyu6KyYAxVX1vACHcwPNnAQxfQBegQIChAC",
@@ -1261,18 +1259,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "b09324357da19b75223c",
+      "title": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음' : 네이버 블로그",
+      "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
+      "publisher": "naver.com",
+      "language": "ko",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
+      "published_at": "2026-11-10",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음'",
+        "reason": "제목만 보면 회장님 리더십이 흔들리는지를 묻는 형식으로, 효성중공업 노사 성과급 갈등을 그의 리더십과 연결해 부정적으로 다룹니다. 다만 의문형이라 단정은 아니며 본문은 확인하지 않았습니다.",
+        "relevance": "related",
+        "sentiment": "negative"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "7e18fbc5bcd9ca79952c",
       "title": "회장님의 미래 투자 결실···효성, 실적 개선·신사업 확장",
       "url": "https://www.newsway.co.kr/news/view?ud=2026110609461459627",
       "publisher": "newsway.co.kr",
       "language": "ko",
-      "indexed_at": "2026-11-30T09:00:31.450489+00:00",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
       "published_at": "2026-11-09",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-21T03:00:27.141078+00:00",
-        "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
         "reused": false
       },
       "classification": {
@@ -1314,13 +1336,13 @@
       "url": "https://www.imaeil.com/page/view/2026110911462643961",
       "publisher": "imaeil.com",
       "language": "ko",
-      "indexed_at": "2026-11-30T09:00:31.450489+00:00",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
       "published_at": "2026-11-09",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-09T09:00:27.132727+00:00",
-        "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
         "reused": false
       },
       "classification": {
@@ -1513,7 +1535,7 @@
       "observation": {
         "first_seen_at": "2026-11-28T03:00:21.452846+00:00",
         "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님, 선친 故 조석래 명예회장 '한미우호상' 대리 수상",
@@ -1537,7 +1559,7 @@
       "observation": {
         "first_seen_at": "2026-11-27T22:00:27.127482+00:00",
         "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님 대리 수상",
@@ -1890,14 +1912,14 @@
       "url": "https://www.newsis.com/view/NISX20261103_0003851949",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-11-29T03:00:24.437124+00:00",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
       "published_at": "2026-11-03",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-03T03:00:27.479358+00:00",
-        "last_seen_at": "2026-11-29T03:00:24.437124+00:00",
-        "reused": true
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "회장님號 효성, 최대 실적 전망",
@@ -1928,6 +1950,30 @@
         "reason": "제목만 보면 효성 회장님이 세계 최고의 친환경 소재·전력기기 기업을 만들겠다는 긍정적 보도 내용이다. 본문은 확인하지 않았다.",
         "relevance": "related",
         "sentiment": "positive"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
+      "id": "77f3da2f6178d3548771",
+      "title": "효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제",
+      "url": "https://www.huffingtonpost.kr/article/261809",
+      "publisher": "huffingtonpost.kr",
+      "language": "ko",
+      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
+      "published_at": "2026-11-03",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-11-30T22:00:21.458814+00:00",
+        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제",
+        "reason": "제목만 보면 회장님이 창원 신공장으로 생산능력을 키웠다는 긍정적 내용과 사상 첫 파업이라는 갈등 수습 과제가 함께 나타나 혼재된 논조로 판단함.",
+        "relevance": "related",
+        "sentiment": "mixed"
       },
       "analysis_failed": false,
       "evidence_omitted_for_display": false
@@ -2017,7 +2063,7 @@
       "observation": {
         "first_seen_at": "2026-11-27T22:00:27.127482+00:00",
         "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님, 선제 투자로 100년 초석 깔았다",
@@ -2075,78 +2121,6 @@
       },
       "analysis_failed": false,
       "evidence_omitted_for_display": false
-    },
-    {
-      "id": "002775fc01b475778119",
-      "title": "효성 회장님 일가 부동산 임대회사, 작년 영업익 223억⋯내부거래 비중 94%",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESegHEIkXXZYiimIWwi8ic-4DNeewanqdoP48y5VenYlMT6QUnbUW1qSuRc3crcnpSQUilfgofV5JvWn2GCyg9_lJc15HE6h-mnMX3G3fmjySk0Re03i7K6FrIa4rpbA9mkhWFMxdpEqII2LxenIYNvdyS53k75-jhI8i0&sa=U&uoh=3&usg=AOvVaw21kvMYYjLJTYXGhl1XAJd3&ved=2ahUKEwivgbP1l6yYAxXUEFkFHbZAFlgQxfQBegQIBRAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T03:00:24.437124+00:00",
-      "published_at": "2026-11-01",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-28T22:00:11.453791+00:00",
-        "last_seen_at": "2026-11-29T03:00:24.437124+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "내부거래 비중 94%",
-        "reason": "제목만 보면 회장님 일가의 부동산 임대회사가 내부거래 비중 94%라는 점을 부각해 부정적 시각으로 전달한다. 다만 영업익 수치는 중립적 사실이고, 회장님 본인에 대한 직접적 혐의는 제목에 없다.",
-        "relevance": "related",
-        "sentiment": "negative"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "8c3e4780758ba54f85eb",
-      "title": "효성重, ‘3년 적자’ 부동산펀드에 1천억 대여...회장님 책임경영 도마",
-      "url": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55168",
-      "publisher": "bizjoongang.co.kr",
-      "language": "ko",
-      "indexed_at": "2026-11-29T09:00:19.367894+00:00",
-      "published_at": "2026-11-01",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-29T09:00:19.367894+00:00",
-        "last_seen_at": "2026-11-29T09:00:19.367894+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 책임경영 도마",
-        "reason": "제목만 보면 효성重이 적자 부동산펀드에 1천억 원을 대여했고, 이에 대해 회장님의 책임경영이 비판받는 것으로 전달하고 있어 대상 인물에게 부정적인 보도 논조입니다.",
-        "relevance": "related",
-        "sentiment": "negative"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "40561682a8ac47e411e1",
-      "title": "효성 창립 60주년...회장님 \"치열함으로 새로운 100년 열어야\"",
-      "url": "https://stock.mk.co.kr/news/view/1184222",
-      "publisher": "mk.co.kr",
-      "language": "ko",
-      "indexed_at": "2026-11-08T09:00:11.453267+00:00",
-      "published_at": "2026-11-01",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-03T09:00:11.460545+00:00",
-        "last_seen_at": "2026-11-08T09:00:11.453267+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 \"치열함으로 새로운 100년 열어야\"",
-        "reason": "제목은 효성 창립 60주년을 맞아 회장님이 한 발언을 그대로 전하는 보도이며, 제목만으로는 인물에 대한 뚜렷한 긍정·부정 평가가 드러나지 않는다.",
-        "relevance": "related",
-        "sentiment": "neutral"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
     }
   ],
   "insights": {
@@ -2165,26 +2139,12 @@
       "other": "기타"
     },
     "default_period_days": 30,
-    "as_of_day": "2026-11-30",
-    "available_start": "2026-11-01",
+    "as_of_day": "2026-12-01",
+    "available_start": "2026-11-02",
     "groups": [
       {
-        "label": "효성 일가 부동산 임대회사 실적",
-        "summary": "일가 부동산 임대회사의 영업익과 내부거래 비중을 다룬 기사이다.",
-        "topic": "governance",
-        "article_ids": [
-          "002775fc01b475778119"
-        ],
-        "evidence": [
-          {
-            "article_id": "002775fc01b475778119",
-            "quote": "효성 회장님 일가 부동산 임대회사, 작년 영업익 223억⋯내부거래 비중 94%"
-          }
-        ]
-      },
-      {
-        "label": "갤럭시아에스엠 지분 증여 보도",
-        "summary": "갤럭시아에스엠 지분 11.35%를 차녀에게 넘겼다는 단독 보도이다.",
+        "label": "갤럭시아에스엠 지분 증여 단독 보도",
+        "summary": "갤럭시아에스엠 지분 11.35%를 미국 국적 차녀에게 넘겼다는 단독 보도이다.",
         "topic": "governance",
         "article_ids": [
           "05897c91f50011a5c537"
@@ -2197,14 +2157,12 @@
         ]
       },
       {
-        "label": "효성 창립 60주년 메시지",
-        "summary": "창립 60주년을 맞아 회장이 새로운 100년을 위한 실행력과 조직 자세를 강조했다는 내용이다.",
+        "label": "창립 60주년 회장 메시지",
+        "summary": "창립 60주년을 맞아 회장이 조직의 실행력을 강조했다는 보도들이다.",
         "topic": "management",
         "article_ids": [
           "09bcdf732e3742e6023f",
-          "38e70b9e7aee10873eaa",
-          "40561682a8ac47e411e1",
-          "eb259b056f5e55a3bc09"
+          "38e70b9e7aee10873eaa"
         ],
         "evidence": [
           {
@@ -2214,20 +2172,12 @@
           {
             "article_id": "38e70b9e7aee10873eaa",
             "quote": "효성 회장님, 창립 60주년 맞아 “악착같고 치밀한 조직 돼야”"
-          },
-          {
-            "article_id": "40561682a8ac47e411e1",
-            "quote": "효성 창립 60주년...회장님 \"치열함으로 새로운 100년 열어야\""
-          },
-          {
-            "article_id": "eb259b056f5e55a3bc09",
-            "quote": "효성 창립 60주년...회장님, 선제 투자로 100년 초석 깔았다"
           }
         ]
       },
       {
-        "label": "故 조석래 명예회장 한미우호상 수상",
-        "summary": "故 조석래 효성 명예회장이 한미우호상을 수상했고 회장이 대리 수상했다는 보도이다.",
+        "label": "조석래 명예회장 한미우호상 수상",
+        "summary": "고 조석래 효성 명예회장이 한미우호상을 받았고 회장이 대리 수상했다는 보도들이다.",
         "topic": "external",
         "article_ids": [
           "0d90779241e03127fa01",
@@ -2340,8 +2290,8 @@
         ]
       },
       {
-        "label": "투트랙 독립경영과 지배구조 개편",
-        "summary": "투트랙 독립경영이 안착했고 지배구조 개편도 합격점이라는 평가 기사이다.",
+        "label": "투트랙 독립경영·지배구조 개편",
+        "summary": "'투트랙 독립경영' 안착과 지배구조 개편을 평가한 보도들이다.",
         "topic": "governance",
         "article_ids": [
           "17b52b0b1b71bd58df5b",
@@ -2360,7 +2310,7 @@
       },
       {
         "label": "효성 60년 친환경 소재·전력기기 비전",
-        "summary": "세계 최고 친환경 소재·전력기기 기업을 만들겠다는 기획 기사이다.",
+        "summary": "세계 최고 친환경 소재·전력기기 기업을 만든다는 기획 보도이다.",
         "topic": "management",
         "article_ids": [
           "1a1531577d0bfce69ef9"
@@ -2374,11 +2324,12 @@
       },
       {
         "label": "효성그룹 임원 인사",
-        "summary": "효성그룹이 사장 4명 승진을 포함한 37명 규모의 임원 인사를 단행했다는 내용이다.",
+        "summary": "효성그룹이 사장 4명을 포함한 37명 규모의 임원 인사를 단행했다는 보도들이다.",
         "topic": "management",
         "article_ids": [
           "1d2cda244eac72a3d106",
           "3db0e2a4da6deba193b6",
+          "a1e72f094f3383fd9b1d",
           "cb0316a4b332dadf9fa6",
           "cdf42594b104de6bd633",
           "fced0f0d8aaf6e8a4973"
@@ -2391,6 +2342,10 @@
           {
             "article_id": "3db0e2a4da6deba193b6",
             "quote": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사"
+          },
+          {
+            "article_id": "a1e72f094f3383fd9b1d",
+            "quote": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치"
           },
           {
             "article_id": "cb0316a4b332dadf9fa6",
@@ -2407,8 +2362,8 @@
         ]
       },
       {
-        "label": "HVDC 사업 전망",
-        "summary": "효성의 HVDC가 10년 먹거리로 조명되었다는 기사이다.",
+        "label": "효성 HVDC 사업",
+        "summary": "효성의 HVDC 사업을 10년 먹거리로 보는 보도이다.",
         "topic": "management",
         "article_ids": [
           "26a6f54714346387639a"
@@ -2421,13 +2376,12 @@
         ]
       },
       {
-        "label": "효성중공업 파업과 창원 신공장",
-        "summary": "효성중공업 파업이 창원 신공장에 미칠 영향을 두고 회사와 노조 입장이 엇갈린다는 보도이다.",
+        "label": "효성중공업 첫 파업 해결 과제",
+        "summary": "효성중공업 사상 첫 파업과 창원 신공장 이후의 갈등 수습 과제를 다룬 보도들이다.",
         "topic": "management",
         "article_ids": [
           "26d6ccddb17751e45820",
-          "6f43e362df3774c964d7",
-          "b1b6ccefbe3c3246a076"
+          "77f3da2f6178d3548771"
         ],
         "evidence": [
           {
@@ -2435,18 +2389,14 @@
             "quote": "효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제"
           },
           {
-            "article_id": "6f43e362df3774c964d7",
-            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
-          },
-          {
-            "article_id": "b1b6ccefbe3c3246a076",
-            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
+            "article_id": "77f3da2f6178d3548771",
+            "quote": "효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제"
           }
         ]
       },
       {
-        "label": "효성 60년 중공업 착시 진단",
-        "summary": "중공업 착시에 안주해 화학·건설 부실이 장기화됐다는 진단 기사이다.",
+        "label": "효성 60년 중공업 안주·화학·건설 부실",
+        "summary": "효성 60년 기획에서 중공업에 안주하고 화학·건설 부실이 장기화됐다는 보도들이다.",
         "topic": "management",
         "article_ids": [
           "2c365781e460ffb1f1c8",
@@ -2464,8 +2414,8 @@
         ]
       },
       {
-        "label": "효성중공업 인사 전망",
-        "summary": "효성중공업 임원 임기 만료와 재선임 전망을 다룬 기사이다.",
+        "label": "효성중공업 임기 만료 및 재선임 전망",
+        "summary": "효성중공업 인사 전망에서 내년 3월 임기 만료와 재선임이 언급된 보도이다.",
         "topic": "governance",
         "article_ids": [
           "2c5448c1a44e4f55e5f8"
@@ -2479,7 +2429,7 @@
       },
       {
         "label": "효성중공업 노사 성과급 갈등",
-        "summary": "효성중공업 노사 사이에 성과급을 둘러싼 갈등이 있다는 보도이다.",
+        "summary": "효성중공업 노사 사이에 성과급을 둘러싼 갈등이 보도됐다.",
         "topic": "management",
         "article_ids": [
           "2ea238dad309b1dd7ddd",
@@ -2502,8 +2452,8 @@
         ]
       },
       {
-        "label": "효성 최대 실적 전망",
-        "summary": "창립 60주년을 맞은 효성이 전력기기 중심으로 최대 실적이 전망된다는 보도이다.",
+        "label": "창립 60주년 최대 실적 전망",
+        "summary": "창립 60주년 효성이 전력기기 중심으로 최대 실적을 전망한다는 보도들이다.",
         "topic": "management",
         "article_ids": [
           "51eaf892ab9f1cc46afa",
@@ -2522,7 +2472,7 @@
       },
       {
         "label": "효성중공업 성과 배분 과제",
-        "summary": "효성중공업 AI 전력기기 호황 속 성과 배분이 과제로 제기된다는 기사이다.",
+        "summary": "효성중공업 AI 전력기기 호황 속에 성과 배분이 과제로 언급된 보도이다.",
         "topic": "management",
         "article_ids": [
           "6af547a9beaa47d35085"
@@ -2535,8 +2485,8 @@
         ]
       },
       {
-        "label": "효성중공업 SST 전담 TF 신설",
-        "summary": "효성중공업이 고체 변압기(SST) 전담 TF를 신설했다는 내용이다.",
+        "label": "효성중공업 고체 변압기 전담 TF",
+        "summary": "효성중공업이 AI 데이터센터 전력 공략을 위해 고체 변압기(SST) 전담 TF를 신설했다는 보도들이다.",
         "topic": "management",
         "article_ids": [
           "6dd8818d4f1c4b950ca1",
@@ -2554,8 +2504,27 @@
         ]
       },
       {
+        "label": "효성중공업 전면 파업과 창원 신공장",
+        "summary": "전면 파업이 창원 신공장에 영향을 줄지를 두고 회사와 노조가 맞선다는 보도들이다.",
+        "topic": "management",
+        "article_ids": [
+          "6f43e362df3774c964d7",
+          "b1b6ccefbe3c3246a076"
+        ],
+        "evidence": [
+          {
+            "article_id": "6f43e362df3774c964d7",
+            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
+          },
+          {
+            "article_id": "b1b6ccefbe3c3246a076",
+            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
+          }
+        ]
+      },
+      {
         "label": "HS효성첨단소재 지분 인수",
-        "summary": "HS효성첨단소재가 회장 측 지분을 인수하면서 자본이 감소했다는 보도이다.",
+        "summary": "HS효성첨단소재가 회장 측 지분을 인수하며 자본이 감소했다는 보도이다.",
         "topic": "governance",
         "article_ids": [
           "74fc8f88cf9e3eccec77"
@@ -2568,8 +2537,8 @@
         ]
       },
       {
-        "label": "미래 투자 결실과 실적 개선",
-        "summary": "효성의 미래 투자가 실적 개선과 신사업 확장으로 이어졌다는 보도이다.",
+        "label": "효성 실적 개선·신사업 확장",
+        "summary": "효성의 미래 투자 결실로 실적 개선과 신사업 확장을 다룬 보도들이다.",
         "topic": "management",
         "article_ids": [
           "7e18fbc5bcd9ca79952c",
@@ -2587,8 +2556,8 @@
         ]
       },
       {
-        "label": "수소·AI 기반 100년 효성 구상",
-        "summary": "수소와 AI로 100년 효성을 밝히겠다는 기획 기사이다.",
+        "label": "효성 수소·AI 전략",
+        "summary": "수소와 AI로 100년 효성을 밝힌다는 기획 보도이다.",
         "topic": "management",
         "article_ids": [
           "849b1fd04b56d6b90e6a"
@@ -2602,7 +2571,7 @@
       },
       {
         "label": "배리어프리영화 10년째 지원",
-        "summary": "효성이 배리어프리영화를 10년째 지원하고 임직원이 음성해설을 녹음한다는 내용이다.",
+        "summary": "효성이 배리어프리영화를 10년째 지원하고 임직원이 음성해설을 녹음한다는 보도들이다.",
         "topic": "external",
         "article_ids": [
           "8bfd396ecbf54f54f0c3",
@@ -2620,27 +2589,8 @@
         ]
       },
       {
-        "label": "효성중공업 부동산펀드 대여 논란",
-        "summary": "효성중공업이 3년 적자 부동산펀드에 1천억 대여를 했고 책임경영이 도마에 올랐다는 내용이다.",
-        "topic": "governance",
-        "article_ids": [
-          "8c3e4780758ba54f85eb",
-          "de14bb5a732b0f8fc11b"
-        ],
-        "evidence": [
-          {
-            "article_id": "8c3e4780758ba54f85eb",
-            "quote": "효성重, ‘3년 적자’ 부동산펀드에 1천억 대여...회장님 책임경영 도마"
-          },
-          {
-            "article_id": "de14bb5a732b0f8fc11b",
-            "quote": "효성重, ‘3년 적자’ 부동산펀드에 1천억 대여...회장님 책임경영 도마"
-          }
-        ]
-      },
-      {
-        "label": "고객의 목소리와 AI 전환",
-        "summary": "60년 기술에 고객의 목소리를 얹어 AI 전환을 추진한다는 기획 기사이다.",
+        "label": "고객의 목소리·AI 전환",
+        "summary": "60년 기술에 고객의 목소리를 얹어 AI 전환 중심에 선다는 기획 보도이다.",
         "topic": "management",
         "article_ids": [
           "ac69028b5d8cf038a018"
@@ -2653,8 +2603,8 @@
         ]
       },
       {
-        "label": "효성 ESG 경영 강화",
-        "summary": "효성이 ESG 경영을 강화하며 친환경 사업을 확대한다는 기사이다.",
+        "label": "효성 ESG 경영",
+        "summary": "효성의 ESG 경영 강화와 친환경 사업 확대를 다룬 보도이다.",
         "topic": "management",
         "article_ids": [
           "bd45d6d9d14ca4ae0780"
@@ -2668,7 +2618,7 @@
       },
       {
         "label": "효성 형제 실적 동반 호조",
-        "summary": "3분기 만에 작년 영업익을 넘어섰다는 효성 형제 관련 보도이다.",
+        "summary": "3분기 만에 작년 영업이익을 넘어섰다는 보도이다.",
         "topic": "management",
         "article_ids": [
           "bf80a5b9103fd960c5eb"
@@ -2682,7 +2632,7 @@
       },
       {
         "label": "리젠 바이오 스판덱스 유럽 공략",
-        "summary": "사탕수수 기반 스판덱스 '리젠 바이오'로 유럽을 공략하고 베트남 일관 생산을 본격화한다는 내용이다.",
+        "summary": "사탕수수 스판덱스 '리젠 바이오'로 유럽을 공략하고 베트남 일관 생산을 본격화한다는 보도이다.",
         "topic": "management",
         "article_ids": [
           "dac4b99b258f1788aec8"
@@ -2696,7 +2646,7 @@
       },
       {
         "label": "효성벤처스 2호 펀드 투자",
-        "summary": "효성벤처스 2호 펀드가 솔닥과 앳홈에 투자했다는 내용이다.",
+        "summary": "효성벤처스 2호 펀드가 솔닥과 앳홈에 투자했다는 보도이다.",
         "topic": "management",
         "article_ids": [
           "db707d8baf20407ce0a0"
@@ -2709,8 +2659,36 @@
         ]
       },
       {
+        "label": "효성중공업 부동산펀드 대여",
+        "summary": "효성중공업이 3년 적자 부동산펀드에 1천억을 대여해 책임경영이 도마에 올랐다는 보도이다.",
+        "topic": "governance",
+        "article_ids": [
+          "de14bb5a732b0f8fc11b"
+        ],
+        "evidence": [
+          {
+            "article_id": "de14bb5a732b0f8fc11b",
+            "quote": "효성重, ‘3년 적자’ 부동산펀드에 1천억 대여...회장님 책임경영 도마"
+          }
+        ]
+      },
+      {
+        "label": "효성 창립 60주년 선제 투자",
+        "summary": "효성 창립 60주년에 선제 투자로 100년 초석을 깔았다는 보도이다.",
+        "topic": "management",
+        "article_ids": [
+          "eb259b056f5e55a3bc09"
+        ],
+        "evidence": [
+          {
+            "article_id": "eb259b056f5e55a3bc09",
+            "quote": "효성 창립 60주년...회장님, 선제 투자로 100년 초석 깔았다"
+          }
+        ]
+      },
+      {
         "label": "효성굿스프링스 원전용 펌프 ASME 인증",
-        "summary": "효성굿스프링스 원전용 펌프 전 제품이 ASME 인증을 받았다는 내용이다.",
+        "summary": "효성굿스프링스의 원전용 펌프 전 제품이 ASME 인증을 받았다는 보도이다.",
         "topic": "management",
         "article_ids": [
           "f566e06ac71d6ee068d1"
@@ -2726,70 +2704,64 @@
     "periods": [
       {
         "days": 1,
-        "start": "2026-11-30",
-        "end": "2026-11-30",
+        "start": "2026-12-01",
+        "end": "2026-12-01",
         "coverage_complete": true,
-        "article_ids": [
-          "cb0316a4b332dadf9fa6",
-          "1d2cda244eac72a3d106",
-          "cdf42594b104de6bd633",
-          "fced0f0d8aaf6e8a4973",
-          "3db0e2a4da6deba193b6"
-        ],
+        "article_ids": [],
         "statistics": {
           "counts": {
-            "positive": 5,
+            "positive": 0,
             "negative": 0,
             "neutral": 0,
             "mixed": 0
           },
-          "denominator": 5,
+          "denominator": 0,
           "percentages": {
-            "positive": 100.0,
-            "negative": 0.0,
-            "neutral": 0.0,
-            "mixed": 0.0
+            "positive": null,
+            "negative": null,
+            "neutral": null,
+            "mixed": null
           },
           "abstained": 0,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 5,
+            "denominator": 0,
             "percentages": {
-              "positive": 100.0,
-              "negative": 0.0
+              "positive": null,
+              "negative": null
             }
           }
         },
-        "publisher_count": 4,
-        "issue_count": 1,
-        "newly_seen_count": 5,
+        "publisher_count": 0,
+        "issue_count": 0,
+        "newly_seen_count": 0,
         "retained_count": 0,
         "daily": [
           {
-            "date": "2026-11-30",
+            "date": "2026-12-01",
             "covered": true,
-            "article_count": 5,
+            "article_count": 0,
             "statistics": {
               "counts": {
-                "positive": 5,
+                "positive": 0,
                 "negative": 0,
                 "neutral": 0,
                 "mixed": 0
               },
-              "denominator": 5,
+              "denominator": 0,
               "percentages": {
-                "positive": 100.0,
-                "negative": 0.0,
-                "neutral": 0.0,
-                "mixed": 0.0
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
               },
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 5,
+                "denominator": 0,
                 "percentages": {
-                  "positive": 100.0,
-                  "negative": 0.0
+                  "positive": null,
+                  "negative": null
                 }
               }
             }
@@ -2798,19 +2770,19 @@
       },
       {
         "days": 7,
-        "start": "2026-11-24",
-        "end": "2026-11-30",
+        "start": "2026-11-25",
+        "end": "2026-12-01",
         "coverage_complete": true,
         "article_ids": [
           "cb0316a4b332dadf9fa6",
+          "a1e72f094f3383fd9b1d",
           "1d2cda244eac72a3d106",
           "cdf42594b104de6bd633",
           "fced0f0d8aaf6e8a4973",
           "3db0e2a4da6deba193b6",
           "26a6f54714346387639a",
           "6dd8818d4f1c4b950ca1",
-          "f566e06ac71d6ee068d1",
-          "bef383b7fbde71eb50de"
+          "f566e06ac71d6ee068d1"
         ],
         "statistics": {
           "counts": {
@@ -2836,40 +2808,11 @@
             }
           }
         },
-        "publisher_count": 5,
+        "publisher_count": 6,
         "issue_count": 4,
-        "newly_seen_count": 5,
-        "retained_count": 4,
+        "newly_seen_count": 1,
+        "retained_count": 5,
         "daily": [
-          {
-            "date": "2026-11-24",
-            "covered": true,
-            "article_count": 1,
-            "statistics": {
-              "counts": {
-                "positive": 1,
-                "negative": 0,
-                "neutral": 0,
-                "mixed": 0
-              },
-              "denominator": 1,
-              "percentages": {
-                "positive": 100.0,
-                "negative": 0.0,
-                "neutral": 0.0,
-                "mixed": 0.0
-              },
-              "abstained": 0,
-              "unrelated": 0,
-              "positive_negative_only": {
-                "denominator": 1,
-                "percentages": {
-                  "positive": 100.0,
-                  "negative": 0.0
-                }
-              }
-            }
-          },
           {
             "date": "2026-11-25",
             "covered": true,
@@ -3018,15 +2961,15 @@
           {
             "date": "2026-11-30",
             "covered": true,
-            "article_count": 5,
+            "article_count": 6,
             "statistics": {
               "counts": {
-                "positive": 5,
+                "positive": 6,
                 "negative": 0,
                 "neutral": 0,
                 "mixed": 0
               },
-              "denominator": 5,
+              "denominator": 6,
               "percentages": {
                 "positive": 100.0,
                 "negative": 0.0,
@@ -3036,10 +2979,39 @@
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 5,
+                "denominator": 6,
                 "percentages": {
                   "positive": 100.0,
                   "negative": 0.0
+                }
+              }
+            }
+          },
+          {
+            "date": "2026-12-01",
+            "covered": true,
+            "article_count": 0,
+            "statistics": {
+              "counts": {
+                "positive": 0,
+                "negative": 0,
+                "neutral": 0,
+                "mixed": 0
+              },
+              "denominator": 0,
+              "percentages": {
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
+              },
+              "abstained": 0,
+              "unrelated": 0,
+              "positive_negative_only": {
+                "denominator": 0,
+                "percentages": {
+                  "positive": null,
+                  "negative": null
                 }
               }
             }
@@ -3048,11 +3020,12 @@
       },
       {
         "days": 30,
-        "start": "2026-11-01",
-        "end": "2026-11-30",
+        "start": "2026-11-02",
+        "end": "2026-12-01",
         "coverage_complete": true,
         "article_ids": [
           "cb0316a4b332dadf9fa6",
+          "a1e72f094f3383fd9b1d",
           "1d2cda244eac72a3d106",
           "cdf42594b104de6bd633",
           "fced0f0d8aaf6e8a4973",
@@ -3068,7 +3041,6 @@
           "2c5448c1a44e4f55e5f8",
           "bd45d6d9d14ca4ae0780",
           "8c49cce79ddcae8fe063",
-          "b09324357da19b75223c",
           "8bdada0533688aeb48c9",
           "b1b6ccefbe3c3246a076",
           "2ea238dad309b1dd7ddd",
@@ -3079,6 +3051,7 @@
           "1d4623cc91b8823b1b7f",
           "f90684dbb3bb91c265ef",
           "1ec9f65cddb9a9cd20f7",
+          "b09324357da19b75223c",
           "7e18fbc5bcd9ca79952c",
           "a11c8dffba83ba197723",
           "7e7a075c24c048513d1d",
@@ -3107,74 +3080,43 @@
           "d57d412322bfaad156fc",
           "e270e96eadf087cac5ef",
           "1a1531577d0bfce69ef9",
+          "77f3da2f6178d3548771",
           "38e70b9e7aee10873eaa",
           "de14bb5a732b0f8fc11b",
           "ac69028b5d8cf038a018",
           "eb259b056f5e55a3bc09",
           "09bcdf732e3742e6023f",
-          "51eaf892ab9f1cc46afa",
-          "002775fc01b475778119",
-          "8c3e4780758ba54f85eb",
-          "40561682a8ac47e411e1"
+          "51eaf892ab9f1cc46afa"
         ],
         "statistics": {
           "counts": {
-            "positive": 36,
-            "negative": 8,
-            "neutral": 13,
-            "mixed": 4
+            "positive": 37,
+            "negative": 6,
+            "neutral": 12,
+            "mixed": 5
           },
-          "denominator": 61,
+          "denominator": 60,
           "percentages": {
-            "positive": 59.0,
-            "negative": 13.1,
-            "neutral": 21.3,
-            "mixed": 6.6
+            "positive": 61.7,
+            "negative": 10.0,
+            "neutral": 20.0,
+            "mixed": 8.3
           },
           "abstained": 3,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 44,
+            "denominator": 43,
             "percentages": {
-              "positive": 81.8,
-              "negative": 18.2
+              "positive": 86.0,
+              "negative": 14.0
             }
           }
         },
         "publisher_count": 21,
-        "issue_count": 26,
-        "newly_seen_count": 6,
+        "issue_count": 27,
+        "newly_seen_count": 2,
         "retained_count": 54,
         "daily": [
-          {
-            "date": "2026-11-01",
-            "covered": true,
-            "article_count": 3,
-            "statistics": {
-              "counts": {
-                "positive": 0,
-                "negative": 2,
-                "neutral": 1,
-                "mixed": 0
-              },
-              "denominator": 3,
-              "percentages": {
-                "positive": 0.0,
-                "negative": 66.7,
-                "neutral": 33.3,
-                "mixed": 0.0
-              },
-              "abstained": 0,
-              "unrelated": 0,
-              "positive_negative_only": {
-                "denominator": 2,
-                "percentages": {
-                  "positive": 0.0,
-                  "negative": 100.0
-                }
-              }
-            }
-          },
           {
             "date": "2026-11-02",
             "covered": true,
@@ -3207,20 +3149,20 @@
           {
             "date": "2026-11-03",
             "covered": true,
-            "article_count": 3,
+            "article_count": 4,
             "statistics": {
               "counts": {
                 "positive": 2,
                 "negative": 0,
                 "neutral": 1,
-                "mixed": 0
+                "mixed": 1
               },
-              "denominator": 3,
+              "denominator": 4,
               "percentages": {
-                "positive": 66.7,
+                "positive": 50.0,
                 "negative": 0.0,
-                "neutral": 33.3,
-                "mixed": 0.0
+                "neutral": 25.0,
+                "mixed": 25.0
               },
               "abstained": 0,
               "unrelated": 0,
@@ -3410,28 +3352,28 @@
           {
             "date": "2026-11-10",
             "covered": true,
-            "article_count": 3,
+            "article_count": 4,
             "statistics": {
               "counts": {
                 "positive": 2,
-                "negative": 0,
+                "negative": 1,
                 "neutral": 1,
                 "mixed": 0
               },
-              "denominator": 3,
+              "denominator": 4,
               "percentages": {
-                "positive": 66.7,
-                "negative": 0.0,
-                "neutral": 33.3,
+                "positive": 50.0,
+                "negative": 25.0,
+                "neutral": 25.0,
                 "mixed": 0.0
               },
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 2,
+                "denominator": 3,
                 "percentages": {
-                  "positive": 100.0,
-                  "negative": 0.0
+                  "positive": 66.7,
+                  "negative": 33.3
                 }
               }
             }
@@ -3584,28 +3526,28 @@
           {
             "date": "2026-11-16",
             "covered": true,
-            "article_count": 5,
+            "article_count": 4,
             "statistics": {
               "counts": {
                 "positive": 3,
-                "negative": 1,
+                "negative": 0,
                 "neutral": 1,
                 "mixed": 0
               },
-              "denominator": 5,
+              "denominator": 4,
               "percentages": {
-                "positive": 60.0,
-                "negative": 20.0,
-                "neutral": 20.0,
+                "positive": 75.0,
+                "negative": 0.0,
+                "neutral": 25.0,
                 "mixed": 0.0
               },
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 4,
+                "denominator": 3,
                 "percentages": {
-                  "positive": 75.0,
-                  "negative": 25.0
+                  "positive": 100.0,
+                  "negative": 0.0
                 }
               }
             }
@@ -3990,15 +3932,15 @@
           {
             "date": "2026-11-30",
             "covered": true,
-            "article_count": 5,
+            "article_count": 6,
             "statistics": {
               "counts": {
-                "positive": 5,
+                "positive": 6,
                 "negative": 0,
                 "neutral": 0,
                 "mixed": 0
               },
-              "denominator": 5,
+              "denominator": 6,
               "percentages": {
                 "positive": 100.0,
                 "negative": 0.0,
@@ -4008,10 +3950,39 @@
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 5,
+                "denominator": 6,
                 "percentages": {
                   "positive": 100.0,
                   "negative": 0.0
+                }
+              }
+            }
+          },
+          {
+            "date": "2026-12-01",
+            "covered": true,
+            "article_count": 0,
+            "statistics": {
+              "counts": {
+                "positive": 0,
+                "negative": 0,
+                "neutral": 0,
+                "mixed": 0
+              },
+              "denominator": 0,
+              "percentages": {
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
+              },
+              "abstained": 0,
+              "unrelated": 0,
+              "positive_negative_only": {
+                "denominator": 0,
+                "percentages": {
+                  "positive": null,
+                  "negative": null
                 }
               }
             }
