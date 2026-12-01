@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-01T03:02:20.632433+00:00",
-  "collection_checked_at": "2026-12-01T03:00:29.325739+00:00",
+  "generated_at": "2026-12-01T09:01:55.746710+00:00",
+  "collection_checked_at": "2026-12-01T09:00:23.553526+00:00",
   "window_start": "2026-11-01T15:00:00+00:00",
-  "window_end": "2026-12-01T03:00:29.325739+00:00",
+  "window_end": "2026-12-01T09:00:23.553526+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -35,8 +35,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
-    "model_calls": 2,
-    "cache_hits": 63,
+    "model_calls": 0,
+    "cache_hits": 65,
     "failed_articles": 0
   },
   "statistics": {
@@ -644,13 +644,13 @@
       "url": "https://www.newsis.com/view/NISX20261201_0003890367",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-12-01T03:00:29.325739+00:00",
+      "indexed_at": "2026-12-01T09:00:23.553526+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
+        "last_seen_at": "2026-12-01T09:00:23.553526+00:00",
         "reused": false
       },
       "classification": {
@@ -668,13 +668,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-01T03:00:29.325739+00:00",
+      "indexed_at": "2026-12-01T09:00:23.553526+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
+        "last_seen_at": "2026-12-01T09:00:23.553526+00:00",
         "reused": false
       },
       "classification": {
@@ -699,7 +699,7 @@
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
         "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님의 효성, 전력기기·스판덱스에 힘",
@@ -740,13 +740,13 @@
       "url": "https://www.newsis.com/view/NISX20261130_0003889222",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-12-01T03:00:29.325739+00:00",
+      "indexed_at": "2026-12-01T09:00:23.553526+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
+        "last_seen_at": "2026-12-01T09:00:23.553526+00:00",
         "reused": false
       },
       "classification": {
@@ -771,7 +771,7 @@
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
         "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님, 창립 60주년 맞아 파격 보상...37명 승진",
@@ -1316,13 +1316,13 @@
       "url": "https://finance.yahoo.com/economy/policy/articles/hyosung-chairman-cho-hyun-joon-140000796.html",
       "publisher": "yahoo.com",
       "language": "unknown",
-      "indexed_at": "2026-12-01T03:00:29.325739+00:00",
+      "indexed_at": "2026-12-01T09:00:23.553526+00:00",
       "published_at": "2026-11-10",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
-        "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
+        "last_seen_at": "2026-12-01T09:00:23.553526+00:00",
         "reused": false
       },
       "classification": {
@@ -1371,7 +1371,7 @@
       "observation": {
         "first_seen_at": "2026-11-21T03:00:27.141078+00:00",
         "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님의 미래 투자 결실",
@@ -2205,8 +2205,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2902,7 +2902,7 @@
         "publisher_count": 7,
         "issue_count": 4,
         "newly_seen_count": 3,
-        "retained_count": 6,
+        "retained_count": 8,
         "daily": [
           {
             "date": "2026-11-25",
@@ -3208,7 +3208,7 @@
         "publisher_count": 22,
         "issue_count": 27,
         "newly_seen_count": 4,
-        "retained_count": 58,
+        "retained_count": 61,
         "daily": [
           {
             "date": "2026-11-02",
