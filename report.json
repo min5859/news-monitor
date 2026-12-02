@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-02T03:01:46.368636+00:00",
-  "collection_checked_at": "2026-12-02T03:00:18.720348+00:00",
+  "generated_at": "2026-12-02T09:02:04.877134+00:00",
+  "collection_checked_at": "2026-12-02T09:00:27.130415+00:00",
   "window_start": "2026-11-02T15:00:00+00:00",
-  "window_end": "2026-12-02T03:00:18.720348+00:00",
+  "window_end": "2026-12-02T09:00:27.130415+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -668,13 +668,13 @@
       "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=147730",
       "publisher": "opinionnews.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-02T03:00:18.720348+00:00",
+      "indexed_at": "2026-12-02T09:00:27.130415+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T22:00:27.136299+00:00",
-        "last_seen_at": "2026-12-02T03:00:18.720348+00:00",
+        "last_seen_at": "2026-12-02T09:00:27.130415+00:00",
         "reused": false
       },
       "classification": {
@@ -692,13 +692,13 @@
       "url": "https://www.newsis.com/view/NISX20261201_0003890367",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-12-02T03:00:18.720348+00:00",
+      "indexed_at": "2026-12-02T09:00:27.130415+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-02T03:00:18.720348+00:00",
+        "last_seen_at": "2026-12-02T09:00:27.130415+00:00",
         "reused": false
       },
       "classification": {
@@ -716,13 +716,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-02T03:00:18.720348+00:00",
+      "indexed_at": "2026-12-02T09:00:27.130415+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-02T03:00:18.720348+00:00",
+        "last_seen_at": "2026-12-02T09:00:27.130415+00:00",
         "reused": false
       },
       "classification": {
@@ -1299,13 +1299,37 @@
       "observation": {
         "first_seen_at": "2026-11-27T22:00:27.127482+00:00",
         "last_seen_at": "2026-12-02T03:00:18.720348+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁",
         "reason": "제목만 보면 효성중공업 파업이 회장님의 창원 신공장 사업에 미칠 영향을 다룬다. 회사 측은 가동과 무관하다고 하고 노조 측은 당연히 영향이 있다고 해서, 양측 주장이 맞서는 논쟁으로 제시되어 있다. 회장님에 대한 긍정이나 부정으로 한쪽에 치우친 보도는 아니다.",
         "relevance": "related",
         "sentiment": "mixed"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
+      "id": "b09324357da19b75223c",
+      "title": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음' : 네이버 블로그",
+      "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
+      "publisher": "naver.com",
+      "language": "ko",
+      "indexed_at": "2026-12-02T09:00:27.130415+00:00",
+      "published_at": "2026-11-11",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
+        "last_seen_at": "2026-12-02T09:00:27.130415+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음'",
+        "reason": "제목만 보면 회장님 리더십이 흔들리는지를 묻는 형식으로, 효성중공업 노사 성과급 갈등을 그의 리더십과 연결해 부정적으로 다룹니다. 다만 의문형이라 단정은 아니며 본문은 확인하지 않았습니다.",
+        "relevance": "related",
+        "sentiment": "negative"
       },
       "analysis_failed": false,
       "evidence_omitted_for_display": false
@@ -1371,37 +1395,13 @@
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
         "last_seen_at": "2026-12-02T03:00:18.720348+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "Accepts 'Korea-US Friendship Award' for Late Father",
         "reason": "제목만 보면 효성 회장님이 작고한 부친을 대신해 한미 우호 공로상을 받았다는 긍정적 수상 보도입니다. 본문은 확인하지 않았습니다.",
         "relevance": "related",
         "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "b09324357da19b75223c",
-      "title": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음' : 네이버 블로그",
-      "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
-      "publisher": "naver.com",
-      "language": "ko",
-      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
-      "published_at": "2026-11-10",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 리더십 흔드나, 효성중공업 노사 '성과급 파열음'",
-        "reason": "제목만 보면 회장님 리더십이 흔들리는지를 묻는 형식으로, 효성중공업 노사 성과급 갈등을 그의 리더십과 연결해 부정적으로 다룹니다. 다만 의문형이라 단정은 아니며 본문은 확인하지 않았습니다.",
-        "relevance": "related",
-        "sentiment": "negative"
       },
       "analysis_failed": false,
       "evidence_omitted_for_display": false
@@ -2147,8 +2147,8 @@
     "available_start": "2026-11-03",
     "groups": [
       {
-        "label": "갤럭시아에스엠 지분 증여",
-        "summary": "갤럭시아에스엠 지분 11.35%를 차녀에게 넘겼다는 단독 보도이다.",
+        "label": "갤럭시아에스엠 지분 증여 보도",
+        "summary": "갤럭시아에스엠 지분 11.35%를 차녀에게 넘겼다는 단독 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "05897c91f50011a5c537"
@@ -2162,7 +2162,7 @@
       },
       {
         "label": "조석래 명예회장 한미우호상 수상",
-        "summary": "고 조석래 효성 명예회장이 한미우호상을 수상했고 회장이 대리 수상했다는 보도들이다.",
+        "summary": "고 조석래 효성 명예회장의 한미우호상 수상과 회장의 대리 수상을 다룬 보도입니다.",
         "topic": "external",
         "article_ids": [
           "0d90779241e03127fa01",
@@ -2276,7 +2276,7 @@
       },
       {
         "label": "투트랙 독립경영과 지배구조 개편",
-        "summary": "투트랙 독립경영 안착과 지배구조 개편 평가를 다룬 보도들이다.",
+        "summary": "효성의 '투트랙 독립경영' 안착과 지배구조 개편을 평가한 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "17b52b0b1b71bd58df5b",
@@ -2294,32 +2294,22 @@
         ]
       },
       {
-        "label": "창립 60주년 효성 실적 전망·비전",
-        "summary": "창립 60주년을 맞은 효성의 최대 실적 전망과 비전을 다룬 보도들이다.",
+        "label": "효성 60년 친환경 소재·전력기기 비전",
+        "summary": "효성을 친환경 소재·전력기기 기업으로 만든다는 기획 보도입니다.",
         "topic": "management",
         "article_ids": [
-          "1a1531577d0bfce69ef9",
-          "38e70b9e7aee10873eaa",
-          "e270e96eadf087cac5ef"
+          "1a1531577d0bfce69ef9"
         ],
         "evidence": [
           {
             "article_id": "1a1531577d0bfce69ef9",
             "quote": "[효성 60년1] 회장님, 세계 최고 친환경 소재·전력기기 기업 만든다"
-          },
-          {
-            "article_id": "38e70b9e7aee10873eaa",
-            "quote": "효성 회장님, 창립 60주년 맞아 “악착같고 치밀한 조직 돼야”"
-          },
-          {
-            "article_id": "e270e96eadf087cac5ef",
-            "quote": "창립 60주년 회장님號 효성, 최대 실적 전망...\"전력기기 중심 성장 가속화\" :: 공감언론 뉴시스 ::"
           }
         ]
       },
       {
-        "label": "효성 대규모 임원 인사",
-        "summary": "효성그룹이 사장 승진을 포함한 37명 규모의 임원 인사를 단행했다는 보도들이다.",
+        "label": "효성그룹 임원 인사",
+        "summary": "효성그룹의 사장 승진을 포함한 임원 인사와 경영진 재편을 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "1d2cda244eac72a3d106",
@@ -2373,7 +2363,7 @@
       },
       {
         "label": "효성 HVDC 사업",
-        "summary": "효성의 HVDC 사업을 10년 먹거리로 보는 보도이다.",
+        "summary": "효성의 HVDC 사업을 10년 먹거리로 조명한 보도입니다.",
         "topic": "management",
         "article_ids": [
           "26a6f54714346387639a"
@@ -2387,12 +2377,12 @@
       },
       {
         "label": "효성중공업 파업과 창원 신공장",
-        "summary": "선택된 기사 제목: 효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제",
-        "topic": "other",
+        "summary": "효성중공업 파업과 창원 신공장 영향 및 갈등 수습 과제를 다룬 보도입니다.",
+        "topic": "management",
         "article_ids": [
           "26d6ccddb17751e45820",
           "6f43e362df3774c964d7",
-          "77f3da2f6178d3548771"
+          "b1b6ccefbe3c3246a076"
         ],
         "evidence": [
           {
@@ -2404,14 +2394,14 @@
             "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
           },
           {
-            "article_id": "77f3da2f6178d3548771",
-            "quote": "효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제"
+            "article_id": "b1b6ccefbe3c3246a076",
+            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
           }
         ]
       },
       {
-        "label": "효성 60년 중공업·화학·건설 진단",
-        "summary": "중공업 착시와 화학·건설 부실 장기화를 다룬 보도들이다.",
+        "label": "효성 60년 중공업 착시와 화학·건설 부실",
+        "summary": "중공업에 안주하는 사이 화학·건설 부실이 장기화됐다는 기획 보도입니다.",
         "topic": "management",
         "article_ids": [
           "2c365781e460ffb1f1c8",
@@ -2430,7 +2420,7 @@
       },
       {
         "label": "효성중공업 인사 전망",
-        "summary": "효성중공업 임기 만료 및 재선임 관련 인사 전망 보도이다.",
+        "summary": "효성중공업 임기 만료 및 재선임 전망을 다룬 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "2c5448c1a44e4f55e5f8"
@@ -2443,9 +2433,9 @@
         ]
       },
       {
-        "label": "효성중공업 성과급 노사 갈등",
-        "summary": "효성중공업 노사 간 성과급 갈등을 다룬 보도들이다.",
-        "topic": "other",
+        "label": "효성중공업 성과급 갈등",
+        "summary": "효성중공업 노사의 성과급 관련 갈등을 다룬 보도입니다.",
+        "topic": "management",
         "article_ids": [
           "2ea238dad309b1dd7ddd",
           "8bdada0533688aeb48c9",
@@ -2467,8 +2457,22 @@
         ]
       },
       {
-        "label": "효성중공업 AI 전력기기 성과 배분",
-        "summary": "효성중공업 AI 전력기기 호황 속 성과 배분 과제를 다룬 보도이다.",
+        "label": "효성 창립 60주년 메시지",
+        "summary": "창립 60주년을 맞아 조직이 갖춰야 할 자세를 강조한 보도입니다.",
+        "topic": "management",
+        "article_ids": [
+          "38e70b9e7aee10873eaa"
+        ],
+        "evidence": [
+          {
+            "article_id": "38e70b9e7aee10873eaa",
+            "quote": "효성 회장님, 창립 60주년 맞아 “악착같고 치밀한 조직 돼야”"
+          }
+        ]
+      },
+      {
+        "label": "효성중공업 성과 배분 과제",
+        "summary": "효성중공업 AI 전력기기 호황 속 성과 배분 문제를 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "6af547a9beaa47d35085"
@@ -2481,8 +2485,8 @@
         ]
       },
       {
-        "label": "효성중공업 고체 변압기 TF 신설",
-        "summary": "효성중공업이 고체 변압기(SST) 전담 TF를 신설해 AI 데이터센터 전력 시장을 공략한다는 보도들이다.",
+        "label": "효성중공업 고체 변압기 전담 TF",
+        "summary": "효성중공업의 고체 변압기(SST) 전담 TF 신설을 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "6dd8818d4f1c4b950ca1",
@@ -2501,7 +2505,7 @@
       },
       {
         "label": "HS효성첨단소재 지분 인수",
-        "summary": "HS효성첨단소재가 회장 측 지분을 인수했다는 보도이다.",
+        "summary": "HS효성첨단소재의 지분 인수와 자본 감소를 다룬 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "74fc8f88cf9e3eccec77"
@@ -2514,8 +2518,22 @@
         ]
       },
       {
-        "label": "효성 실적 개선·신사업 확장",
-        "summary": "효성의 미래 투자 결실로 실적 개선과 신사업 확장을 다룬 보도들이다.",
+        "label": "효성중공업 사상 첫 파업 해결 과제",
+        "summary": "효성중공업 사상 첫 파업과 창원 신공장 직후의 갈등 수습 과제를 다룬 보도입니다.",
+        "topic": "management",
+        "article_ids": [
+          "77f3da2f6178d3548771"
+        ],
+        "evidence": [
+          {
+            "article_id": "77f3da2f6178d3548771",
+            "quote": "효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제"
+          }
+        ]
+      },
+      {
+        "label": "효성 실적 개선과 신사업 확장",
+        "summary": "미래 투자의 결실로 효성의 실적 개선과 신사업 확장을 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "7e18fbc5bcd9ca79952c",
@@ -2533,8 +2551,8 @@
         ]
       },
       {
-        "label": "효성 수소·AI 비전",
-        "summary": "수소·AI로 100년 효성을 밝힌다는 칼럼 성격의 보도이다.",
+        "label": "수소·AI 100년 효성 구상",
+        "summary": "수소와 AI로 '100년 효성'을 준비한다는 기획 보도입니다.",
         "topic": "management",
         "article_ids": [
           "849b1fd04b56d6b90e6a"
@@ -2548,7 +2566,7 @@
       },
       {
         "label": "배리어프리영화 지원",
-        "summary": "효성이 배리어프리영화를 10년째 지원하고 임직원이 음성해설을 녹음한다는 보도들이다.",
+        "summary": "효성의 배리어프리영화 10년째 지원과 임직원 음성해설 녹음을 다룬 보도입니다.",
         "topic": "external",
         "article_ids": [
           "8bfd396ecbf54f54f0c3",
@@ -2566,22 +2584,8 @@
         ]
       },
       {
-        "label": "효성중공업 파업과 창원 신공장",
-        "summary": "선택된 기사 제목: 효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁",
-        "topic": "other",
-        "article_ids": [
-          "b1b6ccefbe3c3246a076"
-        ],
-        "evidence": [
-          {
-            "article_id": "b1b6ccefbe3c3246a076",
-            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
-          }
-        ]
-      },
-      {
         "label": "효성 ESG 경영",
-        "summary": "효성의 ESG 경영 강화와 친환경 사업 확대를 다룬 보도이다.",
+        "summary": "효성의 ESG 경영 강화와 친환경 사업 확대를 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "bd45d6d9d14ca4ae0780"
@@ -2594,8 +2598,8 @@
         ]
       },
       {
-        "label": "효성 형제 3분기 실적",
-        "summary": "3분기 만에 작년 영업익을 추월했다는 보도이다.",
+        "label": "효성 3분기 실적",
+        "summary": "3분기 만에 작년 영업익을 넘어섰다는 효성 관련 보도입니다.",
         "topic": "management",
         "article_ids": [
           "bf80a5b9103fd960c5eb"
@@ -2609,7 +2613,7 @@
       },
       {
         "label": "리젠 바이오 스판덱스 유럽 공략",
-        "summary": "사탕수수 기반 스판덱스 리젠 바이오로 유럽을 공략하고 베트남 일관 생산을 본격화한다는 보도이다.",
+        "summary": "사탕수수 스판덱스 '리젠 바이오'의 유럽 공략과 베트남 일관 생산을 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "dac4b99b258f1788aec8"
@@ -2623,7 +2627,7 @@
       },
       {
         "label": "효성벤처스 2호 펀드 투자",
-        "summary": "효성벤처스 2호 펀드가 솔닥·앳홈에 투자했다는 보도이다.",
+        "summary": "효성벤처스 2호 펀드의 솔닥·앳홈 투자를 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "db707d8baf20407ce0a0"
@@ -2636,8 +2640,22 @@
         ]
       },
       {
+        "label": "효성 최대 실적 전망",
+        "summary": "창립 60주년을 맞은 효성의 최대 실적 전망을 다룬 보도입니다.",
+        "topic": "management",
+        "article_ids": [
+          "e270e96eadf087cac5ef"
+        ],
+        "evidence": [
+          {
+            "article_id": "e270e96eadf087cac5ef",
+            "quote": "창립 60주년 회장님號 효성, 최대 실적 전망...\"전력기기 중심 성장 가속화\" :: 공감언론 뉴시스 ::"
+          }
+        ]
+      },
+      {
         "label": "효성굿스프링스 원전용 펌프 ASME 인증",
-        "summary": "효성굿스프링스의 원전용 펌프 전 제품이 ASME 인증을 받았다는 보도이다.",
+        "summary": "효성굿스프링스 원전용 펌프 전 제품의 ASME 인증을 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
           "f566e06ac71d6ee068d1"
@@ -3001,10 +3019,10 @@
           "e6d344de2f5a3a2b5e2b",
           "fd1b4f9665b4572388f7",
           "b1b6ccefbe3c3246a076",
+          "b09324357da19b75223c",
           "1d4623cc91b8823b1b7f",
           "f90684dbb3bb91c265ef",
           "1ec9f65cddb9a9cd20f7",
-          "b09324357da19b75223c",
           "7e18fbc5bcd9ca79952c",
           "a11c8dffba83ba197723",
           "7e7a075c24c048513d1d",
@@ -3061,9 +3079,9 @@
           }
         },
         "publisher_count": 23,
-        "issue_count": 22,
+        "issue_count": 24,
         "newly_seen_count": 1,
-        "retained_count": 56,
+        "retained_count": 57,
         "daily": [
           {
             "date": "2026-11-03",
@@ -3271,49 +3289,20 @@
           {
             "date": "2026-11-10",
             "covered": true,
-            "article_count": 4,
-            "statistics": {
-              "counts": {
-                "positive": 2,
-                "negative": 1,
-                "neutral": 1,
-                "mixed": 0
-              },
-              "denominator": 4,
-              "percentages": {
-                "positive": 50.0,
-                "negative": 25.0,
-                "neutral": 25.0,
-                "mixed": 0.0
-              },
-              "abstained": 0,
-              "unrelated": 0,
-              "positive_negative_only": {
-                "denominator": 3,
-                "percentages": {
-                  "positive": 66.7,
-                  "negative": 33.3
-                }
-              }
-            }
-          },
-          {
-            "date": "2026-11-11",
-            "covered": true,
             "article_count": 3,
             "statistics": {
               "counts": {
                 "positive": 2,
                 "negative": 0,
-                "neutral": 0,
-                "mixed": 1
+                "neutral": 1,
+                "mixed": 0
               },
               "denominator": 3,
               "percentages": {
                 "positive": 66.7,
                 "negative": 0.0,
-                "neutral": 0.0,
-                "mixed": 33.3
+                "neutral": 33.3,
+                "mixed": 0.0
               },
               "abstained": 0,
               "unrelated": 0,
@@ -3322,6 +3311,35 @@
                 "percentages": {
                   "positive": 100.0,
                   "negative": 0.0
+                }
+              }
+            }
+          },
+          {
+            "date": "2026-11-11",
+            "covered": true,
+            "article_count": 4,
+            "statistics": {
+              "counts": {
+                "positive": 2,
+                "negative": 1,
+                "neutral": 0,
+                "mixed": 1
+              },
+              "denominator": 4,
+              "percentages": {
+                "positive": 50.0,
+                "negative": 25.0,
+                "neutral": 0.0,
+                "mixed": 25.0
+              },
+              "abstained": 0,
+              "unrelated": 0,
+              "positive_negative_only": {
+                "denominator": 3,
+                "percentages": {
+                  "positive": 66.7,
+                  "negative": 33.3
                 }
               }
             }
