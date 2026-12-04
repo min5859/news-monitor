@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-04T03:02:10.563577+00:00",
-  "collection_checked_at": "2026-12-04T03:00:27.129040+00:00",
+  "generated_at": "2026-12-04T09:01:55.961627+00:00",
+  "collection_checked_at": "2026-12-04T09:00:27.127517+00:00",
   "window_start": "2026-11-04T15:00:00+00:00",
-  "window_end": "2026-12-04T03:00:27.129040+00:00",
+  "window_end": "2026-12-04T09:00:27.127517+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -720,14 +720,14 @@
       "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=147730",
       "publisher": "opinionnews.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-03T22:00:27.140459+00:00",
+      "indexed_at": "2026-12-04T09:00:27.127517+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T22:00:27.136299+00:00",
-        "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-04T09:00:27.127517+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "회장님이 그린 '미래 10년' 큰 그림은",
@@ -768,13 +768,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-04T03:00:27.129040+00:00",
+      "indexed_at": "2026-12-04T09:00:27.127517+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
+        "last_seen_at": "2026-12-04T09:00:27.127517+00:00",
         "reused": false
       },
       "classification": {
@@ -1320,13 +1320,13 @@
       "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
       "publisher": "naver.com",
       "language": "ko",
-      "indexed_at": "2026-12-04T03:00:27.129040+00:00",
+      "indexed_at": "2026-12-04T09:00:27.127517+00:00",
       "published_at": "2026-11-13",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
+        "last_seen_at": "2026-12-04T09:00:27.127517+00:00",
         "reused": false
       },
       "classification": {
@@ -1471,7 +1471,7 @@
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
         "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "Accepts 'Korea-US Friendship Award' for Late Father",
@@ -1920,13 +1920,13 @@
       "url": "https://www.breaknews.com/1249479",
       "publisher": "breaknews.com",
       "language": "ko",
-      "indexed_at": "2026-12-04T03:00:27.129040+00:00",
+      "indexed_at": "2026-12-04T09:00:27.127517+00:00",
       "published_at": "2026-11-09",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-03T09:00:21.463680+00:00",
-        "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
+        "last_seen_at": "2026-12-04T09:00:27.127517+00:00",
         "reused": false
       },
       "classification": {
@@ -2737,7 +2737,7 @@
         "publisher_count": 8,
         "issue_count": 1,
         "newly_seen_count": 0,
-        "retained_count": 9,
+        "retained_count": 8,
         "daily": [
           {
             "date": "2026-11-28",
