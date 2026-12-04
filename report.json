@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-03T22:01:58.972361+00:00",
-  "collection_checked_at": "2026-12-03T22:00:27.140459+00:00",
+  "generated_at": "2026-12-04T03:02:10.563577+00:00",
+  "collection_checked_at": "2026-12-04T03:00:27.129040+00:00",
   "window_start": "2026-11-04T15:00:00+00:00",
-  "window_end": "2026-12-03T22:00:27.140459+00:00",
+  "window_end": "2026-12-04T03:00:27.129040+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -727,7 +727,7 @@
       "observation": {
         "first_seen_at": "2026-12-01T22:00:27.136299+00:00",
         "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님이 그린 '미래 10년' 큰 그림은",
@@ -768,13 +768,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-03T22:00:27.140459+00:00",
+      "indexed_at": "2026-12-04T03:00:27.129040+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
+        "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
         "reused": false
       },
       "classification": {
@@ -1320,13 +1320,13 @@
       "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
       "publisher": "naver.com",
       "language": "ko",
-      "indexed_at": "2026-12-03T22:00:27.140459+00:00",
+      "indexed_at": "2026-12-04T03:00:27.129040+00:00",
       "published_at": "2026-11-13",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
+        "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
         "reused": false
       },
       "classification": {
@@ -1464,13 +1464,13 @@
       "url": "https://finance.yahoo.com/economy/policy/articles/hyosung-chairman-cho-hyun-joon-140000796.html",
       "publisher": "yahoo.com",
       "language": "unknown",
-      "indexed_at": "2026-12-03T22:00:27.140459+00:00",
+      "indexed_at": "2026-12-04T03:00:27.129040+00:00",
       "published_at": "2026-11-10",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
-        "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
+        "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
         "reused": false
       },
       "classification": {
@@ -1920,13 +1920,13 @@
       "url": "https://www.breaknews.com/1249479",
       "publisher": "breaknews.com",
       "language": "ko",
-      "indexed_at": "2026-12-03T22:00:27.140459+00:00",
+      "indexed_at": "2026-12-04T03:00:27.129040+00:00",
       "published_at": "2026-11-09",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-03T09:00:21.463680+00:00",
-        "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
+        "last_seen_at": "2026-12-04T03:00:27.129040+00:00",
         "reused": false
       },
       "classification": {
@@ -2095,7 +2095,7 @@
       "observation": {
         "first_seen_at": "2026-11-05T09:00:41.457414+00:00",
         "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님, 중공업 착시에 ‘안주’...화학·건설 부실 장기화",
@@ -2119,7 +2119,7 @@
       "observation": {
         "first_seen_at": "2026-12-03T03:00:21.859384+00:00",
         "last_seen_at": "2026-12-03T22:00:27.140459+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성중공업 AI 전력기기 호황인데, 회장님 앞에 놓인 '성과 배분' 시험대",
@@ -2137,8 +2137,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2737,7 +2737,7 @@
         "publisher_count": 8,
         "issue_count": 1,
         "newly_seen_count": 0,
-        "retained_count": 8,
+        "retained_count": 9,
         "daily": [
           {
             "date": "2026-11-28",
@@ -3037,7 +3037,7 @@
         "publisher_count": 25,
         "issue_count": 20,
         "newly_seen_count": 0,
-        "retained_count": 52,
+        "retained_count": 55,
         "daily": [
           {
             "date": "2026-11-05",
