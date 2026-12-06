@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-05T22:02:01.410674+00:00",
-  "collection_checked_at": "2026-12-05T22:00:21.455983+00:00",
+  "generated_at": "2026-12-06T03:01:52.018399+00:00",
+  "collection_checked_at": "2026-12-06T03:00:21.467477+00:00",
   "window_start": "2026-11-06T15:00:00+00:00",
-  "window_end": "2026-12-05T22:00:21.455983+00:00",
+  "window_end": "2026-12-06T03:00:21.467477+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -715,23 +715,23 @@
   ],
   "articles": [
     {
-      "id": "a1667bf6d9590f7c9f45",
-      "title": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
-      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195514",
-      "publisher": "wikileaks-kr.org",
+      "id": "cb0316a4b332dadf9fa6",
+      "title": "회장님의 효성, 전력기기·스판덱스에 힘···김광오·이창황 등 4명 사장 승진",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161064",
+      "publisher": "smartbizn.com",
       "language": "ko",
-      "indexed_at": "2026-12-05T22:00:21.455983+00:00",
+      "indexed_at": "2026-12-06T03:00:21.467477+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
-        "first_seen_at": "2026-12-03T03:00:21.859384+00:00",
-        "last_seen_at": "2026-12-05T22:00:21.455983+00:00",
+        "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
+        "last_seen_at": "2026-12-06T03:00:21.467477+00:00",
         "reused": false
       },
       "classification": {
-        "evidence": "회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
-        "reason": "제목만 보면 효성 회장님의 경영 철학 반영과 미래 성장 기반 구축을 호의적으로 전달하는 보도로 판단됨.",
+        "evidence": "회장님의 효성, 전력기기·스판덱스에 힘",
+        "reason": "제목만 보면 회장님이 이끄는 효성이 전력기기·스판덱스에 힘을 싣고 사장 4명을 승진시켰다는 내용이다. 대상 인물 관련 보도로 볼 수 있고, 사업 강화와 인사 소식이라 호의적이다. 다만 인물을 직접 평가하는 표현은 없어 긍정 정도는 약하다.",
         "relevance": "related",
         "sentiment": "positive"
       },
@@ -792,13 +792,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-05T22:00:21.455983+00:00",
+      "indexed_at": "2026-12-06T03:00:21.467477+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-05T22:00:21.455983+00:00",
+        "last_seen_at": "2026-12-06T03:00:21.467477+00:00",
         "reused": false
       },
       "classification": {
@@ -811,23 +811,23 @@
       "evidence_omitted_for_display": false
     },
     {
-      "id": "cb0316a4b332dadf9fa6",
-      "title": "회장님의 효성, 전력기기·스판덱스에 힘···김광오·이창황 등 4명 사장 승진",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161064",
-      "publisher": "smartbizn.com",
+      "id": "a1667bf6d9590f7c9f45",
+      "title": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195514",
+      "publisher": "wikileaks-kr.org",
       "language": "ko",
-      "indexed_at": "2026-12-01T03:00:29.325739+00:00",
+      "indexed_at": "2026-12-06T03:00:21.467477+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
-        "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "reused": true
+        "first_seen_at": "2026-12-03T03:00:21.859384+00:00",
+        "last_seen_at": "2026-12-06T03:00:21.467477+00:00",
+        "reused": false
       },
       "classification": {
-        "evidence": "회장님의 효성, 전력기기·스판덱스에 힘",
-        "reason": "제목만 보면 회장님이 이끄는 효성이 전력기기·스판덱스에 힘을 싣고 사장 4명을 승진시켰다는 내용이다. 대상 인물 관련 보도로 볼 수 있고, 사업 강화와 인사 소식이라 호의적이다. 다만 인물을 직접 평가하는 표현은 없어 긍정 정도는 약하다.",
+        "evidence": "회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
+        "reason": "제목만 보면 효성 회장님의 경영 철학 반영과 미래 성장 기반 구축을 호의적으로 전달하는 보도로 판단됨.",
         "relevance": "related",
         "sentiment": "positive"
       },
@@ -1248,13 +1248,13 @@
       "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
       "publisher": "naver.com",
       "language": "ko",
-      "indexed_at": "2026-12-05T22:00:21.455983+00:00",
+      "indexed_at": "2026-12-06T03:00:21.467477+00:00",
       "published_at": "2026-11-15",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-12-05T22:00:21.455983+00:00",
+        "last_seen_at": "2026-12-06T03:00:21.467477+00:00",
         "reused": false
       },
       "classification": {
@@ -1320,13 +1320,13 @@
       "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082564",
       "publisher": "newsclaim.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-05T22:00:21.455983+00:00",
+      "indexed_at": "2026-12-06T03:00:21.467477+00:00",
       "published_at": "2026-11-13",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-05T03:00:41.450419+00:00",
-        "last_seen_at": "2026-12-05T22:00:21.455983+00:00",
+        "last_seen_at": "2026-12-06T03:00:21.467477+00:00",
         "reused": false
       },
       "classification": {
@@ -1488,13 +1488,13 @@
       "url": "https://finance.yahoo.com/economy/policy/articles/hyosung-chairman-cho-hyun-joon-140000796.html",
       "publisher": "yahoo.com",
       "language": "unknown",
-      "indexed_at": "2026-12-05T22:00:21.455983+00:00",
+      "indexed_at": "2026-12-06T03:00:21.467477+00:00",
       "published_at": "2026-11-10",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
-        "last_seen_at": "2026-12-05T22:00:21.455983+00:00",
+        "last_seen_at": "2026-12-06T03:00:21.467477+00:00",
         "reused": false
       },
       "classification": {
@@ -1944,13 +1944,13 @@
       "url": "https://www.breaknews.com/1249479",
       "publisher": "breaknews.com",
       "language": "ko",
-      "indexed_at": "2026-12-05T22:00:21.455983+00:00",
+      "indexed_at": "2026-12-06T03:00:21.467477+00:00",
       "published_at": "2026-11-09",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-03T09:00:21.463680+00:00",
-        "last_seen_at": "2026-12-05T22:00:21.455983+00:00",
+        "last_seen_at": "2026-12-06T03:00:21.467477+00:00",
         "reused": false
       },
       "classification": {
@@ -2128,7 +2128,7 @@
     "groups": [
       {
         "label": "갤럭시아에스엠 지분 이전",
-        "summary": "갤럭시아에스엠 지분이 차녀에게 넘어갔다는 단독 제목입니다.",
+        "summary": "갤럭시아에스엠 지분 11.35%의 차녀 이전이 단독 보도되었습니다.",
         "topic": "governance",
         "article_ids": [
           "05897c91f50011a5c537"
@@ -2141,8 +2141,8 @@
         ]
       },
       {
-        "label": "고 조석래 명예회장 한미우호상 수상",
-        "summary": "고 조석래 효성 명예회장이 한미우호상을 받고 회장이 대리 수상했다는 제목들입니다.",
+        "label": "조석래 명예회장 한미우호상 수상",
+        "summary": "고 조석래 효성 명예회장의 한미우호상 수상과 회장의 대리 수상이 보도되었습니다.",
         "topic": "external",
         "article_ids": [
           "0d90779241e03127fa01",
@@ -2256,7 +2256,7 @@
       },
       {
         "label": "투트랙 독립경영과 지배구조 개편",
-        "summary": "투트랙 독립경영 안착과 지배구조 개편 평가를 다룬 제목들입니다.",
+        "summary": "투트랙 독립경영 안착과 지배구조 개편에 대한 평가가 보도되었습니다.",
         "topic": "governance",
         "article_ids": [
           "17b52b0b1b71bd58df5b",
@@ -2275,7 +2275,7 @@
       },
       {
         "label": "효성중공업 인사 전망",
-        "summary": "효성중공업 임기 만료와 재선임 전망을 다룬 제목들입니다.",
+        "summary": "효성중공업 임기 만료 대상과 재선임 전망이 보도되었습니다.",
         "topic": "governance",
         "article_ids": [
           "1a06c8769622613d5686",
@@ -2294,7 +2294,7 @@
       },
       {
         "label": "효성그룹 임원 인사",
-        "summary": "효성그룹이 사장 승진을 포함한 대규모 임원 인사를 단행했다는 제목들입니다.",
+        "summary": "효성그룹의 사장 승진을 포함한 임원 인사와 성과주의 반영이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "1d2cda244eac72a3d106",
@@ -2353,7 +2353,7 @@
       },
       {
         "label": "효성 HVDC 사업",
-        "summary": "효성의 HVDC 사업을 10년 먹거리로 다룬 제목입니다.",
+        "summary": "효성의 HVDC 사업과 10년 먹거리 전망이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "26a6f54714346387639a"
@@ -2367,7 +2367,7 @@
       },
       {
         "label": "효성중공업 파업과 창원 신공장",
-        "summary": "효성중공업 파업과 창원 신공장 영향을 다룬 제목들입니다.",
+        "summary": "효성중공업 파업과 창원 신공장 가동 영향을 둘러싼 논쟁이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "26d6ccddb17751e45820",
@@ -2390,8 +2390,8 @@
         ]
       },
       {
-        "label": "효성 60년 사업 부실 진단",
-        "summary": "중공업 의존과 화학·건설 부실 장기화를 다룬 제목입니다.",
+        "label": "효성 60년 화학·건설 부실",
+        "summary": "효성의 화학·건설 부실 장기화를 다룬 기획 기사입니다.",
         "topic": "management",
         "article_ids": [
           "2c365781e460ffb1f1c8"
@@ -2405,7 +2405,7 @@
       },
       {
         "label": "효성중공업 노사 성과급 갈등",
-        "summary": "효성중공업 노사의 성과급 관련 갈등을 다룬 제목들입니다.",
+        "summary": "효성중공업 노사 간 성과급을 둘러싼 갈등이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "2ea238dad309b1dd7ddd",
@@ -2429,7 +2429,7 @@
       },
       {
         "label": "효성중공업 성과 배분 과제",
-        "summary": "효성중공업 AI 전력기기 호황 속 성과 배분 과제를 다룬 제목입니다.",
+        "summary": "효성중공업 AI 전력기기 호황 속 성과 배분 문제가 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "6af547a9beaa47d35085"
@@ -2442,8 +2442,8 @@
         ]
       },
       {
-        "label": "효성중공업 고체 변압기 전담 TF",
-        "summary": "효성중공업이 고체 변압기(SST) 전담 TF를 신설했다는 제목들입니다.",
+        "label": "효성중공업 고체 변압기 전담 TF 신설",
+        "summary": "효성중공업의 고체 변압기(SST) 전담 TF 신설과 AI 데이터센터 전력 공략이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "6dd8818d4f1c4b950ca1",
@@ -2462,7 +2462,7 @@
       },
       {
         "label": "HS효성첨단소재 지분 인수",
-        "summary": "HS효성첨단소재의 지분 인수와 자본 변동을 다룬 제목입니다.",
+        "summary": "HS효성첨단소재의 지분 인수와 자본 감소가 보도되었습니다.",
         "topic": "governance",
         "article_ids": [
           "74fc8f88cf9e3eccec77"
@@ -2475,8 +2475,8 @@
         ]
       },
       {
-        "label": "효성 미래 투자와 실적 개선",
-        "summary": "미래 투자 결실로 효성의 실적 개선과 신사업 확장을 다룬 제목들입니다.",
+        "label": "미래 투자 결실과 실적 개선",
+        "summary": "효성의 실적 개선과 신사업 확장이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "7e18fbc5bcd9ca79952c",
@@ -2494,8 +2494,8 @@
         ]
       },
       {
-        "label": "수소·AI 기반 효성 미래 구상",
-        "summary": "수소와 AI로 효성의 미래를 연다는 칼럼성 제목입니다.",
+        "label": "수소·AI 효성 미래 전략",
+        "summary": "수소·AI를 통한 효성의 미래 전략을 다룬 기사입니다.",
         "topic": "management",
         "article_ids": [
           "849b1fd04b56d6b90e6a"
@@ -2509,7 +2509,7 @@
       },
       {
         "label": "배리어프리영화 지원",
-        "summary": "효성이 배리어프리영화를 10년째 지원한다는 제목들입니다.",
+        "summary": "효성의 배리어프리영화 10년째 지원과 임직원 음성해설 녹음이 보도되었습니다.",
         "topic": "external",
         "article_ids": [
           "8bfd396ecbf54f54f0c3",
@@ -2528,7 +2528,7 @@
       },
       {
         "label": "효성 ESG 경영",
-        "summary": "효성의 ESG 경영 강화와 친환경 사업 확대를 다룬 제목입니다.",
+        "summary": "효성의 ESG 경영 강화와 친환경 사업 확대가 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "bd45d6d9d14ca4ae0780"
@@ -2541,8 +2541,8 @@
         ]
       },
       {
-        "label": "효성 3분기 실적",
-        "summary": "3분기 영업익이 작년 영업익을 넘어섰다는 제목입니다.",
+        "label": "효성 영업이익 동반질주",
+        "summary": "3분기 만에 작년 영업익을 추월한 효성 형제의 실적이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "bf80a5b9103fd960c5eb"
@@ -2556,7 +2556,7 @@
       },
       {
         "label": "리젠 바이오 스판덱스 유럽 공략",
-        "summary": "사탕수수 스판덱스 리젠 바이오의 유럽 공략과 베트남 생산을 다룬 제목입니다.",
+        "summary": "사탕수수 스판덱스 '리젠 바이오'의 유럽 공략과 베트남 일관 생산이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "dac4b99b258f1788aec8"
@@ -2570,7 +2570,7 @@
       },
       {
         "label": "효성벤처스 2호 펀드 투자",
-        "summary": "효성벤처스 2호 펀드의 솔닥·앳홈 투자를 다룬 제목입니다.",
+        "summary": "효성벤처스 2호 펀드의 솔닥·앳홈 투자가 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "db707d8baf20407ce0a0"
@@ -2584,7 +2584,7 @@
       },
       {
         "label": "효성굿스프링스 원전용 펌프 ASME 인증",
-        "summary": "효성굿스프링스 원전용 펌프 전 제품의 ASME 인증을 다룬 제목입니다.",
+        "summary": "효성굿스프링스 원전용 펌프 전 제품의 ASME 인증이 보도되었습니다.",
         "topic": "management",
         "article_ids": [
           "f566e06ac71d6ee068d1"
@@ -2670,11 +2670,11 @@
         "end": "2026-12-06",
         "coverage_complete": true,
         "article_ids": [
-          "a1667bf6d9590f7c9f45",
+          "cb0316a4b332dadf9fa6",
           "d17bd3f7a58e70db5287",
           "53653bb63f1287a6d794",
           "f887edfd59afbc64b2ea",
-          "cb0316a4b332dadf9fa6",
+          "a1667bf6d9590f7c9f45",
           "a1e72f094f3383fd9b1d",
           "1d2cda244eac72a3d106",
           "cdf42594b104de6bd633",
@@ -2708,7 +2708,7 @@
         "publisher_count": 8,
         "issue_count": 1,
         "newly_seen_count": 0,
-        "retained_count": 8,
+        "retained_count": 7,
         "daily": [
           {
             "date": "2026-11-30",
@@ -2921,11 +2921,11 @@
         "end": "2026-12-06",
         "coverage_complete": true,
         "article_ids": [
-          "a1667bf6d9590f7c9f45",
+          "cb0316a4b332dadf9fa6",
           "d17bd3f7a58e70db5287",
           "53653bb63f1287a6d794",
           "f887edfd59afbc64b2ea",
-          "cb0316a4b332dadf9fa6",
+          "a1667bf6d9590f7c9f45",
           "a1e72f094f3383fd9b1d",
           "1d2cda244eac72a3d106",
           "cdf42594b104de6bd633",
@@ -3007,7 +3007,7 @@
         "publisher_count": 25,
         "issue_count": 20,
         "newly_seen_count": 0,
-        "retained_count": 52,
+        "retained_count": 51,
         "daily": [
           {
             "date": "2026-11-07",
