@@ -13,16 +13,16 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-08T09:01:56.794076+00:00",
-  "collection_checked_at": "2026-12-08T09:00:27.137373+00:00",
-  "window_start": "2026-11-08T15:00:00+00:00",
-  "window_end": "2026-12-08T09:00:27.137373+00:00",
+  "generated_at": "2026-12-08T22:01:59.865579+00:00",
+  "collection_checked_at": "2026-12-08T22:00:27.135760+00:00",
+  "window_start": "2026-11-09T15:00:00+00:00",
+  "window_end": "2026-12-08T22:00:27.135760+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
   "selection": "latest_published_target_in_headline",
-  "article_count": 56,
-  "publisher_count": 25,
+  "article_count": 36,
+  "publisher_count": 19,
   "publisher_goal": 5,
   "warnings": [],
   "source_attribution": {
@@ -34,30 +34,30 @@
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
     "model_calls": 0,
-    "cache_hits": 56,
+    "cache_hits": 36,
     "failed_articles": 0
   },
   "statistics": {
     "counts": {
-      "positive": 34,
-      "negative": 4,
-      "neutral": 12,
-      "mixed": 4
+      "positive": 24,
+      "negative": 3,
+      "neutral": 7,
+      "mixed": 1
     },
-    "denominator": 54,
+    "denominator": 35,
     "percentages": {
-      "positive": 63.0,
-      "negative": 7.4,
-      "neutral": 22.2,
-      "mixed": 7.4
+      "positive": 68.6,
+      "negative": 8.6,
+      "neutral": 20.0,
+      "mixed": 2.8
     },
-    "abstained": 2,
+    "abstained": 1,
     "unrelated": 0,
     "positive_negative_only": {
-      "denominator": 38,
+      "denominator": 27,
       "percentages": {
-        "positive": 89.5,
-        "negative": 10.5
+        "positive": 88.9,
+        "negative": 11.1
       }
     }
   },
@@ -89,51 +89,25 @@
       }
     },
     {
-      "publisher": "breaknews.com",
-      "article_count": 1,
-      "counts": {
-        "positive": 1,
-        "negative": 0,
-        "neutral": 0,
-        "mixed": 0
-      },
-      "denominator": 1,
-      "percentages": {
-        "positive": 100.0,
-        "negative": 0.0,
-        "neutral": 0.0,
-        "mixed": 0.0
-      },
-      "abstained": 0,
-      "unrelated": 0,
-      "positive_negative_only": {
-        "denominator": 1,
-        "percentages": {
-          "positive": 100.0,
-          "negative": 0.0
-        }
-      }
-    },
-    {
       "publisher": "ceojhn.com",
-      "article_count": 6,
+      "article_count": 5,
       "counts": {
-        "positive": 5,
+        "positive": 4,
         "negative": 0,
         "neutral": 1,
         "mixed": 0
       },
-      "denominator": 6,
+      "denominator": 5,
       "percentages": {
-        "positive": 83.3,
+        "positive": 80.0,
         "negative": 0.0,
-        "neutral": 16.7,
+        "neutral": 20.0,
         "mixed": 0.0
       },
       "abstained": 0,
       "unrelated": 0,
       "positive_negative_only": {
-        "denominator": 5,
+        "denominator": 4,
         "percentages": {
           "positive": 100.0,
           "negative": 0.0
@@ -167,80 +141,28 @@
       }
     },
     {
-      "publisher": "ezyeconomy.com",
-      "article_count": 1,
-      "counts": {
-        "positive": 0,
-        "negative": 0,
-        "neutral": 1,
-        "mixed": 0
-      },
-      "denominator": 1,
-      "percentages": {
-        "positive": 0.0,
-        "negative": 0.0,
-        "neutral": 100.0,
-        "mixed": 0.0
-      },
-      "abstained": 0,
-      "unrelated": 0,
-      "positive_negative_only": {
-        "denominator": 0,
-        "percentages": {
-          "positive": null,
-          "negative": null
-        }
-      }
-    },
-    {
-      "publisher": "fnnews.com",
-      "article_count": 2,
-      "counts": {
-        "positive": 1,
-        "negative": 0,
-        "neutral": 1,
-        "mixed": 0
-      },
-      "denominator": 2,
-      "percentages": {
-        "positive": 50.0,
-        "negative": 0.0,
-        "neutral": 50.0,
-        "mixed": 0.0
-      },
-      "abstained": 0,
-      "unrelated": 0,
-      "positive_negative_only": {
-        "denominator": 1,
-        "percentages": {
-          "positive": 100.0,
-          "negative": 0.0
-        }
-      }
-    },
-    {
       "publisher": "google.com",
-      "article_count": 23,
+      "article_count": 11,
       "counts": {
-        "positive": 11,
-        "negative": 3,
-        "neutral": 5,
-        "mixed": 3
+        "positive": 6,
+        "negative": 2,
+        "neutral": 3,
+        "mixed": 0
       },
-      "denominator": 22,
+      "denominator": 11,
       "percentages": {
-        "positive": 50.0,
-        "negative": 13.7,
-        "neutral": 22.7,
-        "mixed": 13.6
+        "positive": 54.5,
+        "negative": 18.2,
+        "neutral": 27.3,
+        "mixed": 0.0
       },
-      "abstained": 1,
+      "abstained": 0,
       "unrelated": 0,
       "positive_negative_only": {
-        "denominator": 14,
+        "denominator": 8,
         "percentages": {
-          "positive": 78.6,
-          "negative": 21.4
+          "positive": 75.0,
+          "negative": 25.0
         }
       }
     },
@@ -285,32 +207,6 @@
         "negative": 0.0,
         "neutral": 0.0,
         "mixed": 100.0
-      },
-      "abstained": 0,
-      "unrelated": 0,
-      "positive_negative_only": {
-        "denominator": 0,
-        "percentages": {
-          "positive": null,
-          "negative": null
-        }
-      }
-    },
-    {
-      "publisher": "imaeil.com",
-      "article_count": 1,
-      "counts": {
-        "positive": 0,
-        "negative": 0,
-        "neutral": 1,
-        "mixed": 0
-      },
-      "denominator": 1,
-      "percentages": {
-        "positive": 0.0,
-        "negative": 0.0,
-        "neutral": 100.0,
-        "mixed": 0.0
       },
       "abstained": 0,
       "unrelated": 0,
@@ -376,32 +272,6 @@
     },
     {
       "publisher": "kipost.net",
-      "article_count": 1,
-      "counts": {
-        "positive": 1,
-        "negative": 0,
-        "neutral": 0,
-        "mixed": 0
-      },
-      "denominator": 1,
-      "percentages": {
-        "positive": 100.0,
-        "negative": 0.0,
-        "neutral": 0.0,
-        "mixed": 0.0
-      },
-      "abstained": 0,
-      "unrelated": 0,
-      "positive_negative_only": {
-        "denominator": 1,
-        "percentages": {
-          "positive": 100.0,
-          "negative": 0.0
-        }
-      }
-    },
-    {
-      "publisher": "mk.co.kr",
       "article_count": 1,
       "counts": {
         "positive": 1,
@@ -532,32 +402,6 @@
     },
     {
       "publisher": "newstopkorea.com",
-      "article_count": 1,
-      "counts": {
-        "positive": 1,
-        "negative": 0,
-        "neutral": 0,
-        "mixed": 0
-      },
-      "denominator": 1,
-      "percentages": {
-        "positive": 100.0,
-        "negative": 0.0,
-        "neutral": 0.0,
-        "mixed": 0.0
-      },
-      "abstained": 0,
-      "unrelated": 0,
-      "positive_negative_only": {
-        "denominator": 1,
-        "percentages": {
-          "positive": 100.0,
-          "negative": 0.0
-        }
-      }
-    },
-    {
-      "publisher": "newsway.co.kr",
       "article_count": 1,
       "counts": {
         "positive": 1,
@@ -720,13 +564,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
+      "indexed_at": "2026-12-08T22:00:27.135760+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
+        "last_seen_at": "2026-12-08T22:00:27.135760+00:00",
         "reused": false
       },
       "classification": {
@@ -744,13 +588,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
+      "indexed_at": "2026-12-08T22:00:27.135760+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
+        "last_seen_at": "2026-12-08T22:00:27.135760+00:00",
         "reused": false
       },
       "classification": {
@@ -864,13 +708,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
+      "indexed_at": "2026-12-08T22:00:27.135760+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
+        "last_seen_at": "2026-12-08T22:00:27.135760+00:00",
         "reused": false
       },
       "classification": {
@@ -1488,13 +1332,13 @@
       "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
       "publisher": "naver.com",
       "language": "ko",
-      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
+      "indexed_at": "2026-12-08T22:00:27.135760+00:00",
       "published_at": "2026-11-11",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
+        "last_seen_at": "2026-12-08T22:00:27.135760+00:00",
         "reused": false
       },
       "classification": {
@@ -1560,498 +1404,18 @@
       "url": "https://finance.yahoo.com/economy/policy/articles/hyosung-chairman-cho-hyun-joon-140000796.html",
       "publisher": "yahoo.com",
       "language": "unknown",
-      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
+      "indexed_at": "2026-12-08T22:00:27.135760+00:00",
       "published_at": "2026-11-10",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
-        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
+        "last_seen_at": "2026-12-08T22:00:27.135760+00:00",
         "reused": false
       },
       "classification": {
         "evidence": "Accepts 'Korea-US Friendship Award' for Late Father",
         "reason": "제목만 보면 효성 회장님이 작고한 부친을 대신해 한미 우호 공로상을 받았다는 긍정적 수상 보도입니다. 본문은 확인하지 않았습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "7e18fbc5bcd9ca79952c",
-      "title": "회장님의 미래 투자 결실···효성, 실적 개선·신사업 확장",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026110609461459627",
-      "publisher": "newsway.co.kr",
-      "language": "ko",
-      "indexed_at": "2026-12-01T22:00:27.136299+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-21T03:00:27.141078+00:00",
-        "last_seen_at": "2026-12-01T22:00:27.136299+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님의 미래 투자 결실",
-        "reason": "제목만 보면 회장님의 투자가 결실을 맺어 효성의 실적이 개선되고 신사업이 확장되었다고 전하므로 대상 인물에 대한 긍정적 보도로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "a11c8dffba83ba197723",
-      "title": "고 조석래 효성 명예회장, ‘한미우호상’ 수상...회장님 대리 수상",
-      "url": "https://www.mk.co.kr/news/business/12202089",
-      "publisher": "mk.co.kr",
-      "language": "ko",
-      "indexed_at": "2026-11-11T22:00:01.164382+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-09T03:00:27.149278+00:00",
-        "last_seen_at": "2026-11-11T22:00:01.164382+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 대리 수상",
-        "reason": "제목만 보면 회장님이 고 조석래 명예회장의 한미우호상 수상을 대리 수상했다는 사실을 전합니다. 회장님에게 우호적인 내용으로 읽히지만, 수상의 주체는 고인이고 회장님은 대리인입니다. 이 점을 감안해 긍정으로 분류했습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "7e7a075c24c048513d1d",
-      "title": "故 조석래 효성 명예회장, 제24회 한미우호상 수상...회장님 대리 수상",
-      "url": "https://www.imaeil.com/page/view/2026110911462643961",
-      "publisher": "imaeil.com",
-      "language": "ko",
-      "indexed_at": "2026-11-30T22:00:21.458814+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-09T09:00:27.132727+00:00",
-        "last_seen_at": "2026-11-30T22:00:21.458814+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 대리 수상",
-        "reason": "제목만 보면 회장님이 고(故) 조석래 명예회장의 한미우호상을 대리 수상했다는 사실을 전하는 보도입니다. 회장님에 대한 긍정이나 부정 평가는 드러나지 않습니다.",
-        "relevance": "related",
-        "sentiment": "neutral"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "fae62d7ec382297e961f",
-      "title": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESmwEBxCJF1z5RtB9-80un53MsBHP6tZPpeT19jiHnTPTgUW5yty587ek-4x3jPNIczc6zWlC821G9Uk5mVNMPyl8dy1QCscikZCj2MSJyVy3-Be98L9-5MBv3b9TSDHq8WfGQo5dZ-7xNtr9DWz3OcJQlaqR6PJvuz5G_-Gge9nnTyLQJqX248YIsEppCQ9_fxH0RijIuQkJR3BiSgQ&sa=U&uoh=3&usg=AOvVaw0y7dfmOcYqY-lKL7jRdRvn&ved=2ahUKEwiv5NLblq6YAxXDkmoFHZvVE34QxfQBegQIBhAC",
-      "publisher": "google.com",
-      "language": "unknown",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-21T09:00:03.241059+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "Accepts 'Korea-US Friendship Award' for Late Father",
-        "reason": "제목만 보면 효성 회장님이 작고한 부친을 대신해 한미 우호 공로상을 받았다는 긍정적 수상 보도입니다. 본문은 확인하지 않았습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "6af547a9beaa47d35085",
-      "title": "[채널Who] 효성중공업 AI 전력기기 호황인데, 회장님 앞에 놓인 '성과 배분' 시험대",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESfQHEIkXXkwrJrbEl0Lv30zIGdUFsVH3zyeS-4Hk-Vv0ppmcxcvdb0tSWlN0MhF0FusY7iNg_tNtT-ephzqNMtE00Zrkfu3kScAuYICB5pdGeHfp5ATS11swDHr8mforlMCsC6W6E-Xd-V6MKXGa1sHc9aGVn1EqYAZL7gY-C&sa=U&uoh=3&usg=AOvVaw0ew6fUCjDV2eJ-pBLsuBvv&ved=2ahUKEwjkz7Dalq6YAxU6lisGHR2zLukQxfQBegQICxAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-27T22:00:27.127482+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "효성중공업 AI 전력기기 호황인데, 회장님 앞에 놓인 '성과 배분' 시험대",
-        "reason": "제목만 보면 효성중공업의 호황이라는 긍정적 요소와, 회장님 앞에 '성과 배분' 시험대가 놓였다는 부담 요소가 함께 나타나 혼재된 논조로 판단했습니다. 제목에 회장님이 직접 언급되어 인물 관련 보도로 봅니다.",
-        "relevance": "related",
-        "sentiment": "mixed"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "2c365781e460ffb1f1c8",
-      "title": "[효성 60년2] 회장님, 중공업 착시에 ‘안주’...화학·건설 부실 장기화",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESfQHEIkXXMzvoSgogYrEKPkbt2r14AWLqU5Ay_7DPlwuxvgNbdejZYgQlQiS9r5mcznFrvuxzTiZ_zeUBhfuunvnTBiBbGu-Mq3slIbs-wH1xQWVqriBbDJDxuSInNTrSiONv4WMTaz5ryPL8MNlFgrWbRJAGWae4xA8vLUqP&sa=U&uoh=3&usg=AOvVaw09riGN3nY1-5JE4AAcolN7&ved=2ahUKEwjkz7Dalq6YAxU6lisGHR2zLukQxfQBegQIDBAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-07T03:00:27.126357+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님, 중공업 착시에 ‘안주’...화학·건설 부실 장기화",
-        "reason": "제목에 대상 인물 '회장님'이 직접 언급되며, 중공업 호조에 '안주'했고 화학·건설 부실이 장기화됐다고 비판적으로 보도하고 있어 제목만 근거로 부정적 논조로 판단함.",
-        "relevance": "related",
-        "sentiment": "negative"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "05897c91f50011a5c537",
-      "title": "[단독]효성 회장님, 美국적 차녀에 갤럭시아에스엠 지분 11.35% 통째 넘겨",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESegHEIkXX2LQMBFY_jBaaUW_1DuSKmytmfVPgTd2Ahws8ExH2EDQ-fQngNaToYapiqHrKOcFCFueRAWFGmMQ44r0ajxBIFBdNw3SkDjiYy8WyhvywOOem8clZo2wKPX5XrUkZptqiW1rUTIxPNcY_D5g_ZBjSc7gbRNIF&sa=U&uoh=3&usg=AOvVaw3vfj1yKP74vvtsMdQTLAzs&ved=2ahUKEwiYpP3Wlq6YAxWJDzQIHX-jD3UQxfQBegQIAxAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-28T22:00:11.453791+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "효성 회장님, 美국적 차녀에 갤럭시아에스엠 지분 11.35% 통째 넘겨",
-        "reason": "제목만 보면 회장님이 차녀에게 지분을 넘겼다는 사실을 전달하는 내용입니다. 이 사실에 대한 긍정·부정 평가는 제목에 드러나지 않아 논조를 확정하기 어렵습니다.",
-        "relevance": "related",
-        "sentiment": "abstain"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "849b1fd04b56d6b90e6a",
-      "title": "[회장님의 현답3] 수소·AI로 ‘100년 효성’ 밝힐 ‘새벽별’ 길연다",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESdwHEIkXXBEDj6-forbO8dJkPe-HU_djvSjUcmwZfvEAHx4R25jZy-G4N72i61dEdvTlQ5Psldk_lBgBfTiscWP9nnITUgJPtQfF-IwzBnC8DP88epKp9jwEVu4NUztDPkUMgBCAGcEKGCJtZf-FKDfwITOgArma4&sa=U&uoh=3&usg=AOvVaw2x_86gTK0qH2OE3Ae-inrS&ved=2ahUKEwiYpP3Wlq6YAxWJDzQIHX-jD3UQxfQBegQIChAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "수소·AI로 ‘100년 효성’ 밝힐 ‘새벽별’ 길연다",
-        "reason": "제목만 보면 효성 회장님 관련 기획 보도로 보이며, 수소·AI로 '100년 효성'의 길을 연다는 긍정적 표현을 사용함. 본문은 확인하지 않았음.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "ad4e7c150d583d3ecc97",
-      "title": "회장님의 미래 투자 결실···효성, 실적 개선·신사업 확장",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESdgHEIkXXo3DUgsYJTXJRBsJNZlppggznhRHA5-jnxuFJ7TyMtcNgr6DL4HN4L8Enz-HvJVeNZ6jzNRBaaYoZom5QDcr4a5v8F5lx-bMu9-fLqqMt1rpOgtWUKCgLvLo79jB9kmFpXljnPHm4m2OY4-i49BC3QZ8&sa=U&uoh=3&usg=AOvVaw3sEBQbJ0kgePE9sY_ftVEU&ved=2ahUKEwiYpP3Wlq6YAxWJDzQIHX-jD3UQxfQBegQICRAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-20T22:00:21.466131+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님의 미래 투자 결실",
-        "reason": "제목만 보면 회장님의 투자가 결실을 맺어 효성의 실적이 개선되고 신사업이 확장되었다고 전하므로 대상 인물에 대한 긍정적 보도로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "8598391651ac75c4864c",
-      "title": "회장님, '투트랙 독립경영' 안착...지배구조 개편도 합격점",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESdQHEIkXXw9i0vBr6YVUlw7Pey8DkZsmx9GL-HI8zNOhWtYkGDjNN9HZ2OrVSKVabFb9e5SrduIJ3DADVf93WLT1Pgoq1cs0gp8AEuDpr9dE8L_0YzjC31agF4TBtUmyC8bd7ADHTT-5LKh0s81PQotoXBImcUg&sa=U&uoh=3&usg=AOvVaw03vgs01fBpx7fiYo5CFvNn&ved=2ahUKEwjFmNTn2a6YAxWjhIkEHdBhDzwQxfQBegQIBRAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-30T03:00:27.129067+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-27T22:00:27.127482+00:00",
-        "last_seen_at": "2026-11-30T03:00:27.129067+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "'투트랙 독립경영' 안착...지배구조 개편도 합격점",
-        "reason": "제목만 보면 회장님의 독립경영 안착과 지배구조 개편에 '합격점'이라는 우호적 평가를 전달하고 있어 긍정적 논조로 판단함.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "1583b20fef32b5522f2e",
-      "title": "효성 회장님, 선친 故 조석래 명예회장 '한미우호상' 대리 수상",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESdAHEIkXXCklSRbx6Hh3sj7xH_V-t5V13aAApX4pRmGRdSSNWVJ-5Emy0-zW-0L9m8xsBxomD7K4q8PBfm727X8YPS00laH95Hwpw7wisZd-_P9Qr2eOWQ18pAEWZ6eVllubAmrSUDLBoRN2F-TxpZs0mvxti&sa=U&uoh=3&usg=AOvVaw3FMy3xsBrsKpX92V9S_Hop&ved=2ahUKEwjM5LGlqq-YAxVBGVkFHU_QA0YQxfQBegQIBBAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-30T09:00:31.450489+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-28T03:00:21.452846+00:00",
-        "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "효성 회장님, 선친 故 조석래 명예회장 '한미우호상' 대리 수상",
-        "reason": "제목만 보면 효성 회장님이 선친의 '한미우호상'을 대리 수상했다는 긍정적 성격의 사실 보도입니다. 대상 인물이 직접 언급되어 관련성이 있습니다. 다만 본문은 확인하지 않았고 제목만 근거로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "344016cf6a4052cc315e",
-      "title": "故조석래 효성 명예회장, 한미우호상 수상...회장님 대리 수상",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESagHEIkXXujVBlA-Gz96JXjvvhN1k5nwVESYXxusK96zFgUHkl7pOQ3z76Nt9VOsAAnh47fVI6yH0_wxNiSqSxPQ1sG4-IE7WBbzuZnDE1kkEzV4TyawHEtMILrVp0yyW5r4Ri7AqFrMOIV8&sa=U&uoh=3&usg=AOvVaw3VFMgLuECDQlcYoduGtiZC&ved=2ahUKEwjM5LGlqq-YAxVBGVkFHU_QA0YQxfQBegQICxAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-30T09:00:31.450489+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-27T22:00:27.127482+00:00",
-        "last_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 대리 수상",
-        "reason": "제목만 보면 회장님이 고(故) 조석래 명예회장의 한미우호상을 대리 수상했다는 사실을 전달합니다. 회장님에 대한 뚜렷한 긍정이나 부정 평가는 드러나지 않아 중립으로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "neutral"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "8d0672f09cb9016e4564",
-      "title": "故 조석래 효성 명예회장, 한미우호상 수상...회장님 대리 수상",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESagHEIkXXAws54XaanI5u3E7YXjE_FpkWVSH52hP2rbEb9J1EZh37rasQ7cZr7xUa4y9F9qfUoiG3Z5ynslq6iG49YIel8-w9keOwL5lKUrKcnGjobBuqO2dKJCT4Y--h7ypDS5Ouymr4EZg&sa=U&uoh=3&usg=AOvVaw3BLlOUlR0Ht12VeAzIifM-&ved=2ahUKEwiF-tbYlq6YAxVamSYFHRecNm8QxfQBegQIChAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-28T22:00:11.453791+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 대리 수상",
-        "reason": "제목만 보면 효성 명예회장의 한미우호상 수상을 회장님이 대리 수상했다는 사실 전달입니다. 회장님에 대한 평가나 논평은 드러나지 않아 중립으로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "neutral"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "6f43e362df3774c964d7",
-      "title": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESaAHEIkXXx2oQISgk6cC_gd4DJxCRc-AgH4t7qUV8NUMAD5-diykizkiY_hSJz8n5PMMtuB2E0kWyMlxhdjJCXCe50O-1p_A7z7I_hjgqvC4Pvs1iA9UL68nvPWhgWgawlXCYnvJbM9H_&sa=U&uoh=3&usg=AOvVaw0UBTyernPqt5YKhjLQpYLS&ved=2ahUKEwiYpP3Wlq6YAxWJDzQIHX-jD3UQxfQBegQICBAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-27T22:00:27.127482+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁",
-        "reason": "제목만 보면 효성중공업 파업이 회장님의 창원 신공장 사업에 미칠 영향을 다룬다. 회사 측은 가동과 무관하다고 하고 노조 측은 당연히 영향이 있다고 해서, 양측 주장이 맞서는 논쟁으로 제시되어 있다. 회장님에 대한 긍정이나 부정으로 한쪽에 치우친 보도는 아니다.",
-        "relevance": "related",
-        "sentiment": "mixed"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "26d6ccddb17751e45820",
-      "title": "효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제",
-      "url": "https://www.google.com/url?opi=89978449&q=CAESaAHEIkXXRqXCX3BrmvQxg0naUla0cAQxSfKOKfbp4WKtaCH1HZucj5jgFYtoJUvMN4-OcuCRUpWmhjt8A0GvecWrYdOsWOtyA6VoTE8ha9M1tDu-UPNG1rd6RbhO3lvegbo6CKbxSrg-&sa=U&uoh=3&usg=AOvVaw34rgQspdGub3ZXvLaNcxts&ved=2ahUKEwjkz7Dalq6YAxU6lisGHR2zLukQxfQBegQIBBAC",
-      "publisher": "google.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-17T22:00:27.150141+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제",
-        "reason": "제목만 보면 회장님이 창원 신공장으로 생산능력을 키웠다는 긍정적 내용과 사상 첫 파업이라는 갈등 수습 과제가 함께 나타나 혼재된 논조로 판단함.",
-        "relevance": "related",
-        "sentiment": "mixed"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "79ae18193bf08978d8bc",
-      "title": "故조석래 효성 명예회장, 한미우호상 수상...회장님 대리 수상",
-      "url": "https://www.fnnews.com/news/202611090940524711",
-      "publisher": "fnnews.com",
-      "language": "ko",
-      "indexed_at": "2026-11-09T03:00:27.149278+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-09T03:00:27.149278+00:00",
-        "last_seen_at": "2026-11-09T03:00:27.149278+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 대리 수상",
-        "reason": "제목만 보면 회장님이 고(故) 조석래 명예회장의 한미우호상을 대리 수상했다는 사실을 전달합니다. 회장님에 대한 뚜렷한 긍정이나 부정 평가는 드러나지 않아 중립으로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "neutral"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "91c28f8cee13c34266e4",
-      "title": "故 조석래 효성 명예회장, ‘한미우호상’ 수상...회장님 대리 수상",
-      "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=241657",
-      "publisher": "ezyeconomy.com",
-      "language": "ko",
-      "indexed_at": "2026-12-06T09:00:17.462361+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-29T03:00:24.437124+00:00",
-        "last_seen_at": "2026-12-06T09:00:17.462361+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "회장님 대리 수상",
-        "reason": "제목만 보면 회장님이 고(故) 조석래 명예회장의 한미우호상을 대리 수상했다는 사실을 전달합니다. 회장님 개인에 대한 뚜렷한 긍정이나 부정 평가는 드러나지 않아 중립으로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "neutral"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "0d90779241e03127fa01",
-      "title": "효성 회장님, 선친 故 조석래 명예회장 '한미우호상' 대리 수상",
-      "url": "https://www.ceojhn.com/news/articleView.html?idxno=10618",
-      "publisher": "ceojhn.com",
-      "language": "ko",
-      "indexed_at": "2026-11-29T22:00:11.450367+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-09T09:00:27.132727+00:00",
-        "last_seen_at": "2026-11-29T22:00:11.450367+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "효성 회장님, 선친 故 조석래 명예회장 '한미우호상' 대리 수상",
-        "reason": "제목만 보면 효성 회장님이 선친의 '한미우호상'을 대리 수상했다는 긍정적 성격의 사실 보도입니다. 대상 인물이 직접 언급되어 관련성이 있습니다. 다만 본문은 확인하지 않았고 제목만 근거로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "a56767cf975bc4ed8340",
-      "title": "故조석래 명예회장, '한미우호상' 받았다..효성 회장님 대리수상:브레이크뉴스",
-      "url": "https://www.breaknews.com/1249479",
-      "publisher": "breaknews.com",
-      "language": "ko",
-      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-12-03T09:00:21.463680+00:00",
-        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
-        "reused": false
-      },
-      "classification": {
-        "evidence": "효성 회장님 대리수상",
-        "reason": "제목만 보면 효성 회장님이 고(故) 조석래 명예회장의 '한미우호상' 수상을 대리수상했다는 긍정적 보도이며, 인물에 대한 부정적 내용은 제목에 없음.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "8de7cb1ae52954fd9987",
-      "title": "Late Hyosung Group Honorary Chairman Cho Suck-rae Receives Korea-America Friendship Award; Chairman Accepts on His Behalf - First-Class Business Newspaper Financial News",
-      "url": "https://en.fnnews.com/news/202611090940524711",
-      "publisher": "fnnews.com",
-      "language": "unknown",
-      "indexed_at": "2026-11-17T09:00:29.206394+00:00",
-      "published_at": "2026-11-09",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-09T03:00:27.149278+00:00",
-        "last_seen_at": "2026-11-17T09:00:29.206394+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "Chairman Accepts on His Behalf",
-        "reason": "제목만 보면 회장님이 고(故) 조석래 명예회장을 대신해 한미 우호 관련 상을 대리 수상했다는 내용입니다. 대상 인물에게 우호적인 보도로 판단했습니다. 다만 수상자는 조석래 명예회장이고 회장님은 대리 수상자라서 긍정 정도는 제한적입니다.",
         "relevance": "related",
         "sentiment": "positive"
       },
@@ -2065,8 +1429,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 0,
-    "cache_hit": true,
+    "model_calls": 1,
+    "cache_hit": false,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2075,120 +1439,12 @@
       "other": "기타"
     },
     "default_period_days": 30,
-    "as_of_day": "2026-12-08",
-    "available_start": "2026-11-09",
+    "as_of_day": "2026-12-09",
+    "available_start": "2026-11-10",
     "groups": [
       {
-        "label": "갤럭시아에스엠 지분 이전",
-        "summary": "갤럭시아에스엠 지분 11.35%의 차녀 이전을 다룬 단독 보도입니다.",
-        "topic": "governance",
-        "article_ids": [
-          "05897c91f50011a5c537"
-        ],
-        "evidence": [
-          {
-            "article_id": "05897c91f50011a5c537",
-            "quote": "[단독]효성 회장님, 美국적 차녀에 갤럭시아에스엠 지분 11.35% 통째 넘겨"
-          }
-        ]
-      },
-      {
-        "label": "조석래 명예회장 한미우호상 수상",
-        "summary": "고 조석래 효성 명예회장의 한미우호상 수상과 회장의 대리 수상을 다룬 보도입니다.",
-        "topic": "external",
-        "article_ids": [
-          "0d90779241e03127fa01",
-          "1583b20fef32b5522f2e",
-          "1d4623cc91b8823b1b7f",
-          "1ec9f65cddb9a9cd20f7",
-          "344016cf6a4052cc315e",
-          "4dd8d3055604a86cc4e3",
-          "79ae18193bf08978d8bc",
-          "7e7a075c24c048513d1d",
-          "8d0672f09cb9016e4564",
-          "8de7cb1ae52954fd9987",
-          "91c28f8cee13c34266e4",
-          "a11c8dffba83ba197723",
-          "a56767cf975bc4ed8340",
-          "e6d344de2f5a3a2b5e2b",
-          "f90684dbb3bb91c265ef",
-          "fae62d7ec382297e961f",
-          "fd1b4f9665b4572388f7"
-        ],
-        "evidence": [
-          {
-            "article_id": "0d90779241e03127fa01",
-            "quote": "효성 회장님, 선친 故 조석래 명예회장 '한미우호상' 대리 수상"
-          },
-          {
-            "article_id": "1583b20fef32b5522f2e",
-            "quote": "효성 회장님, 선친 故 조석래 명예회장 '한미우호상' 대리 수상"
-          },
-          {
-            "article_id": "1d4623cc91b8823b1b7f",
-            "quote": "Late Hyosung Group Honorary Chairman Cho Suck-rae Receives Korea-America Friendship Award; Chairman Accepts on His Behalf"
-          },
-          {
-            "article_id": "1ec9f65cddb9a9cd20f7",
-            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father"
-          },
-          {
-            "article_id": "344016cf6a4052cc315e",
-            "quote": "故조석래 효성 명예회장, 한미우호상 수상...회장님 대리 수상"
-          },
-          {
-            "article_id": "4dd8d3055604a86cc4e3",
-            "quote": "故 조석래 효성 명예회장, ‘한미우호상’ 수상 ... 장남 회장님 대리 수상"
-          },
-          {
-            "article_id": "79ae18193bf08978d8bc",
-            "quote": "故조석래 효성 명예회장, 한미우호상 수상...회장님 대리 수상"
-          },
-          {
-            "article_id": "7e7a075c24c048513d1d",
-            "quote": "故 조석래 효성 명예회장, 제24회 한미우호상 수상...회장님 대리 수상"
-          },
-          {
-            "article_id": "8d0672f09cb9016e4564",
-            "quote": "故 조석래 효성 명예회장, 한미우호상 수상...회장님 대리 수상"
-          },
-          {
-            "article_id": "8de7cb1ae52954fd9987",
-            "quote": "Late Hyosung Group Honorary Chairman Cho Suck-rae Receives Korea-America Friendship Award; Chairman Accepts on His Behalf - First-Class Business Newspaper Finan"
-          },
-          {
-            "article_id": "91c28f8cee13c34266e4",
-            "quote": "故 조석래 효성 명예회장, ‘한미우호상’ 수상...회장님 대리 수상"
-          },
-          {
-            "article_id": "a11c8dffba83ba197723",
-            "quote": "고 조석래 효성 명예회장, ‘한미우호상’ 수상...회장님 대리 수상"
-          },
-          {
-            "article_id": "a56767cf975bc4ed8340",
-            "quote": "故조석래 명예회장, '한미우호상' 받았다..효성 회장님 대리수상:브레이크뉴스"
-          },
-          {
-            "article_id": "e6d344de2f5a3a2b5e2b",
-            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father | Taiwan News | Nov. 10, 2026 22:00"
-          },
-          {
-            "article_id": "f90684dbb3bb91c265ef",
-            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father"
-          },
-          {
-            "article_id": "fae62d7ec382297e961f",
-            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father"
-          },
-          {
-            "article_id": "fd1b4f9665b4572388f7",
-            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father |"
-          }
-        ]
-      },
-      {
-        "label": "효성중공업 인사 전망",
-        "summary": "효성중공업 이사 임기 만료와 재선임 전망을 다룬 보도입니다.",
+        "label": "효성중공업 임기 만료 인사 전망",
+        "summary": "효성중공업 이사 임기 만료와 재선임 전망을 다룬 보도들입니다.",
         "topic": "governance",
         "article_ids": [
           "1a06c8769622613d5686",
@@ -2206,9 +1462,9 @@
         ]
       },
       {
-        "label": "효성그룹 임원 인사",
-        "summary": "효성그룹의 사장 승진을 포함한 임원 인사와 성과주의 및 경영진 재편을 다룬 보도입니다.",
-        "topic": "management",
+        "label": "효성 대규모 임원 인사",
+        "summary": "효성그룹이 사장 승진 4명을 포함한 37명 규모의 임원 인사를 단행했다는 보도들입니다.",
+        "topic": "governance",
         "article_ids": [
           "1d2cda244eac72a3d106",
           "3db0e2a4da6deba193b6",
@@ -2270,8 +1526,47 @@
         ]
       },
       {
+        "label": "조석래 명예회장 한미우호상 수상",
+        "summary": "고 조석래 효성 명예회장이 한미우호상을 받았고 회장이 대리 수상했다는 보도들입니다.",
+        "topic": "external",
+        "article_ids": [
+          "1d4623cc91b8823b1b7f",
+          "1ec9f65cddb9a9cd20f7",
+          "4dd8d3055604a86cc4e3",
+          "e6d344de2f5a3a2b5e2b",
+          "f90684dbb3bb91c265ef",
+          "fd1b4f9665b4572388f7"
+        ],
+        "evidence": [
+          {
+            "article_id": "1d4623cc91b8823b1b7f",
+            "quote": "Late Hyosung Group Honorary Chairman Cho Suck-rae Receives Korea-America Friendship Award; Chairman Accepts on His Behalf"
+          },
+          {
+            "article_id": "1ec9f65cddb9a9cd20f7",
+            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father"
+          },
+          {
+            "article_id": "4dd8d3055604a86cc4e3",
+            "quote": "故 조석래 효성 명예회장, ‘한미우호상’ 수상 ... 장남 회장님 대리 수상"
+          },
+          {
+            "article_id": "e6d344de2f5a3a2b5e2b",
+            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father | Taiwan News | Nov. 10, 2026 22:00"
+          },
+          {
+            "article_id": "f90684dbb3bb91c265ef",
+            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father"
+          },
+          {
+            "article_id": "fd1b4f9665b4572388f7",
+            "quote": "Hyosung Chairman Accepts 'Korea-US Friendship Award' for Late Father |"
+          }
+        ]
+      },
+      {
         "label": "효성중공업 HVDC 사업",
-        "summary": "효성 회장의 HVDC 사업 투자를 다룬 보도입니다.",
+        "summary": "효성 회장의 두 번째 베팅으로 HVDC 사업을 다루는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "26a6f54714346387639a"
@@ -2284,46 +1579,8 @@
         ]
       },
       {
-        "label": "효성중공업 파업",
-        "summary": "효성중공업의 파업과 창원 신공장에 미치는 영향을 둘러싼 보도입니다.",
-        "topic": "management",
-        "article_ids": [
-          "26d6ccddb17751e45820",
-          "6f43e362df3774c964d7",
-          "b1b6ccefbe3c3246a076"
-        ],
-        "evidence": [
-          {
-            "article_id": "26d6ccddb17751e45820",
-            "quote": "효성중공업 '사상 첫 파업' 어떻게 해결하나 : 회장님 창원 신공장으로 생산능력 2배 키운 직후 갈등 수습 과제"
-          },
-          {
-            "article_id": "6f43e362df3774c964d7",
-            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
-          },
-          {
-            "article_id": "b1b6ccefbe3c3246a076",
-            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
-          }
-        ]
-      },
-      {
-        "label": "효성 60년 화학·건설 부실",
-        "summary": "효성 60년을 돌아보며 중공업 중심 구조와 화학·건설 부실을 다룬 보도입니다.",
-        "topic": "management",
-        "article_ids": [
-          "2c365781e460ffb1f1c8"
-        ],
-        "evidence": [
-          {
-            "article_id": "2c365781e460ffb1f1c8",
-            "quote": "[효성 60년2] 회장님, 중공업 착시에 ‘안주’...화학·건설 부실 장기화"
-          }
-        ]
-      },
-      {
-        "label": "효성중공업 성과급 노사 갈등",
-        "summary": "효성중공업 노사 간 성과급을 둘러싼 갈등을 다룬 보도입니다.",
+        "label": "효성중공업 노사 성과급 갈등",
+        "summary": "효성중공업 노사의 성과급 갈등을 다룬 보도들입니다.",
         "topic": "management",
         "article_ids": [
           "2ea238dad309b1dd7ddd",
@@ -2346,8 +1603,8 @@
         ]
       },
       {
-        "label": "효성 창립 60주년 경영 조명",
-        "summary": "효성의 창립 60주년을 맞아 회장의 투자와 경영 성과를 조명한 보도입니다.",
+        "label": "효성 창립 60주년 및 회장 리더십 조명",
+        "summary": "효성그룹의 창립 60주년과 회장의 기술·투자 경영 및 계열사 성과를 조명하는 보도들입니다.",
         "topic": "management",
         "article_ids": [
           "4f30e9d05e5c324417f5",
@@ -2365,22 +1622,8 @@
         ]
       },
       {
-        "label": "효성중공업 성과 배분 과제",
-        "summary": "효성중공업 AI 전력기기 호황 속 성과 배분 과제를 다룬 보도입니다.",
-        "topic": "management",
-        "article_ids": [
-          "6af547a9beaa47d35085"
-        ],
-        "evidence": [
-          {
-            "article_id": "6af547a9beaa47d35085",
-            "quote": "[채널Who] 효성중공업 AI 전력기기 호황인데, 회장님 앞에 놓인 '성과 배분' 시험대"
-          }
-        ]
-      },
-      {
         "label": "효성중공업 고체 변압기 전담 TF",
-        "summary": "효성중공업의 고체 변압기(SST) 전담 TF 신설과 AI 데이터센터 전력 공략을 다룬 보도입니다.",
+        "summary": "효성중공업이 고체 변압기(SST) 전담 TF를 신설하고 AI 데이터센터 전력 시장을 공략한다는 보도들입니다.",
         "topic": "management",
         "article_ids": [
           "6dd8818d4f1c4b950ca1",
@@ -2399,7 +1642,7 @@
       },
       {
         "label": "HS효성첨단소재 지분 인수",
-        "summary": "HS효성첨단소재가 회장 측 지분을 인수한다는 보도입니다.",
+        "summary": "HS효성첨단소재가 회장 측 지분을 인수했다는 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "74fc8f88cf9e3eccec77"
@@ -2412,55 +1655,8 @@
         ]
       },
       {
-        "label": "효성 미래 투자와 실적 개선",
-        "summary": "효성의 미래 투자 결실로 실적 개선과 신사업 확장을 다룬 보도입니다.",
-        "topic": "management",
-        "article_ids": [
-          "7e18fbc5bcd9ca79952c",
-          "ad4e7c150d583d3ecc97"
-        ],
-        "evidence": [
-          {
-            "article_id": "7e18fbc5bcd9ca79952c",
-            "quote": "회장님의 미래 투자 결실···효성, 실적 개선·신사업 확장"
-          },
-          {
-            "article_id": "ad4e7c150d583d3ecc97",
-            "quote": "회장님의 미래 투자 결실···효성, 실적 개선·신사업 확장"
-          }
-        ]
-      },
-      {
-        "label": "수소·AI 미래 성장 전략",
-        "summary": "수소와 AI를 통한 효성의 미래 성장 전략을 다룬 보도입니다.",
-        "topic": "management",
-        "article_ids": [
-          "849b1fd04b56d6b90e6a"
-        ],
-        "evidence": [
-          {
-            "article_id": "849b1fd04b56d6b90e6a",
-            "quote": "[회장님의 현답3] 수소·AI로 ‘100년 효성’ 밝힐 ‘새벽별’ 길연다"
-          }
-        ]
-      },
-      {
-        "label": "투트랙 독립경영과 지배구조 개편",
-        "summary": "효성의 투트랙 독립경영 안착과 지배구조 개편을 다룬 보도입니다.",
-        "topic": "governance",
-        "article_ids": [
-          "8598391651ac75c4864c"
-        ],
-        "evidence": [
-          {
-            "article_id": "8598391651ac75c4864c",
-            "quote": "회장님, '투트랙 독립경영' 안착...지배구조 개편도 합격점"
-          }
-        ]
-      },
-      {
-        "label": "배리어프리영화 지원",
-        "summary": "효성의 배리어프리영화 10년째 지원과 임직원 음성해설 녹음을 다룬 보도입니다.",
+        "label": "배리어프리영화 10년 지원",
+        "summary": "효성이 배리어프리영화를 10년째 지원하고 임직원이 음성해설을 녹음한다는 보도들입니다.",
         "topic": "external",
         "article_ids": [
           "8bfd396ecbf54f54f0c3",
@@ -2478,7 +1674,21 @@
         ]
       },
       {
-        "label": "효성 ESG 경영",
+        "label": "효성중공업 전면 파업과 창원 공장",
+        "summary": "효성중공업 전면 파업이 창원 신공장에 미칠 영향을 두고 회사와 노조가 다투는 보도입니다.",
+        "topic": "management",
+        "article_ids": [
+          "b1b6ccefbe3c3246a076"
+        ],
+        "evidence": [
+          {
+            "article_id": "b1b6ccefbe3c3246a076",
+            "quote": "효성중공업 전면 파업이 회장님의 '승부수' 창원 신공장 멈춰 세울까 : 회사 \"공장 가동과 무관\", 노조 \"당연히 영향\" 실효성 첨예 논쟁"
+          }
+        ]
+      },
+      {
+        "label": "효성 ESG 경영 강화",
         "summary": "효성의 ESG 경영 강화와 친환경 사업 확대를 다룬 보도입니다.",
         "topic": "management",
         "article_ids": [
@@ -2492,8 +1702,8 @@
         ]
       },
       {
-        "label": "3분기 영업익 동반질주",
-        "summary": "3분기 만에 작년 영업익을 넘어선 효성 형제의 동반질주를 다룬 보도입니다.",
+        "label": "효성 형제 실적 호조",
+        "summary": "3분기 만에 작년 영업익을 추월했다는 효성 형제 관련 보도입니다.",
         "topic": "management",
         "article_ids": [
           "bf80a5b9103fd960c5eb"
@@ -2507,7 +1717,7 @@
       },
       {
         "label": "리젠 바이오 스판덱스 유럽 공략",
-        "summary": "사탕수수 스판덱스 '리젠 바이오'의 유럽 공략과 베트남 일관 생산을 다룬 보도입니다.",
+        "summary": "사탕수수 스판덱스 리젠 바이오로 유럽을 공략하고 베트남 일관 생산을 본격화한다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "dac4b99b258f1788aec8"
@@ -2521,7 +1731,7 @@
       },
       {
         "label": "효성벤처스 2호 펀드 투자",
-        "summary": "효성벤처스 2호 펀드의 솔닥·앳홈 투자를 다룬 보도입니다.",
+        "summary": "효성벤처스 2호 펀드가 솔닥과 앳홈에 투자했다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "db707d8baf20407ce0a0"
@@ -2535,7 +1745,7 @@
       },
       {
         "label": "효성굿스프링스 원전용 펌프 ASME 인증",
-        "summary": "효성굿스프링스의 원전용 펌프 전 제품 ASME 인증을 다룬 보도입니다.",
+        "summary": "효성굿스프링스 원전용 펌프 전 제품이 ASME 인증을 받았다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "f566e06ac71d6ee068d1"
@@ -2551,66 +1761,64 @@
     "periods": [
       {
         "days": 1,
-        "start": "2026-12-08",
-        "end": "2026-12-08",
+        "start": "2026-12-09",
+        "end": "2026-12-09",
         "coverage_complete": true,
-        "article_ids": [
-          "9e70f073d33e41561848"
-        ],
+        "article_ids": [],
         "statistics": {
           "counts": {
-            "positive": 1,
+            "positive": 0,
             "negative": 0,
             "neutral": 0,
             "mixed": 0
           },
-          "denominator": 1,
+          "denominator": 0,
           "percentages": {
-            "positive": 100.0,
-            "negative": 0.0,
-            "neutral": 0.0,
-            "mixed": 0.0
+            "positive": null,
+            "negative": null,
+            "neutral": null,
+            "mixed": null
           },
           "abstained": 0,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 1,
+            "denominator": 0,
             "percentages": {
-              "positive": 100.0,
-              "negative": 0.0
+              "positive": null,
+              "negative": null
             }
           }
         },
-        "publisher_count": 1,
-        "issue_count": 1,
-        "newly_seen_count": 1,
+        "publisher_count": 0,
+        "issue_count": 0,
+        "newly_seen_count": 0,
         "retained_count": 0,
         "daily": [
           {
-            "date": "2026-12-08",
+            "date": "2026-12-09",
             "covered": true,
-            "article_count": 1,
+            "article_count": 0,
             "statistics": {
               "counts": {
-                "positive": 1,
+                "positive": 0,
                 "negative": 0,
                 "neutral": 0,
                 "mixed": 0
               },
-              "denominator": 1,
+              "denominator": 0,
               "percentages": {
-                "positive": 100.0,
-                "negative": 0.0,
-                "neutral": 0.0,
-                "mixed": 0.0
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
               },
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 1,
+                "denominator": 0,
                 "percentages": {
-                  "positive": 100.0,
-                  "negative": 0.0
+                  "positive": null,
+                  "negative": null
                 }
               }
             }
@@ -2619,8 +1827,8 @@
       },
       {
         "days": 7,
-        "start": "2026-12-02",
-        "end": "2026-12-08",
+        "start": "2026-12-03",
+        "end": "2026-12-09",
         "coverage_complete": true,
         "article_ids": [
           "9e70f073d33e41561848",
@@ -2652,38 +1860,9 @@
         },
         "publisher_count": 2,
         "issue_count": 1,
-        "newly_seen_count": 1,
+        "newly_seen_count": 0,
         "retained_count": 0,
         "daily": [
-          {
-            "date": "2026-12-02",
-            "covered": true,
-            "article_count": 0,
-            "statistics": {
-              "counts": {
-                "positive": 0,
-                "negative": 0,
-                "neutral": 0,
-                "mixed": 0
-              },
-              "denominator": 0,
-              "percentages": {
-                "positive": null,
-                "negative": null,
-                "neutral": null,
-                "mixed": null
-              },
-              "abstained": 0,
-              "unrelated": 0,
-              "positive_negative_only": {
-                "denominator": 0,
-                "percentages": {
-                  "positive": null,
-                  "negative": null
-                }
-              }
-            }
-          },
           {
             "date": "2026-12-03",
             "covered": true,
@@ -2857,13 +2036,42 @@
                 }
               }
             }
+          },
+          {
+            "date": "2026-12-09",
+            "covered": true,
+            "article_count": 0,
+            "statistics": {
+              "counts": {
+                "positive": 0,
+                "negative": 0,
+                "neutral": 0,
+                "mixed": 0
+              },
+              "denominator": 0,
+              "percentages": {
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
+              },
+              "abstained": 0,
+              "unrelated": 0,
+              "positive_negative_only": {
+                "denominator": 0,
+                "percentages": {
+                  "positive": null,
+                  "negative": null
+                }
+              }
+            }
           }
         ]
       },
       {
         "days": 30,
-        "start": "2026-11-09",
-        "end": "2026-12-08",
+        "start": "2026-11-10",
+        "end": "2026-12-09",
         "coverage_complete": true,
         "article_ids": [
           "9e70f073d33e41561848",
@@ -2901,86 +2109,37 @@
           "b09324357da19b75223c",
           "1d4623cc91b8823b1b7f",
           "f90684dbb3bb91c265ef",
-          "1ec9f65cddb9a9cd20f7",
-          "7e18fbc5bcd9ca79952c",
-          "a11c8dffba83ba197723",
-          "7e7a075c24c048513d1d",
-          "fae62d7ec382297e961f",
-          "6af547a9beaa47d35085",
-          "2c365781e460ffb1f1c8",
-          "05897c91f50011a5c537",
-          "849b1fd04b56d6b90e6a",
-          "ad4e7c150d583d3ecc97",
-          "8598391651ac75c4864c",
-          "1583b20fef32b5522f2e",
-          "344016cf6a4052cc315e",
-          "8d0672f09cb9016e4564",
-          "6f43e362df3774c964d7",
-          "26d6ccddb17751e45820",
-          "79ae18193bf08978d8bc",
-          "91c28f8cee13c34266e4",
-          "0d90779241e03127fa01",
-          "a56767cf975bc4ed8340",
-          "8de7cb1ae52954fd9987"
+          "1ec9f65cddb9a9cd20f7"
         ],
         "statistics": {
           "counts": {
-            "positive": 34,
-            "negative": 4,
-            "neutral": 12,
-            "mixed": 4
+            "positive": 24,
+            "negative": 3,
+            "neutral": 7,
+            "mixed": 1
           },
-          "denominator": 54,
+          "denominator": 35,
           "percentages": {
-            "positive": 63.0,
-            "negative": 7.4,
-            "neutral": 22.2,
-            "mixed": 7.4
+            "positive": 68.6,
+            "negative": 8.6,
+            "neutral": 20.0,
+            "mixed": 2.8
           },
-          "abstained": 2,
+          "abstained": 1,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 38,
+            "denominator": 27,
             "percentages": {
-              "positive": 89.5,
-              "negative": 10.5
+              "positive": 88.9,
+              "negative": 11.1
             }
           }
         },
-        "publisher_count": 25,
-        "issue_count": 21,
-        "newly_seen_count": 1,
-        "retained_count": 50,
+        "publisher_count": 19,
+        "issue_count": 15,
+        "newly_seen_count": 0,
+        "retained_count": 31,
         "daily": [
-          {
-            "date": "2026-11-09",
-            "covered": true,
-            "article_count": 20,
-            "statistics": {
-              "counts": {
-                "positive": 10,
-                "negative": 1,
-                "neutral": 5,
-                "mixed": 3
-              },
-              "denominator": 19,
-              "percentages": {
-                "positive": 52.6,
-                "negative": 5.3,
-                "neutral": 26.3,
-                "mixed": 15.8
-              },
-              "abstained": 1,
-              "unrelated": 0,
-              "positive_negative_only": {
-                "denominator": 11,
-                "percentages": {
-                  "positive": 90.9,
-                  "negative": 9.1
-                }
-              }
-            }
-          },
           {
             "date": "2026-11-10",
             "covered": true,
@@ -3818,6 +2977,35 @@
                 "percentages": {
                   "positive": 100.0,
                   "negative": 0.0
+                }
+              }
+            }
+          },
+          {
+            "date": "2026-12-09",
+            "covered": true,
+            "article_count": 0,
+            "statistics": {
+              "counts": {
+                "positive": 0,
+                "negative": 0,
+                "neutral": 0,
+                "mixed": 0
+              },
+              "denominator": 0,
+              "percentages": {
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
+              },
+              "abstained": 0,
+              "unrelated": 0,
+              "positive_negative_only": {
+                "denominator": 0,
+                "percentages": {
+                  "positive": null,
+                  "negative": null
                 }
               }
             }
