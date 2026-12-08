@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-08T03:01:47.841519+00:00",
-  "collection_checked_at": "2026-12-08T03:00:11.456010+00:00",
+  "generated_at": "2026-12-08T09:01:56.794076+00:00",
+  "collection_checked_at": "2026-12-08T09:00:27.137373+00:00",
   "window_start": "2026-11-08T15:00:00+00:00",
-  "window_end": "2026-12-08T03:00:11.456010+00:00",
+  "window_end": "2026-12-08T09:00:27.137373+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -33,8 +33,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
-    "model_calls": 1,
-    "cache_hits": 55,
+    "model_calls": 0,
+    "cache_hits": 56,
     "failed_articles": 0
   },
   "statistics": {
@@ -720,13 +720,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-08T03:00:11.456010+00:00",
+      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-08T03:00:11.456010+00:00",
+        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
         "reused": false
       },
       "classification": {
@@ -744,13 +744,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-08T03:00:11.456010+00:00",
+      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-08T03:00:11.456010+00:00",
+        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
         "reused": false
       },
       "classification": {
@@ -864,13 +864,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-08T03:00:11.456010+00:00",
+      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-08T03:00:11.456010+00:00",
+        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
         "reused": false
       },
       "classification": {
@@ -1488,13 +1488,13 @@
       "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
       "publisher": "naver.com",
       "language": "ko",
-      "indexed_at": "2026-12-08T03:00:11.456010+00:00",
+      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
       "published_at": "2026-11-11",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-12-08T03:00:11.456010+00:00",
+        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
         "reused": false
       },
       "classification": {
@@ -1560,14 +1560,14 @@
       "url": "https://finance.yahoo.com/economy/policy/articles/hyosung-chairman-cho-hyun-joon-140000796.html",
       "publisher": "yahoo.com",
       "language": "unknown",
-      "indexed_at": "2026-12-07T22:00:41.272935+00:00",
+      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
       "published_at": "2026-11-10",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
-        "last_seen_at": "2026-12-07T22:00:41.272935+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "Accepts 'Korea-US Friendship Award' for Late Father",
@@ -2016,13 +2016,13 @@
       "url": "https://www.breaknews.com/1249479",
       "publisher": "breaknews.com",
       "language": "ko",
-      "indexed_at": "2026-12-08T03:00:11.456010+00:00",
+      "indexed_at": "2026-12-08T09:00:27.137373+00:00",
       "published_at": "2026-11-09",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-03T09:00:21.463680+00:00",
-        "last_seen_at": "2026-12-08T03:00:11.456010+00:00",
+        "last_seen_at": "2026-12-08T09:00:27.137373+00:00",
         "reused": false
       },
       "classification": {
@@ -2065,8 +2065,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2950,7 +2950,7 @@
         "publisher_count": 25,
         "issue_count": 21,
         "newly_seen_count": 1,
-        "retained_count": 51,
+        "retained_count": 50,
         "daily": [
           {
             "date": "2026-11-09",
