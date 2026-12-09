@@ -2,7 +2,7 @@
   "schema_version": 2,
   "sample": true,
   "human_reviewed": false,
-  "status": "ok",
+  "status": "partial",
   "target": {
     "name": "회장님",
     "organization": "효성"
@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-09T03:01:58.413159+00:00",
-  "collection_checked_at": "2026-12-09T03:00:27.120312+00:00",
+  "generated_at": "2026-12-09T09:02:05.030286+00:00",
+  "collection_checked_at": "2026-12-09T09:00:26.970558+00:00",
   "window_start": "2026-11-09T15:00:00+00:00",
-  "window_end": "2026-12-09T03:00:27.120312+00:00",
+  "window_end": "2026-12-09T09:00:26.970558+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -24,7 +24,9 @@
   "article_count": 36,
   "publisher_count": 19,
   "publisher_goal": 5,
-  "warnings": [],
+  "warnings": [
+    "upstream_limit_reached"
+  ],
   "source_attribution": {
     "name": "Tavily 뉴스 검색 · 언론사 사이트맵·RSS · 원문 언론사",
     "url": "https://tavily.com/"
@@ -564,13 +566,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-09T03:00:27.120312+00:00",
+      "indexed_at": "2026-12-09T09:00:26.970558+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-09T03:00:27.120312+00:00",
+        "last_seen_at": "2026-12-09T09:00:26.970558+00:00",
         "reused": false
       },
       "classification": {
@@ -588,13 +590,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-09T03:00:27.120312+00:00",
+      "indexed_at": "2026-12-09T09:00:26.970558+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-09T03:00:27.120312+00:00",
+        "last_seen_at": "2026-12-09T09:00:26.970558+00:00",
         "reused": false
       },
       "classification": {
@@ -708,13 +710,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-09T03:00:27.120312+00:00",
+      "indexed_at": "2026-12-09T09:00:26.970558+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-09T03:00:27.120312+00:00",
+        "last_seen_at": "2026-12-09T09:00:26.970558+00:00",
         "reused": false
       },
       "classification": {
@@ -1332,13 +1334,13 @@
       "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224472998932&redirect=Dlog",
       "publisher": "naver.com",
       "language": "ko",
-      "indexed_at": "2026-12-09T03:00:27.120312+00:00",
+      "indexed_at": "2026-12-09T09:00:26.970558+00:00",
       "published_at": "2026-11-11",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-11T09:00:10.618783+00:00",
-        "last_seen_at": "2026-12-09T03:00:27.120312+00:00",
+        "last_seen_at": "2026-12-09T09:00:26.970558+00:00",
         "reused": false
       },
       "classification": {
@@ -1404,13 +1406,13 @@
       "url": "https://finance.yahoo.com/economy/policy/articles/hyosung-chairman-cho-hyun-joon-140000796.html",
       "publisher": "yahoo.com",
       "language": "unknown",
-      "indexed_at": "2026-12-09T03:00:27.120312+00:00",
+      "indexed_at": "2026-12-09T09:00:26.970558+00:00",
       "published_at": "2026-11-10",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-21T22:00:18.203013+00:00",
-        "last_seen_at": "2026-12-09T03:00:27.120312+00:00",
+        "last_seen_at": "2026-12-09T09:00:26.970558+00:00",
         "reused": false
       },
       "classification": {
