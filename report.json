@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-12T03:01:44.839030+00:00",
-  "collection_checked_at": "2026-12-12T03:00:18.465011+00:00",
+  "generated_at": "2026-12-12T09:02:17.563532+00:00",
+  "collection_checked_at": "2026-12-12T09:00:51.453122+00:00",
   "window_start": "2026-11-12T15:00:00+00:00",
-  "window_end": "2026-12-12T03:00:18.465011+00:00",
+  "window_end": "2026-12-12T09:00:51.453122+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -512,13 +512,13 @@
       "url": "http://www.newskr.kr/news/articleView.html?idxno=108818",
       "publisher": "newskr.kr",
       "language": "ko",
-      "indexed_at": "2026-12-12T03:00:18.465011+00:00",
+      "indexed_at": "2026-12-12T09:00:51.453122+00:00",
       "published_at": "2026-12-11",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-11T09:00:25.035542+00:00",
-        "last_seen_at": "2026-12-12T03:00:18.465011+00:00",
+        "last_seen_at": "2026-12-12T09:00:51.453122+00:00",
         "reused": false
       },
       "classification": {
@@ -536,13 +536,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-12T03:00:18.465011+00:00",
+      "indexed_at": "2026-12-12T09:00:51.453122+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-12T03:00:18.465011+00:00",
+        "last_seen_at": "2026-12-12T09:00:51.453122+00:00",
         "reused": false
       },
       "classification": {
@@ -608,13 +608,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-12T03:00:18.465011+00:00",
+      "indexed_at": "2026-12-12T09:00:51.453122+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-12T03:00:18.465011+00:00",
+        "last_seen_at": "2026-12-12T09:00:51.453122+00:00",
         "reused": false
       },
       "classification": {
@@ -872,13 +872,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260093",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-12T03:00:18.465011+00:00",
+      "indexed_at": "2026-12-12T09:00:51.453122+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-12T03:00:18.465011+00:00",
+        "last_seen_at": "2026-12-12T09:00:51.453122+00:00",
         "reused": false
       },
       "classification": {
@@ -1287,7 +1287,7 @@
       "observation": {
         "first_seen_at": "2026-12-12T03:00:18.465011+00:00",
         "last_seen_at": "2026-12-12T03:00:18.465011+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님, ESG 경영 강화...효성, 친환경 사업 확대·실적 개선",
@@ -1352,14 +1352,14 @@
       "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082564",
       "publisher": "newsclaim.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-06T09:00:17.462361+00:00",
+      "indexed_at": "2026-12-12T09:00:51.453122+00:00",
       "published_at": "2026-11-13",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-05T03:00:41.450419+00:00",
-        "last_seen_at": "2026-12-06T09:00:17.462361+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-12T09:00:51.453122+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "회장님·최윤수 내년 3월 임기 만료",
@@ -1401,8 +1401,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
