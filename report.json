@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-12T22:01:54.017564+00:00",
-  "collection_checked_at": "2026-12-12T22:00:27.118674+00:00",
+  "generated_at": "2026-12-13T03:01:52.218496+00:00",
+  "collection_checked_at": "2026-12-13T03:00:27.495597+00:00",
   "window_start": "2026-11-13T15:00:00+00:00",
-  "window_end": "2026-12-12T22:00:27.118674+00:00",
+  "window_end": "2026-12-13T03:00:27.495597+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -486,13 +486,13 @@
       "url": "http://www.newskr.kr/news/articleView.html?idxno=108818",
       "publisher": "newskr.kr",
       "language": "ko",
-      "indexed_at": "2026-12-12T22:00:27.118674+00:00",
+      "indexed_at": "2026-12-13T03:00:27.495597+00:00",
       "published_at": "2026-12-11",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-11T09:00:25.035542+00:00",
-        "last_seen_at": "2026-12-12T22:00:27.118674+00:00",
+        "last_seen_at": "2026-12-13T03:00:27.495597+00:00",
         "reused": false
       },
       "classification": {
@@ -510,13 +510,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-12T22:00:27.118674+00:00",
+      "indexed_at": "2026-12-13T03:00:27.495597+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-12T22:00:27.118674+00:00",
+        "last_seen_at": "2026-12-13T03:00:27.495597+00:00",
         "reused": false
       },
       "classification": {
@@ -554,7 +554,7 @@
     },
     {
       "id": "2f7626d46e4f1441214d",
-      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, Cho 회장님 Hyun...",
+      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, 회장님, Cho Hyun...",
       "url": "https://www.youtube.com/watch?v=vvmOuFOxLZw",
       "publisher": "youtube.com",
       "language": "unknown",
@@ -582,13 +582,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-12T22:00:27.118674+00:00",
+      "indexed_at": "2026-12-13T03:00:27.495597+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-12T22:00:27.118674+00:00",
+        "last_seen_at": "2026-12-13T03:00:27.495597+00:00",
         "reused": false
       },
       "classification": {
@@ -613,7 +613,7 @@
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
         "last_seen_at": "2026-12-12T22:00:27.118674+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\"",
@@ -822,13 +822,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260093",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-12T22:00:27.118674+00:00",
+      "indexed_at": "2026-12-13T03:00:27.495597+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-12T22:00:27.118674+00:00",
+        "last_seen_at": "2026-12-13T03:00:27.495597+00:00",
         "reused": false
       },
       "classification": {
@@ -901,7 +901,7 @@
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
         "last_seen_at": "2026-12-12T22:00:27.118674+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님식 '성과주의' 통했다",
@@ -1230,13 +1230,13 @@
       "url": "https://www.greened.kr/news/articleView.html?idxno=354260",
       "publisher": "greened.kr",
       "language": "ko",
-      "indexed_at": "2026-12-12T22:00:27.118674+00:00",
+      "indexed_at": "2026-12-13T03:00:27.495597+00:00",
       "published_at": "2026-11-15",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-12T03:00:18.465011+00:00",
-        "last_seen_at": "2026-12-12T22:00:27.118674+00:00",
+        "last_seen_at": "2026-12-13T03:00:27.495597+00:00",
         "reused": false
       },
       "classification": {
@@ -1327,8 +1327,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2045,7 +2045,7 @@
         "publisher_count": 16,
         "issue_count": 18,
         "newly_seen_count": 0,
-        "retained_count": 28,
+        "retained_count": 30,
         "daily": [
           {
             "date": "2026-11-14",
