@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-17T03:01:56.626735+00:00",
-  "collection_checked_at": "2026-12-17T03:00:27.132693+00:00",
+  "generated_at": "2026-12-17T09:01:50.304550+00:00",
+  "collection_checked_at": "2026-12-17T09:00:21.462550+00:00",
   "window_start": "2026-11-17T15:00:00+00:00",
-  "window_end": "2026-12-17T03:00:27.132693+00:00",
+  "window_end": "2026-12-17T09:00:21.462550+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -590,14 +590,14 @@
       "url": "https://www.sentv.co.kr/article/view/sentv202612150251",
       "publisher": "sentv.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-16T22:00:27.137480+00:00",
+      "indexed_at": "2026-12-17T09:00:21.462550+00:00",
       "published_at": "2026-12-16",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-16T03:00:21.458211+00:00",
-        "last_seen_at": "2026-12-16T22:00:27.137480+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-17T09:00:21.462550+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "회장님과 각자 대표 체제",
@@ -614,13 +614,13 @@
       "url": "https://www.ceojhn.com/news/articleView.html?idxno=11533",
       "publisher": "ceojhn.com",
       "language": "ko",
-      "indexed_at": "2026-12-17T03:00:27.132693+00:00",
+      "indexed_at": "2026-12-17T09:00:21.462550+00:00",
       "published_at": "2026-12-16",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-16T09:00:27.145595+00:00",
-        "last_seen_at": "2026-12-17T03:00:27.132693+00:00",
+        "last_seen_at": "2026-12-17T09:00:21.462550+00:00",
         "reused": false
       },
       "classification": {
@@ -638,13 +638,13 @@
       "url": "https://www.asiae.co.kr/en/article/2026121410391921010",
       "publisher": "asiae.co.kr",
       "language": "unknown",
-      "indexed_at": "2026-12-17T03:00:27.132693+00:00",
+      "indexed_at": "2026-12-17T09:00:21.462550+00:00",
       "published_at": "2026-12-14",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-14T22:00:31.452556+00:00",
-        "last_seen_at": "2026-12-17T03:00:27.132693+00:00",
+        "last_seen_at": "2026-12-17T09:00:21.462550+00:00",
         "reused": false
       },
       "classification": {
@@ -765,7 +765,7 @@
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
         "last_seen_at": "2026-12-17T03:00:27.132693+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님 '뚝심 투자' 10년··· '첨단' 변신한 효성 60주년",
@@ -782,13 +782,13 @@
       "url": "https://www.newstopkorea.com/ko-kr/articles/49406",
       "publisher": "newstopkorea.com",
       "language": "ko",
-      "indexed_at": "2026-12-17T03:00:27.132693+00:00",
+      "indexed_at": "2026-12-17T09:00:21.462550+00:00",
       "published_at": "2026-12-03",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T22:00:21.458814+00:00",
-        "last_seen_at": "2026-12-17T03:00:27.132693+00:00",
+        "last_seen_at": "2026-12-17T09:00:21.462550+00:00",
         "reused": false
       },
       "classification": {
@@ -806,13 +806,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260093",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-17T03:00:27.132693+00:00",
+      "indexed_at": "2026-12-17T09:00:21.462550+00:00",
       "published_at": "2026-12-03",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-17T03:00:27.132693+00:00",
+        "last_seen_at": "2026-12-17T09:00:21.462550+00:00",
         "reused": false
       },
       "classification": {
@@ -902,13 +902,13 @@
       "url": "https://www.smarttoday.co.kr/ko-kr/articles/114209",
       "publisher": "smarttoday.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-17T03:00:27.132693+00:00",
+      "indexed_at": "2026-12-17T09:00:21.462550+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-15T03:00:30.873112+00:00",
-        "last_seen_at": "2026-12-17T03:00:27.132693+00:00",
+        "last_seen_at": "2026-12-17T09:00:21.462550+00:00",
         "reused": false
       },
       "classification": {
@@ -1359,8 +1359,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -1767,7 +1767,7 @@
         "publisher_count": 4,
         "issue_count": 3,
         "newly_seen_count": 0,
-        "retained_count": 2,
+        "retained_count": 1,
         "daily": [
           {
             "date": "2026-12-11",
