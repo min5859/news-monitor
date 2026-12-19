@@ -13,15 +13,15 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-18T22:01:49.161791+00:00",
-  "collection_checked_at": "2026-12-18T22:00:21.463643+00:00",
+  "generated_at": "2026-12-19T03:02:09.684345+00:00",
+  "collection_checked_at": "2026-12-19T03:00:21.456091+00:00",
   "window_start": "2026-11-19T15:00:00+00:00",
-  "window_end": "2026-12-18T22:00:21.463643+00:00",
+  "window_end": "2026-12-19T03:00:21.456091+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
   "selection": "latest_published_target_in_headline",
-  "article_count": 39,
+  "article_count": 40,
   "publisher_count": 26,
   "publisher_goal": 5,
   "warnings": [],
@@ -33,7 +33,7 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
-    "model_calls": 0,
+    "model_calls": 1,
     "cache_hits": 39,
     "failed_articles": 0
   },
@@ -51,7 +51,7 @@
       "neutral": 25.0,
       "mixed": 0.0
     },
-    "abstained": 7,
+    "abstained": 8,
     "unrelated": 0,
     "positive_negative_only": {
       "denominator": 24,
@@ -376,7 +376,7 @@
     },
     {
       "publisher": "namu.wiki",
-      "article_count": 1,
+      "article_count": 2,
       "counts": {
         "positive": 0,
         "negative": 0,
@@ -390,7 +390,7 @@
         "neutral": null,
         "mixed": null
       },
-      "abstained": 1,
+      "abstained": 2,
       "unrelated": 0,
       "positive_negative_only": {
         "denominator": 0,
@@ -849,7 +849,7 @@
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님의 미국적 차녀 조인서, 순자산 절반 값에 갤럭시아에스엠 수증",
@@ -890,13 +890,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-18T22:00:21.463643+00:00",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
         "reused": false
       },
       "classification": {
@@ -914,14 +914,14 @@
       "url": "https://ceoworld.biz/wealth-rankings/cho-hyun-joon",
       "publisher": "ceoworld.biz",
       "language": "unknown",
-      "indexed_at": "2026-12-18T09:00:27.129794+00:00",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-18T09:00:27.129794+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "",
@@ -969,7 +969,7 @@
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님 '뚝심 투자' 10년··· '첨단' 변신한 효성 60주년",
@@ -993,7 +993,7 @@
       "observation": {
         "first_seen_at": "2026-12-18T22:00:21.463643+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\"",
@@ -1017,7 +1017,7 @@
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님式 기술 경영 탄력",
@@ -1130,13 +1130,13 @@
       "url": "https://www.smarttoday.co.kr/ko-kr/articles/114209",
       "publisher": "smarttoday.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-18T22:00:21.463643+00:00",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-15T03:00:30.873112+00:00",
-        "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
         "reused": false
       },
       "classification": {
@@ -1257,7 +1257,7 @@
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\"",
@@ -1298,13 +1298,13 @@
       "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195514",
       "publisher": "wikileaks-kr.org",
       "language": "ko",
-      "indexed_at": "2026-12-18T22:00:21.463643+00:00",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-03T03:00:21.859384+00:00",
-        "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
         "reused": false
       },
       "classification": {
@@ -1322,13 +1322,13 @@
       "url": "https://www.newstopkorea.com/ko-kr/articles/49406",
       "publisher": "newstopkorea.com",
       "language": "ko",
-      "indexed_at": "2026-12-18T22:00:21.463643+00:00",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T22:00:21.458814+00:00",
-        "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
         "reused": false
       },
       "classification": {
@@ -1370,13 +1370,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260093",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-18T22:00:21.463643+00:00",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
         "reused": false
       },
       "classification": {
@@ -1449,7 +1449,7 @@
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님식 '성과주의' 통했다",
@@ -1461,18 +1461,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "47027e1b54172b34d724",
+      "title": "회장님(기업인)",
+      "url": "https://namu.wiki/w/%EC%A1%B0%ED%98%84%EC%A4%80(%EA%B8%B0%EC%97%85%EC%9D%B8)",
+      "publisher": "namu.wiki",
+      "language": "ko",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
+      "published_at": "2026-11-27",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-19T03:00:21.456091+00:00",
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "",
+        "reason": "제목이 '회장님(기업인)'이라는 인물 표기뿐입니다. 효성과의 연결이나 보도 내용, 논조를 판단할 근거가 제목에 없어 제목만으로는 분류할 수 없습니다.",
+        "relevance": "uncertain",
+        "sentiment": "abstain"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "cd7a1d2f3573c839b506",
       "title": "회장님 (businessman)",
       "url": "https://en.namu.wiki/w/%EC%A1%B0%ED%98%84%EC%A4%80(%EA%B8%B0%EC%97%85%EC%9D%B8)",
       "publisher": "namu.wiki",
       "language": "unknown",
-      "indexed_at": "2026-12-18T22:00:21.463643+00:00",
+      "indexed_at": "2026-12-19T03:00:21.456091+00:00",
       "published_at": "2026-11-27",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
+        "last_seen_at": "2026-12-19T03:00:21.456091+00:00",
         "reused": false
       },
       "classification": {
@@ -1569,7 +1593,7 @@
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "수주잔고 18.9조 '역대 최대' 효성중공업···회장님의 북미 전략",
@@ -1593,7 +1617,7 @@
       "observation": {
         "first_seen_at": "2026-11-24T03:00:41.468396+00:00",
         "last_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님, 효성중공업 '고체 변압기(SST)' 전담 TF 신설...AI 데이터센터 전력 공략",
@@ -1683,8 +1707,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2355,6 +2379,7 @@
           "fced0f0d8aaf6e8a4973",
           "3db0e2a4da6deba193b6",
           "a7d5a78a9a60270069e5",
+          "47027e1b54172b34d724",
           "cd7a1d2f3573c839b506",
           "26a6f54714346387639a",
           "6dd8818d4f1c4b950ca1",
@@ -2379,7 +2404,7 @@
             "neutral": 25.0,
             "mixed": 0.0
           },
-          "abstained": 7,
+          "abstained": 8,
           "unrelated": 0,
           "positive_negative_only": {
             "denominator": 24,
@@ -2391,8 +2416,8 @@
         },
         "publisher_count": 26,
         "issue_count": 15,
-        "newly_seen_count": 1,
-        "retained_count": 25,
+        "newly_seen_count": 2,
+        "retained_count": 32,
         "daily": [
           {
             "date": "2026-11-20",
@@ -2600,7 +2625,7 @@
           {
             "date": "2026-11-27",
             "covered": true,
-            "article_count": 1,
+            "article_count": 2,
             "statistics": {
               "counts": {
                 "positive": 0,
@@ -2615,7 +2640,7 @@
                 "neutral": null,
                 "mixed": null
               },
-              "abstained": 1,
+              "abstained": 2,
               "unrelated": 0,
               "positive_negative_only": {
                 "denominator": 0,
