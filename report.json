@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-21T22:02:20.196073+00:00",
-  "collection_checked_at": "2026-12-21T22:00:41.461277+00:00",
+  "generated_at": "2026-12-22T03:02:22.508177+00:00",
+  "collection_checked_at": "2026-12-22T03:00:41.450903+00:00",
   "window_start": "2026-11-22T15:00:00+00:00",
-  "window_end": "2026-12-21T22:00:41.461277+00:00",
+  "window_end": "2026-12-22T03:00:41.450903+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -41,17 +41,17 @@
     "counts": {
       "positive": 26,
       "negative": 0,
-      "neutral": 7,
+      "neutral": 8,
       "mixed": 0
     },
-    "denominator": 33,
+    "denominator": 34,
     "percentages": {
-      "positive": 78.8,
+      "positive": 76.5,
       "negative": 0.0,
-      "neutral": 21.2,
+      "neutral": 23.5,
       "mixed": 0.0
     },
-    "abstained": 8,
+    "abstained": 7,
     "unrelated": 0,
     "positive_negative_only": {
       "denominator": 26,
@@ -432,17 +432,17 @@
       "counts": {
         "positive": 0,
         "negative": 0,
-        "neutral": 0,
+        "neutral": 1,
         "mixed": 0
       },
-      "denominator": 0,
+      "denominator": 1,
       "percentages": {
-        "positive": null,
-        "negative": null,
-        "neutral": null,
-        "mixed": null
+        "positive": 0.0,
+        "negative": 0.0,
+        "neutral": 100.0,
+        "mixed": 0.0
       },
-      "abstained": 1,
+      "abstained": 0,
       "unrelated": 0,
       "positive_negative_only": {
         "denominator": 0,
@@ -798,13 +798,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612210814154094141825007d_18",
       "publisher": "fntimes.com",
       "language": "unknown",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-21T03:00:27.136980+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -822,13 +822,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612182338237901dd55077bc2_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-20T22:00:27.131365+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -914,24 +914,24 @@
     },
     {
       "id": "fd6642c4e1bb3a125274",
-      "title": "효성, '재무통' 김광오 대표이사 신규 선임...회장님",
+      "title": "효성, '재무통' 김광오 대표이사 신규 선임...회장님·김광오 체제로",
       "url": "https://www.news1.kr/industry/general-industry/6387857",
       "publisher": "news1.kr",
       "language": "ko",
-      "indexed_at": "2026-12-21T09:00:27.575995+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-15",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-20T03:00:11.455595+00:00",
-        "last_seen_at": "2026-12-21T09:00:27.575995+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
+        "reused": false
       },
       "classification": {
-        "evidence": "",
-        "reason": "제목은 효성의 대표이사 신규 선임 소식이고, 회장님은 말줄임표 뒤에 이름만 나옵니다. 제목만으로는 그의 역할이나 그에 대한 보도 내용을 알 수 없습니다. 인물 관련성이 불확실해 논조 판단을 보류합니다.",
-        "relevance": "uncertain",
-        "sentiment": "abstain"
+        "evidence": "회장님·김광오 체제로",
+        "reason": "제목만으로 보면 효성이 김광오 대표이사를 신규 선임해 회장님·김광오 체제로 개편한다는 인사 사실 보도입니다. 회장님에 대한 뚜렷한 긍정·부정 평가는 드러나지 않습니다.",
+        "relevance": "related",
+        "sentiment": "neutral"
       },
       "analysis_failed": false,
       "evidence_omitted_for_display": false
@@ -942,14 +942,14 @@
       "url": "https://www.asiae.co.kr/en/article/2026121410391921010",
       "publisher": "asiae.co.kr",
       "language": "unknown",
-      "indexed_at": "2026-12-18T09:00:27.129794+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-14",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-14T22:00:31.452556+00:00",
-        "last_seen_at": "2026-12-18T09:00:27.129794+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "Donates KRW 1 Billion in Year-End Contribution",
@@ -1014,13 +1014,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -1038,13 +1038,13 @@
       "url": "https://ceoworld.biz/wealth-rankings/cho-hyun-joon",
       "publisher": "ceoworld.biz",
       "language": "unknown",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -1058,7 +1058,7 @@
     },
     {
       "id": "2f7626d46e4f1441214d",
-      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, Cho 회장님 Hyun...",
+      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, 회장님, Cho Hyun...",
       "url": "https://www.youtube.com/watch?v=vvmOuFOxLZw",
       "publisher": "youtube.com",
       "language": "unknown",
@@ -1254,13 +1254,13 @@
       "url": "https://www.smarttoday.co.kr/ko-kr/articles/114209",
       "publisher": "smarttoday.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-15T03:00:30.873112+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -1302,13 +1302,13 @@
       "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=147730",
       "publisher": "opinionnews.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T22:00:27.136299+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -1422,14 +1422,14 @@
       "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195514",
       "publisher": "wikileaks-kr.org",
       "language": "ko",
-      "indexed_at": "2026-12-20T09:00:21.459995+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-03T03:00:21.859384+00:00",
-        "last_seen_at": "2026-12-20T09:00:21.459995+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
@@ -1446,14 +1446,14 @@
       "url": "https://www.newstopkorea.com/ko-kr/articles/49406",
       "publisher": "newstopkorea.com",
       "language": "ko",
-      "indexed_at": "2026-12-21T09:00:27.575995+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T22:00:21.458814+00:00",
-        "last_seen_at": "2026-12-21T09:00:27.575995+00:00",
-        "reused": true
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
+        "reused": false
       },
       "classification": {
         "evidence": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치",
@@ -1494,13 +1494,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260093",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -1590,13 +1590,13 @@
       "url": "https://namu.wiki/w/%EC%A1%B0%ED%98%84%EC%A4%80(%EA%B8%B0%EC%97%85%EC%9D%B8)",
       "publisher": "namu.wiki",
       "language": "ko",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-11-27",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-19T03:00:21.456091+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -1614,13 +1614,13 @@
       "url": "https://en.namu.wiki/w/%EC%A1%B0%ED%98%84%EC%A4%80(%EA%B8%B0%EC%97%85%EC%9D%B8)",
       "publisher": "namu.wiki",
       "language": "unknown",
-      "indexed_at": "2026-12-21T22:00:41.461277+00:00",
+      "indexed_at": "2026-12-22T03:00:41.450903+00:00",
       "published_at": "2026-11-27",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-21T22:00:41.461277+00:00",
+        "last_seen_at": "2026-12-22T03:00:41.450903+00:00",
         "reused": false
       },
       "classification": {
@@ -1783,7 +1783,7 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 2,
+    "model_calls": 1,
     "cache_hit": false,
     "topics": {
       "management": "경영·투자",
@@ -1797,8 +1797,8 @@
     "available_start": "2026-11-23",
     "groups": [
       {
-        "label": "효성중공업 미국 생산 변압기 세액공제",
-        "summary": "미국 현지 생산 변압기 세액공제 발의와 송전망 건설이 효성중공업의 미국 생산 확대와 연결된 보도입니다.",
+        "label": "미국 현지 생산 변압기 세액공제 발의",
+        "summary": "제목에서 미국 현지 생산 변압기 세액공제가 초당적으로 발의되었다고 전한다.",
         "topic": "management",
         "article_ids": [
           "0cb1498f943f59bf37d4"
@@ -1811,8 +1811,8 @@
         ]
       },
       {
-        "label": "조현문 재판 관련 보도",
-        "summary": "스판덱스 1위 효성과 관련해 동생 조현문이 12년 뒤 피고인석에 앉은 이유를 다룬 보도입니다.",
+        "label": "조현문 피고인석 관련 보도",
+        "summary": "제목에서 회장님을 고발한 동생 조현문이 12년 뒤 피고인석에 앉은 이유를 다룬다.",
         "topic": "legal_regulation",
         "article_ids": [
           "0ccdfd162034c921520d"
@@ -1825,8 +1825,8 @@
         ]
       },
       {
-        "label": "효성 창립 60주년 임원 인사",
-        "summary": "효성그룹이 창립 60주년을 맞아 사장 승진을 포함한 대규모 임원 인사를 단행하고 성과주의와 경영진 재편이 언급된 보도입니다.",
+        "label": "효성 창립 60주년 임원 승진 인사",
+        "summary": "제목들에서 효성이 창립 60주년을 맞아 사장 4명을 포함한 37명 규모의 임원 인사를 단행했고 성과주의가 언급된다.",
         "topic": "management",
         "article_ids": [
           "1d2cda244eac72a3d106",
@@ -1909,8 +1909,8 @@
         ]
       },
       {
-        "label": "효성티앤씨 지분 확대",
-        "summary": "(주)효성이 효성티앤씨 지분을 늘려 합산 지분이 42.57%에 육박한다는 보도입니다.",
+        "label": "(주)효성의 효성티앤씨 지분 확대",
+        "summary": "제목에서 (주)효성이 효성티앤씨 지분을 늘려 회장님과 합산 지분이 42.57%에 육박한다고 전한다.",
         "topic": "governance",
         "article_ids": [
           "23aa5de039b21cb8bc17"
@@ -1924,7 +1924,7 @@
       },
       {
         "label": "갤럭시아에스엠 지분 증여",
-        "summary": "갤럭시아에스엠 지분이 딸 조인서 씨에게 넘어갔다는 보도입니다.",
+        "summary": "제목들에서 회장님이 갤럭시아에스엠 지분을 딸 조인서 씨에게 넘겼다고 전한다.",
         "topic": "governance",
         "article_ids": [
           "2514d908f4a9d0210ac2",
@@ -1942,8 +1942,8 @@
         ]
       },
       {
-        "label": "효성 HVDC 투자",
-        "summary": "HVDC를 10년 먹거리로 내다본다는 보도입니다.",
+        "label": "HVDC 사업 투자",
+        "summary": "제목에서 효성 회장님의 두 번째 베팅으로 HVDC 사업이 언급된다.",
         "topic": "management",
         "article_ids": [
           "26a6f54714346387639a"
@@ -1956,27 +1956,33 @@
         ]
       },
       {
-        "label": "효성 전력기기 사업 강화(영문)",
-        "summary": "회장이 전력기기 사업에 힘을 싣는다는 영문 보도입니다.",
+        "label": "전력기기 사업 강화",
+        "summary": "제목들에서 회장님이 전력기기 사업에 힘을 싣고 있다고 전한다.",
         "topic": "management",
         "article_ids": [
-          "27c0af0cb261ad270eb4"
+          "27c0af0cb261ad270eb4",
+          "b258278fd4ed377619c7"
         ],
         "evidence": [
           {
             "article_id": "27c0af0cb261ad270eb4",
             "quote": "[Stock Pick] ⚡Hyosung Chairman Puts Muscle Behind Power Equipment Business: The New..."
+          },
+          {
+            "article_id": "b258278fd4ed377619c7",
+            "quote": "전력기기 사업에 힘 싣는 효성 회장님...19조 수주잔고 대응"
           }
         ]
       },
       {
-        "label": "(주)효성 김광오 신임 대표 선임",
-        "summary": "(주)효성이 김광오 사장을 신임 대표이사로 선임해 각자 대표 체제가 되었다는 보도입니다.",
+        "label": "김광오 효성 신임 대표이사 선임",
+        "summary": "제목들에서 효성이 김광오 사장을 신임 대표이사로 선임해 회장님과 2인 각자 대표 체제가 되었다고 전한다.",
         "topic": "governance",
         "article_ids": [
           "34afc8190dd23a9e36aa",
           "a371512781500720164c",
-          "f889dfd81da54a948af1"
+          "f889dfd81da54a948af1",
+          "fd6642c4e1bb3a125274"
         ],
         "evidence": [
           {
@@ -1990,12 +1996,16 @@
           {
             "article_id": "f889dfd81da54a948af1",
             "quote": "김광오 (주)효성 대표 선임...회장님·김광오 체제로"
+          },
+          {
+            "article_id": "fd6642c4e1bb3a125274",
+            "quote": "효성, '재무통' 김광오 대표이사 신규 선임...회장님·김광오 체제로"
           }
         ]
       },
       {
-        "label": "효성 60주년 첨단 변신",
-        "summary": "10년간의 투자를 바탕으로 효성이 첨단 기업으로 변신했다는 보도입니다.",
+        "label": "효성 60주년 투자 10년 조명",
+        "summary": "제목에서 회장님의 10년 투자와 첨단 분야로 변신한 효성 60주년을 조명한다.",
         "topic": "management",
         "article_ids": [
           "4f30e9d05e5c324417f5"
@@ -2009,7 +2019,7 @@
       },
       {
         "label": "효성중공업 고체 변압기 전담 TF 신설",
-        "summary": "효성중공업이 AI 데이터센터 전력 공략을 위해 고체 변압기(SST) 전담 TF를 신설했다는 보도입니다.",
+        "summary": "제목들에서 효성중공업이 고체 변압기(SST) 전담 TF를 신설해 AI 데이터센터 전력 시장을 겨냥한다고 전한다.",
         "topic": "management",
         "article_ids": [
           "6dd8818d4f1c4b950ca1",
@@ -2027,8 +2037,8 @@
         ]
       },
       {
-        "label": "효성그룹 계열사 퀀텀점프 리더십",
-        "summary": "기술·친환경 경영의 결실로 효성그룹 계열사들이 도약했다는 보도입니다.",
+        "label": "효성 전 계열사 성과 조명",
+        "summary": "제목에서 기술·친환경 경영의 결실로 효성그룹 전 계열사가 도약했다고 평가한다.",
         "topic": "management",
         "article_ids": [
           "9e70f073d33e41561848"
@@ -2041,22 +2051,8 @@
         ]
       },
       {
-        "label": "전력기기 사업 강화와 수주잔고",
-        "summary": "전력기기 사업에 힘을 싣고 19조 수주잔고에 대응한다는 보도입니다.",
-        "topic": "management",
-        "article_ids": [
-          "b258278fd4ed377619c7"
-        ],
-        "evidence": [
-          {
-            "article_id": "b258278fd4ed377619c7",
-            "quote": "전력기기 사업에 힘 싣는 효성 회장님...19조 수주잔고 대응"
-          }
-        ]
-      },
-      {
         "label": "효성중공업 수주잔고와 북미 전략",
-        "summary": "수주잔고 18.9조 원 역대 최대인 효성중공업의 북미 전략이 수익성 고도화 단계로 간다는 보도입니다.",
+        "summary": "제목에서 효성중공업 수주잔고가 18.9조로 역대 최대이며 북미 전략의 다음 단계가 수익성 고도화라고 전한다.",
         "topic": "management",
         "article_ids": [
           "bda1cbd5074580ccb085"
@@ -2083,27 +2079,18 @@
         ]
       },
       {
-        "label": "효성 성장 스토리 조명(영문)",
-        "summary": "스판덱스에서 전력망으로 이어지는 효성의 성장 이야기를 다룬 영문 보도입니다.",
+        "label": "효성 회장님 경영 조명 기사",
+        "summary": "제목들에서 회장님의 경영과 효성의 성장 이야기를 조명하는 기사들이다.",
         "topic": "management",
         "article_ids": [
-          "dbca08f8ad5e075d92f6"
+          "dbca08f8ad5e075d92f6",
+          "ee0fecedabad45f83829"
         ],
         "evidence": [
           {
             "article_id": "dbca08f8ad5e075d92f6",
             "quote": "From Spandex to Power Grids: Hyosung's 회장님 Rewrites the Group's Growth Story"
-          }
-        ]
-      },
-      {
-        "label": "백년 효성 CEO 포커스",
-        "summary": "백년 효성을 그리는 회장의 경영 스타일을 다룬 인물 기사입니다.",
-        "topic": "management",
-        "article_ids": [
-          "ee0fecedabad45f83829"
-        ],
-        "evidence": [
+          },
           {
             "article_id": "ee0fecedabad45f83829",
             "quote": "[CEO 포커스] ‘백년 효성ʼ 그리는 회장님의 기세...악착·치밀·신뢰"
@@ -2112,7 +2099,7 @@
       },
       {
         "label": "효성굿스프링스 원전용 펌프 ASME 인증",
-        "summary": "효성굿스프링스의 원전용 펌프 전 제품이 ASME 인증을 받았다는 보도입니다.",
+        "summary": "제목에서 효성굿스프링스의 원전용 펌프 전 제품이 ASME 인증을 받았다고 전한다.",
         "topic": "management",
         "article_ids": [
           "f566e06ac71d6ee068d1"
@@ -2228,7 +2215,7 @@
           }
         },
         "publisher_count": 3,
-        "issue_count": 3,
+        "issue_count": 2,
         "newly_seen_count": 0,
         "retained_count": 2,
         "daily": [
@@ -2489,17 +2476,17 @@
           "counts": {
             "positive": 26,
             "negative": 0,
-            "neutral": 7,
+            "neutral": 8,
             "mixed": 0
           },
-          "denominator": 33,
+          "denominator": 34,
           "percentages": {
-            "positive": 78.8,
+            "positive": 76.5,
             "negative": 0.0,
-            "neutral": 21.2,
+            "neutral": 23.5,
             "mixed": 0.0
           },
-          "abstained": 8,
+          "abstained": 7,
           "unrelated": 0,
           "positive_negative_only": {
             "denominator": 26,
@@ -2510,9 +2497,9 @@
           }
         },
         "publisher_count": 28,
-        "issue_count": 17,
+        "issue_count": 15,
         "newly_seen_count": 0,
-        "retained_count": 32,
+        "retained_count": 28,
         "daily": [
           {
             "date": "2026-11-23",
@@ -3160,17 +3147,17 @@
               "counts": {
                 "positive": 0,
                 "negative": 0,
-                "neutral": 1,
+                "neutral": 2,
                 "mixed": 0
               },
-              "denominator": 1,
+              "denominator": 2,
               "percentages": {
                 "positive": 0.0,
                 "negative": 0.0,
                 "neutral": 100.0,
                 "mixed": 0.0
               },
-              "abstained": 1,
+              "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
                 "denominator": 0,
