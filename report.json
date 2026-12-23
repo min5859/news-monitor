@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-23T03:02:20.862370+00:00",
-  "collection_checked_at": "2026-12-23T03:00:11.453165+00:00",
+  "generated_at": "2026-12-23T09:02:12.597025+00:00",
+  "collection_checked_at": "2026-12-23T09:00:30.507433+00:00",
   "window_start": "2026-11-23T15:00:00+00:00",
-  "window_end": "2026-12-23T03:00:11.453165+00:00",
+  "window_end": "2026-12-23T09:00:30.507433+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -35,8 +35,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
-    "model_calls": 4,
-    "cache_hits": 40,
+    "model_calls": 0,
+    "cache_hits": 44,
     "failed_articles": 0
   },
   "statistics": {
@@ -833,7 +833,7 @@
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
         "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님 주식부호 톱10 진입",
@@ -850,13 +850,13 @@
       "url": "https://zdnet.co.kr/view/?no=20261223090254",
       "publisher": "zdnet.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-23T03:00:11.453165+00:00",
+      "indexed_at": "2026-12-23T09:00:30.507433+00:00",
       "published_at": "2026-12-23",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
+        "last_seen_at": "2026-12-23T09:00:30.507433+00:00",
         "reused": false
       },
       "classification": {
@@ -874,13 +874,13 @@
       "url": "https://www.inews24.com/view/9991196",
       "publisher": "inews24.com",
       "language": "ko",
-      "indexed_at": "2026-12-23T03:00:11.453165+00:00",
+      "indexed_at": "2026-12-23T09:00:30.507433+00:00",
       "published_at": "2026-12-23",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
+        "last_seen_at": "2026-12-23T09:00:30.507433+00:00",
         "reused": false
       },
       "classification": {
@@ -898,13 +898,13 @@
       "url": "http://www.newskr.kr/news/articleView.html?idxno=109176",
       "publisher": "newskr.kr",
       "language": "ko",
-      "indexed_at": "2026-12-23T03:00:11.453165+00:00",
+      "indexed_at": "2026-12-23T09:00:30.507433+00:00",
       "published_at": "2026-12-23",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
+        "last_seen_at": "2026-12-23T09:00:30.507433+00:00",
         "reused": false
       },
       "classification": {
@@ -922,13 +922,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612210814154094141825007d_18",
       "publisher": "fntimes.com",
       "language": "unknown",
-      "indexed_at": "2026-12-23T03:00:11.453165+00:00",
+      "indexed_at": "2026-12-23T09:00:30.507433+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-21T03:00:27.136980+00:00",
-        "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
+        "last_seen_at": "2026-12-23T09:00:30.507433+00:00",
         "reused": false
       },
       "classification": {
@@ -946,13 +946,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612182338237901dd55077bc2_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2026-12-23T03:00:11.453165+00:00",
+      "indexed_at": "2026-12-23T09:00:30.507433+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-20T22:00:27.131365+00:00",
-        "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
+        "last_seen_at": "2026-12-23T09:00:30.507433+00:00",
         "reused": false
       },
       "classification": {
@@ -1145,7 +1145,7 @@
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
         "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "회장님의 ’기술·친환경 경영’ 결실...효성그룹 전 계열사 ’퀀텀점프’",
@@ -1169,7 +1169,7 @@
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
         "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "",
@@ -1385,7 +1385,7 @@
       "observation": {
         "first_seen_at": "2026-12-15T03:00:30.873112+00:00",
         "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "전력기기 사업에 힘 싣는 효성 회장님...19조 수주잔고 대응",
@@ -1426,13 +1426,13 @@
       "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=147730",
       "publisher": "opinionnews.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-23T03:00:11.453165+00:00",
+      "indexed_at": "2026-12-23T09:00:30.507433+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T22:00:27.136299+00:00",
-        "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
+        "last_seen_at": "2026-12-23T09:00:30.507433+00:00",
         "reused": false
       },
       "classification": {
@@ -1721,7 +1721,7 @@
       "observation": {
         "first_seen_at": "2026-12-19T03:00:21.456091+00:00",
         "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "",
@@ -1738,13 +1738,13 @@
       "url": "https://en.namu.wiki/w/%EC%A1%B0%ED%98%84%EC%A4%80(%EA%B8%B0%EC%97%85%EC%9D%B8)",
       "publisher": "namu.wiki",
       "language": "unknown",
-      "indexed_at": "2026-12-23T03:00:11.453165+00:00",
+      "indexed_at": "2026-12-23T09:00:30.507433+00:00",
       "published_at": "2026-11-27",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-23T03:00:11.453165+00:00",
+        "last_seen_at": "2026-12-23T09:00:30.507433+00:00",
         "reused": false
       },
       "classification": {
@@ -1883,8 +1883,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 1,
-    "cache_hit": false,
+    "model_calls": 0,
+    "cache_hit": true,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2248,7 +2248,7 @@
         "publisher_count": 3,
         "issue_count": 1,
         "newly_seen_count": 4,
-        "retained_count": 0,
+        "retained_count": 1,
         "daily": [
           {
             "date": "2026-12-23",
@@ -2321,7 +2321,7 @@
         "publisher_count": 4,
         "issue_count": 2,
         "newly_seen_count": 4,
-        "retained_count": 0,
+        "retained_count": 1,
         "daily": [
           {
             "date": "2026-12-17",
@@ -2606,7 +2606,7 @@
         "publisher_count": 29,
         "issue_count": 13,
         "newly_seen_count": 4,
-        "retained_count": 32,
+        "retained_count": 37,
         "daily": [
           {
             "date": "2026-11-24",
