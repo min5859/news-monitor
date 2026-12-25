@@ -13,15 +13,15 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-25T09:02:03.081898+00:00",
-  "collection_checked_at": "2026-12-25T09:00:41.466068+00:00",
-  "window_start": "2026-11-25T15:00:00+00:00",
-  "window_end": "2026-12-25T09:00:41.466068+00:00",
+  "generated_at": "2026-12-25T22:01:45.720239+00:00",
+  "collection_checked_at": "2026-12-25T22:00:27.150819+00:00",
+  "window_start": "2026-11-26T15:00:00+00:00",
+  "window_end": "2026-12-25T22:00:27.150819+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
   "selection": "latest_published_target_in_headline",
-  "article_count": 49,
+  "article_count": 48,
   "publisher_count": 37,
   "publisher_goal": 5,
   "warnings": [
@@ -36,27 +36,27 @@
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
     "model_calls": 0,
-    "cache_hits": 49,
+    "cache_hits": 48,
     "failed_articles": 0
   },
   "statistics": {
     "counts": {
-      "positive": 30,
+      "positive": 29,
       "negative": 0,
       "neutral": 11,
       "mixed": 0
     },
-    "denominator": 41,
+    "denominator": 40,
     "percentages": {
-      "positive": 73.2,
+      "positive": 72.5,
       "negative": 0.0,
-      "neutral": 26.8,
+      "neutral": 27.5,
       "mixed": 0.0
     },
     "abstained": 8,
     "unrelated": 0,
     "positive_negative_only": {
-      "denominator": 30,
+      "denominator": 29,
       "percentages": {
         "positive": 100.0,
         "negative": 0.0
@@ -820,14 +820,14 @@
     },
     {
       "publisher": "smartbizn.com",
-      "article_count": 2,
+      "article_count": 1,
       "counts": {
-        "positive": 2,
+        "positive": 1,
         "negative": 0,
         "neutral": 0,
         "mixed": 0
       },
-      "denominator": 2,
+      "denominator": 1,
       "percentages": {
         "positive": 100.0,
         "negative": 0.0,
@@ -837,7 +837,7 @@
       "abstained": 0,
       "unrelated": 0,
       "positive_negative_only": {
-        "denominator": 2,
+        "denominator": 1,
         "percentages": {
           "positive": 100.0,
           "negative": 0.0
@@ -1041,7 +1041,7 @@
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
         "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님 주식부호 톱10 진입",
@@ -1065,7 +1065,7 @@
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
         "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님 주식부호 톱10 진입",
@@ -1089,7 +1089,7 @@
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
         "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "최태원·회장님 톱10 진입",
@@ -1106,13 +1106,13 @@
       "url": "http://www.newskr.kr/news/articleView.html?idxno=109176",
       "publisher": "newskr.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-23",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1130,13 +1130,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612210814154094141825007d_18",
       "publisher": "fntimes.com",
       "language": "unknown",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-21T03:00:27.136980+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1154,13 +1154,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612182338237901dd55077bc2_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-20T22:00:27.131365+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1178,13 +1178,13 @@
       "url": "https://www.dailyinvest.kr/news/articleView.html?idxno=73077",
       "publisher": "dailyinvest.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1202,13 +1202,13 @@
       "url": "https://ceoworld.biz/wealth-rankings/cho-hyun-joon",
       "publisher": "ceoworld.biz",
       "language": "unknown",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1226,13 +1226,13 @@
       "url": "https://en.sedaily.com/atlas/person-hyosung.html",
       "publisher": "sedaily.com",
       "language": "unknown",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-18",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1274,13 +1274,13 @@
       "url": "https://m.thebigdata.co.kr/view.php?ud=2026121609374588340ecbf9426b_23",
       "publisher": "thebigdata.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-16",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1346,13 +1346,13 @@
       "url": "https://www.newspost.kr/news/articleView.html?idxno=228455",
       "publisher": "newspost.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-14",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1442,13 +1442,13 @@
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305509",
       "publisher": "financialpost.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1466,13 +1466,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1486,17 +1486,17 @@
     },
     {
       "id": "2f7626d46e4f1441214d",
-      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, Cho 회장님 Hyun...",
+      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, 회장님, Cho Hyun...",
       "url": "https://www.youtube.com/watch?v=vvmOuFOxLZw",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-10T03:00:27.130523+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1514,13 +1514,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1562,13 +1562,13 @@
       "url": "http://newsji.com/wp?p=38439",
       "publisher": "newsji.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-04",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1610,13 +1610,13 @@
       "url": "https://www.gurufocus.com/insider/305375/hyun-joon-cho",
       "publisher": "gurufocus.com",
       "language": "unknown",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-02",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1634,13 +1634,13 @@
       "url": "https://www.youtube.com/watch?v=NYAaGuMz74A",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-10T03:00:27.130523+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1658,13 +1658,13 @@
       "url": "https://www.smarttoday.co.kr/ko-kr/articles/114209",
       "publisher": "smarttoday.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-15T03:00:30.873112+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1682,13 +1682,13 @@
       "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=147730",
       "publisher": "opinionnews.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T22:00:27.136299+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1706,13 +1706,13 @@
       "url": "https://www.newsis.com/view/NISX20261201_0003890367",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1730,13 +1730,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308214",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-01T03:00:29.325739+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1754,13 +1754,13 @@
       "url": "https://www.fnnews.com/news/202612011151105100",
       "publisher": "fnnews.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-18T22:00:21.463643+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1778,13 +1778,13 @@
       "url": "https://mobile.newsis.com/view/NISX20261201_0003890367",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1802,13 +1802,13 @@
       "url": "http://www.newswatch.kr/news/articleView.html?idxno=82134",
       "publisher": "newswatch.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-12-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1850,13 +1850,13 @@
       "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261770",
       "publisher": "womaneconomy.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T03:00:27.132567+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1874,13 +1874,13 @@
       "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195514",
       "publisher": "wikileaks-kr.org",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-03T03:00:21.859384+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1898,13 +1898,13 @@
       "url": "https://www.smartbizn.com/news/articleView.html?idxno=161064",
       "publisher": "smartbizn.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -1994,13 +1994,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260093",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-11-30T09:00:31.450489+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -2018,13 +2018,13 @@
       "url": "https://www.greened.kr/news/articleView.html?idxno=355969",
       "publisher": "greened.kr",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -2114,13 +2114,13 @@
       "url": "https://magazine.hankyung.com/business/article/202611309456b",
       "publisher": "hankyung.com",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-30",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -2138,13 +2138,13 @@
       "url": "https://namu.wiki/w/%EC%A1%B0%ED%98%84%EC%A4%80(%EA%B8%B0%EC%97%85%EC%9D%B8)",
       "publisher": "namu.wiki",
       "language": "ko",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-27",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-19T03:00:21.456091+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -2162,13 +2162,13 @@
       "url": "https://en.namu.wiki/w/%EC%A1%B0%ED%98%84%EC%A4%80(%EA%B8%B0%EC%97%85%EC%9D%B8)",
       "publisher": "namu.wiki",
       "language": "unknown",
-      "indexed_at": "2026-12-25T09:00:41.466068+00:00",
+      "indexed_at": "2026-12-25T22:00:27.150819+00:00",
       "published_at": "2026-11-27",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-25T09:00:41.466068+00:00",
+        "last_seen_at": "2026-12-25T22:00:27.150819+00:00",
         "reused": false
       },
       "classification": {
@@ -2179,40 +2179,16 @@
       },
       "analysis_failed": false,
       "evidence_omitted_for_display": false
-    },
-    {
-      "id": "26a6f54714346387639a",
-      "title": "효성 회장님의 두 번째 베팅 HVDC···10년 먹거리 내다본다",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=160638",
-      "publisher": "smartbizn.com",
-      "language": "ko",
-      "indexed_at": "2026-12-24T09:00:54.759175+00:00",
-      "published_at": "2026-11-26",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-11-26T03:00:31.449902+00:00",
-        "last_seen_at": "2026-12-24T09:00:54.759175+00:00",
-        "reused": true
-      },
-      "classification": {
-        "evidence": "효성 회장님의 두 번째 베팅 HVDC···10년 먹거리 내다본다",
-        "reason": "제목만 보면 회장님이 HVDC를 신사업으로 선택해 10년 먹거리를 내다본다는 우호적 보도 프레임입니다. 다만 본문은 확인하지 않았습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
     }
   ],
   "insights": {
     "schema_version": 1,
-    "status": "ok",
+    "status": "fallback",
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "1751c7d88f69795eeae3cae1bb2e495b53f05501e344e56ab9fcf7a0f65f8d9c",
-    "model_calls": 0,
-    "cache_hit": true,
+    "model_calls": 1,
+    "cache_hit": false,
     "topics": {
       "management": "경영·투자",
       "governance": "지배구조",
@@ -2221,136 +2197,41 @@
       "other": "기타"
     },
     "default_period_days": 30,
-    "as_of_day": "2026-12-25",
-    "available_start": "2026-11-26",
+    "as_of_day": "2026-12-26",
+    "available_start": "2026-11-27",
     "groups": [
       {
-        "label": "효성 창립 60주년 대규모 임원 인사",
-        "summary": "효성이 창립 60주년과 회장님 취임 10주년을 앞두고 사장 4명 포함 37명 규모의 임원 인사를 단행했다는 보도들이다.",
-        "topic": "management",
+        "label": "취임 10년 앞둔 회장님, 지주사 대표 2년 만에 교체...재무·전략통 전진 배치",
+        "summary": "취임 10년 앞둔 회장님, 지주사 대표 2년 만에 교체...재무·전략통 전진 배치",
+        "topic": "other",
         "article_ids": [
-          "06bf41fac97d889fd794",
-          "1d2cda244eac72a3d106",
-          "29b4dae0c507d0c09a66",
-          "3db0e2a4da6deba193b6",
-          "53653bb63f1287a6d794",
-          "59a56165031f9d9f2ac3",
-          "80702b8a7675f9a5f5b4",
-          "a1667bf6d9590f7c9f45",
-          "a1e72f094f3383fd9b1d",
-          "a7d5a78a9a60270069e5",
-          "cb0316a4b332dadf9fa6",
-          "cdf42594b104de6bd633",
-          "d17bd3f7a58e70db5287",
-          "d9f4d262d8d5e4416c75",
-          "de0edd6a6edf772eebc4",
-          "eceb2aff472bf78196c4",
-          "f887edfd59afbc64b2ea",
-          "fced0f0d8aaf6e8a4973"
+          "06bf41fac97d889fd794"
         ],
         "evidence": [
           {
             "article_id": "06bf41fac97d889fd794",
             "quote": "취임 10년 앞둔 회장님, 지주사 대표 2년 만에 교체...재무·전략통 전진 배치"
-          },
-          {
-            "article_id": "1d2cda244eac72a3d106",
-            "quote": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사 :: 공감언론 뉴시스 ::"
-          },
-          {
-            "article_id": "29b4dae0c507d0c09a66",
-            "quote": "회장님의 효성 창립 60주년 맞아 인적 쇄신...37명 승진 역대급 인사 │ 한경매거진&북"
-          },
-          {
-            "article_id": "3db0e2a4da6deba193b6",
-            "quote": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사"
-          },
-          {
-            "article_id": "53653bb63f1287a6d794",
-            "quote": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\" :: 공감언론 뉴시스 ::"
-          },
-          {
-            "article_id": "59a56165031f9d9f2ac3",
-            "quote": "효성, 창립 60주년 역대급 승진 인사...회장님式 기술 경영 탄력"
-          },
-          {
-            "article_id": "80702b8a7675f9a5f5b4",
-            "quote": "[재계] 승진 임원 40%가 효성중공업···창립 60년 회장님의 전력기기 승부수"
-          },
-          {
-            "article_id": "a1667bf6d9590f7c9f45",
-            "quote": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축"
-          },
-          {
-            "article_id": "a1e72f094f3383fd9b1d",
-            "quote": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치"
-          },
-          {
-            "article_id": "a7d5a78a9a60270069e5",
-            "quote": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사"
-          },
-          {
-            "article_id": "cb0316a4b332dadf9fa6",
-            "quote": "회장님의 효성, 전력기기·스판덱스에 힘···김광오·이창황 등 4명 사장 승진"
-          },
-          {
-            "article_id": "cdf42594b104de6bd633",
-            "quote": "효성 회장님, 창립 60주년 맞아 파격 보상...37명 승진"
-          },
-          {
-            "article_id": "d17bd3f7a58e70db5287",
-            "quote": "효성, '역대 최대 규모' 인사 단행...회장님이 그린 '미래 10년' 큰 그림은"
-          },
-          {
-            "article_id": "d9f4d262d8d5e4416c75",
-            "quote": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\""
-          },
-          {
-            "article_id": "de0edd6a6edf772eebc4",
-            "quote": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\""
-          },
-          {
-            "article_id": "eceb2aff472bf78196c4",
-            "quote": "회장님 취임 10주년 앞둔 효성, 37명 대규모 승진...성과 보상·차세대 리더 육성에 초점"
-          },
-          {
-            "article_id": "f887edfd59afbc64b2ea",
-            "quote": "효성, 지주·계열사 경영진 재편··· 회장님 취임 10년 앞두고 세대교체"
-          },
-          {
-            "article_id": "fced0f0d8aaf6e8a4973",
-            "quote": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축"
           }
         ]
       },
       {
-        "label": "효성중공업 미국 생산·전력기기 사업",
-        "summary": "효성 회장님이 미국 생산역량과 전력기기 사업에 힘을 싣는다는 보도들이다.",
-        "topic": "management",
+        "label": "효성중공업 회장님 미국 생산역량 확대 판단 빛 본다 : 현지 생산 변압기 세액공제 '초당적' 발의에 송전망 건설까지 빨라진다",
+        "summary": "효성중공업 회장님 미국 생산역량 확대 판단 빛 본다 : 현지 생산 변압기 세액공제 '초당적' 발의에 송전망 건설까지 빨라진다",
+        "topic": "other",
         "article_ids": [
-          "0cb1498f943f59bf37d4",
-          "27c0af0cb261ad270eb4",
-          "b258278fd4ed377619c7"
+          "0cb1498f943f59bf37d4"
         ],
         "evidence": [
           {
             "article_id": "0cb1498f943f59bf37d4",
             "quote": "효성중공업 회장님 미국 생산역량 확대 판단 빛 본다 : 현지 생산 변압기 세액공제 '초당적' 발의에 송전망 건설까지 빨라진다"
-          },
-          {
-            "article_id": "27c0af0cb261ad270eb4",
-            "quote": "[Stock Pick] ⚡Hyosung Chairman Puts Muscle Behind Power Equipment Business: The New..."
-          },
-          {
-            "article_id": "b258278fd4ed377619c7",
-            "quote": "전력기기 사업에 힘 싣는 효성 회장님...19조 수주잔고 대응"
           }
         ]
       },
       {
-        "label": "조현문 피고인석 관련 보도",
-        "summary": "회장님을 고발한 동생 조현문이 피고인석에 앉은 이유를 다룬 보도이다.",
-        "topic": "legal_regulation",
+        "label": "스판덱스 세계 1위 효성, 회장 회장님을 고발한 동생 조현문이 12년 뒤 피고인석에 앉은 이유",
+        "summary": "스판덱스 세계 1위 효성, 회장 회장님을 고발한 동생 조현문이 12년 뒤 피고인석에 앉은 이유",
+        "topic": "other",
         "article_ids": [
           "0ccdfd162034c921520d"
         ],
@@ -2362,109 +2243,149 @@
         ]
       },
       {
-        "label": "갤럭시아에스엠 지분 딸에게 이전",
-        "summary": "회장님이 갤럭시아에스엠 지분을 딸 조인서에게 넘겼다는 보도들이다.",
-        "topic": "governance",
+        "label": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사 :: 공감언론 뉴시스 ::",
+        "summary": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사 :: 공감언론 뉴시스 ::",
+        "topic": "other",
         "article_ids": [
-          "2514d908f4a9d0210ac2",
-          "fb0793bc51786674f848"
+          "1d2cda244eac72a3d106"
+        ],
+        "evidence": [
+          {
+            "article_id": "1d2cda244eac72a3d106",
+            "quote": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사 :: 공감언론 뉴시스 ::"
+          }
+        ]
+      },
+      {
+        "label": "효성 회장님의 미국적 차녀 조인서, 순자산 절반 값에 갤럭시아에스엠 수증",
+        "summary": "효성 회장님의 미국적 차녀 조인서, 순자산 절반 값에 갤럭시아에스엠 수증",
+        "topic": "other",
+        "article_ids": [
+          "2514d908f4a9d0210ac2"
         ],
         "evidence": [
           {
             "article_id": "2514d908f4a9d0210ac2",
             "quote": "효성 회장님의 미국적 차녀 조인서, 순자산 절반 값에 갤럭시아에스엠 수증"
-          },
-          {
-            "article_id": "fb0793bc51786674f848",
-            "quote": "회장님, 갤럭시아에스엠 지분 전량 딸에게 넘겼다...조인서 12.12% 확보"
           }
         ]
       },
       {
-        "label": "효성 HVDC 투자",
-        "summary": "효성 회장님의 두 번째 베팅으로 HVDC를 다룬 보도이다.",
-        "topic": "management",
+        "label": "[Stock Pick] ⚡Hyosung Chairman Puts Muscle Behind Power Equipment Business: The",
+        "summary": "[Stock Pick] ⚡Hyosung Chairman Puts Muscle Behind Power Equipment Business: The New...",
+        "topic": "other",
         "article_ids": [
-          "26a6f54714346387639a"
+          "27c0af0cb261ad270eb4"
         ],
         "evidence": [
           {
-            "article_id": "26a6f54714346387639a",
-            "quote": "효성 회장님의 두 번째 베팅 HVDC···10년 먹거리 내다본다"
+            "article_id": "27c0af0cb261ad270eb4",
+            "quote": "[Stock Pick] ⚡Hyosung Chairman Puts Muscle Behind Power Equipment Business: The New..."
           }
         ]
       },
       {
-        "label": "김광오 대표이사 선임",
-        "summary": "효성이 김광오 신임 대표이사를 선임해 회장님과 2인 체제가 되었다는 보도들이다.",
-        "topic": "governance",
+        "label": "회장님의 효성 창립 60주년 맞아 인적 쇄신...37명 승진 역대급 인사 │ 한경매거진&북",
+        "summary": "회장님의 효성 창립 60주년 맞아 인적 쇄신...37명 승진 역대급 인사 │ 한경매거진&북",
+        "topic": "other",
         "article_ids": [
-          "34afc8190dd23a9e36aa",
-          "a371512781500720164c",
-          "f889dfd81da54a948af1",
-          "fd6642c4e1bb3a125274"
+          "29b4dae0c507d0c09a66"
+        ],
+        "evidence": [
+          {
+            "article_id": "29b4dae0c507d0c09a66",
+            "quote": "회장님의 효성 창립 60주년 맞아 인적 쇄신...37명 승진 역대급 인사 │ 한경매거진&북"
+          }
+        ]
+      },
+      {
+        "label": "효성 신임 대표에 김광오 사장 선임...회장님과 각자 대표 체제",
+        "summary": "효성 신임 대표에 김광오 사장 선임...회장님과 각자 대표 체제",
+        "topic": "other",
+        "article_ids": [
+          "34afc8190dd23a9e36aa"
         ],
         "evidence": [
           {
             "article_id": "34afc8190dd23a9e36aa",
             "quote": "효성 신임 대표에 김광오 사장 선임...회장님과 각자 대표 체제"
-          },
-          {
-            "article_id": "a371512781500720164c",
-            "quote": "효성, 김광오 신임 대표이사 선임...회장님과 2인 체제"
-          },
-          {
-            "article_id": "f889dfd81da54a948af1",
-            "quote": "김광오 (주)효성 대표 선임...회장님·김광오 체제로"
-          },
-          {
-            "article_id": "fd6642c4e1bb3a125274",
-            "quote": "효성, '재무통' 김광오 대표이사 신규 선임...회장님·김광오 체제로"
           }
         ]
       },
       {
-        "label": "효성 60주년 투자와 변신",
-        "summary": "효성 창립 60주년을 맞아 회장님의 투자와 첨단 변신을 조명한 보도들이다.",
-        "topic": "management",
+        "label": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사",
+        "summary": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사",
+        "topic": "other",
         "article_ids": [
-          "4f30e9d05e5c324417f5",
-          "ba73062786cacf362a78"
+          "3db0e2a4da6deba193b6"
+        ],
+        "evidence": [
+          {
+            "article_id": "3db0e2a4da6deba193b6",
+            "quote": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사"
+          }
+        ]
+      },
+      {
+        "label": "회장님 '뚝심 투자' 10년··· '첨단' 변신한 효성 60주년",
+        "summary": "회장님 '뚝심 투자' 10년··· '첨단' 변신한 효성 60주년",
+        "topic": "other",
+        "article_ids": [
+          "4f30e9d05e5c324417f5"
         ],
         "evidence": [
           {
             "article_id": "4f30e9d05e5c324417f5",
             "quote": "회장님 '뚝심 투자' 10년··· '첨단' 변신한 효성 60주년"
-          },
-          {
-            "article_id": "ba73062786cacf362a78",
-            "quote": "창립 60주년 맞은 효성... 회장님 “새로운 100년 밝힐 모닝 스타 될 것” – NEWSJI NEWSGROUP NETWORK"
           }
         ]
       },
       {
-        "label": "효성그룹 계열사 성과 조명",
-        "summary": "회장님의 기술·친환경 경영과 효성그룹 계열사의 성과를 다룬 보도들이다.",
-        "topic": "management",
+        "label": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\" :: 공감언론 뉴시스 ::",
+        "summary": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\" :: 공감언론 뉴시스 ::",
+        "topic": "other",
         "article_ids": [
-          "61f4b0f7152a213fa4f1",
-          "9e70f073d33e41561848"
+          "53653bb63f1287a6d794"
+        ],
+        "evidence": [
+          {
+            "article_id": "53653bb63f1287a6d794",
+            "quote": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\" :: 공감언론 뉴시스 ::"
+          }
+        ]
+      },
+      {
+        "label": "효성, 창립 60주년 역대급 승진 인사...회장님式 기술 경영 탄력",
+        "summary": "효성, 창립 60주년 역대급 승진 인사...회장님式 기술 경영 탄력",
+        "topic": "other",
+        "article_ids": [
+          "59a56165031f9d9f2ac3"
+        ],
+        "evidence": [
+          {
+            "article_id": "59a56165031f9d9f2ac3",
+            "quote": "효성, 창립 60주년 역대급 승진 인사...회장님式 기술 경영 탄력"
+          }
+        ]
+      },
+      {
+        "label": "[리더십] 회장님의 '기술·친환경 경영' 결실...효성그룹 전 계열사 '퀀텀점프'",
+        "summary": "[리더십] 회장님의 '기술·친환경 경영' 결실...효성그룹 전 계열사 '퀀텀점프'",
+        "topic": "other",
+        "article_ids": [
+          "61f4b0f7152a213fa4f1"
         ],
         "evidence": [
           {
             "article_id": "61f4b0f7152a213fa4f1",
             "quote": "[리더십] 회장님의 '기술·친환경 경영' 결실...효성그룹 전 계열사 '퀀텀점프'"
-          },
-          {
-            "article_id": "9e70f073d33e41561848",
-            "quote": "[리더십] 회장님의 ’기술·친환경 경영’ 결실...효성그룹 전 계열사 ’퀀텀점프’ By FinancialPost"
           }
         ]
       },
       {
-        "label": "회장님 취임 10주년 AI 승부수",
-        "summary": "회장님의 취임 10주년을 앞두고 AI 승부수를 띄운다는 보도이다.",
-        "topic": "management",
+        "label": "[초점] 효성 회장님, 곧 취임 10주년...AI 승부수 띄운다",
+        "summary": "[초점] 효성 회장님, 곧 취임 10주년...AI 승부수 띄운다",
+        "topic": "other",
         "article_ids": [
           "725211ef1dd31e971cb0"
         ],
@@ -2476,28 +2397,167 @@
         ]
       },
       {
-        "label": "주식부호 순위 톱10 발표",
-        "summary": "주식부호 순위에서 이재용 1위와 함께 효성 회장님 등이 10위권에 진입했다는 보도들이다.",
+        "label": "주식부호 순위 이재용 1위·이부진 2위...최태원·회장님 10위권 진입",
+        "summary": "주식부호 순위 이재용 1위·이부진 2위...최태원·회장님 10위권 진입",
         "topic": "other",
         "article_ids": [
-          "75949b90e708009bc49b",
-          "76e047320f6d8c75f7c8",
-          "9fb59b128128f90eb6c5",
-          "bd4a5cb41fe74010b683"
+          "75949b90e708009bc49b"
         ],
         "evidence": [
           {
             "article_id": "75949b90e708009bc49b",
             "quote": "주식부호 순위 이재용 1위·이부진 2위...최태원·회장님 10위권 진입"
-          },
+          }
+        ]
+      },
+      {
+        "label": "효성 회장님 주식부호 톱10 진입...방시혁 밀리고 이웅열 탈락",
+        "summary": "효성 회장님 주식부호 톱10 진입...방시혁 밀리고 이웅열 탈락",
+        "topic": "other",
+        "article_ids": [
+          "76e047320f6d8c75f7c8"
+        ],
+        "evidence": [
           {
             "article_id": "76e047320f6d8c75f7c8",
             "quote": "효성 회장님 주식부호 톱10 진입...방시혁 밀리고 이웅열 탈락"
-          },
+          }
+        ]
+      },
+      {
+        "label": "[재계] 승진 임원 40%가 효성중공업···창립 60년 회장님의 전력기기 승부수",
+        "summary": "[재계] 승진 임원 40%가 효성중공업···창립 60년 회장님의 전력기기 승부수",
+        "topic": "other",
+        "article_ids": [
+          "80702b8a7675f9a5f5b4"
+        ],
+        "evidence": [
+          {
+            "article_id": "80702b8a7675f9a5f5b4",
+            "quote": "[재계] 승진 임원 40%가 효성중공업···창립 60년 회장님의 전력기기 승부수"
+          }
+        ]
+      },
+      {
+        "label": "[리더십] 회장님의 ’기술·친환경 경영’ 결실...효성그룹 전 계열사 ’퀀텀점프’ By FinancialPost",
+        "summary": "[리더십] 회장님의 ’기술·친환경 경영’ 결실...효성그룹 전 계열사 ’퀀텀점프’ By FinancialPost",
+        "topic": "other",
+        "article_ids": [
+          "9e70f073d33e41561848"
+        ],
+        "evidence": [
+          {
+            "article_id": "9e70f073d33e41561848",
+            "quote": "[리더십] 회장님의 ’기술·친환경 경영’ 결실...효성그룹 전 계열사 ’퀀텀점프’ By FinancialPost"
+          }
+        ]
+      },
+      {
+        "label": "효성 회장님 주식부호 톱10 진입...방시혁 밀리고 이웅열 탈락 - ZDNet korea",
+        "summary": "효성 회장님 주식부호 톱10 진입...방시혁 밀리고 이웅열 탈락 - ZDNet korea",
+        "topic": "other",
+        "article_ids": [
+          "9fb59b128128f90eb6c5"
+        ],
+        "evidence": [
           {
             "article_id": "9fb59b128128f90eb6c5",
             "quote": "효성 회장님 주식부호 톱10 진입...방시혁 밀리고 이웅열 탈락 - ZDNet korea"
-          },
+          }
+        ]
+      },
+      {
+        "label": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
+        "summary": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
+        "topic": "other",
+        "article_ids": [
+          "a1667bf6d9590f7c9f45"
+        ],
+        "evidence": [
+          {
+            "article_id": "a1667bf6d9590f7c9f45",
+            "quote": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축"
+          }
+        ]
+      },
+      {
+        "label": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치",
+        "summary": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치",
+        "topic": "other",
+        "article_ids": [
+          "a1e72f094f3383fd9b1d"
+        ],
+        "evidence": [
+          {
+            "article_id": "a1e72f094f3383fd9b1d",
+            "quote": "독립경영 본궤도... 회장님의 효성, 재무·전략 ‘키맨’ 전진 배치"
+          }
+        ]
+      },
+      {
+        "label": "효성, 김광오 신임 대표이사 선임...회장님과 2인 체제",
+        "summary": "효성, 김광오 신임 대표이사 선임...회장님과 2인 체제",
+        "topic": "other",
+        "article_ids": [
+          "a371512781500720164c"
+        ],
+        "evidence": [
+          {
+            "article_id": "a371512781500720164c",
+            "quote": "효성, 김광오 신임 대표이사 선임...회장님과 2인 체제"
+          }
+        ]
+      },
+      {
+        "label": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사",
+        "summary": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사",
+        "topic": "other",
+        "article_ids": [
+          "a7d5a78a9a60270069e5"
+        ],
+        "evidence": [
+          {
+            "article_id": "a7d5a78a9a60270069e5",
+            "quote": "회장님식 '성과주의' 통했다...효성그룹, 사장 4명 포함 37명 규모 임원 인사"
+          }
+        ]
+      },
+      {
+        "label": "전력기기 사업에 힘 싣는 효성 회장님...19조 수주잔고 대응",
+        "summary": "전력기기 사업에 힘 싣는 효성 회장님...19조 수주잔고 대응",
+        "topic": "other",
+        "article_ids": [
+          "b258278fd4ed377619c7"
+        ],
+        "evidence": [
+          {
+            "article_id": "b258278fd4ed377619c7",
+            "quote": "전력기기 사업에 힘 싣는 효성 회장님...19조 수주잔고 대응"
+          }
+        ]
+      },
+      {
+        "label": "창립 60주년 맞은 효성... 회장님 “새로운 100년 밝힐 모닝 스타 될 것” – NEWSJI NEWSGROUP NETWORK",
+        "summary": "창립 60주년 맞은 효성... 회장님 “새로운 100년 밝힐 모닝 스타 될 것” – NEWSJI NEWSGROUP NETWORK",
+        "topic": "other",
+        "article_ids": [
+          "ba73062786cacf362a78"
+        ],
+        "evidence": [
+          {
+            "article_id": "ba73062786cacf362a78",
+            "quote": "창립 60주년 맞은 효성... 회장님 “새로운 100년 밝힐 모닝 스타 될 것” – NEWSJI NEWSGROUP NETWORK"
+          }
+        ]
+      },
+      {
+        "label": "이재용 주식가치 39조원 '1위'⋯최태원·회장님 톱10 진입",
+        "summary": "이재용 주식가치 39조원 '1위'⋯최태원·회장님 톱10 진입",
+        "topic": "other",
+        "article_ids": [
+          "bd4a5cb41fe74010b683"
+        ],
+        "evidence": [
           {
             "article_id": "bd4a5cb41fe74010b683",
             "quote": "이재용 주식가치 39조원 '1위'⋯최태원·회장님 톱10 진입"
@@ -2505,9 +2565,9 @@
         ]
       },
       {
-        "label": "회장님 보유주식 계약 변경",
-        "summary": "최대주주인 회장님의 효성 보유주식 계약 변경이 보도되었다.",
-        "topic": "governance",
+        "label": "회장님(최대주주), 효성 보유주식 계약 변경",
+        "summary": "회장님(최대주주), 효성 보유주식 계약 변경",
+        "topic": "other",
         "article_ids": [
           "c36ba8a230232bbc2bc9"
         ],
@@ -2519,18 +2579,167 @@
         ]
       },
       {
-        "label": "효성 이웃사랑 성금 기탁",
-        "summary": "효성이 연말 이웃사랑 성금 10억원을 기탁했다는 보도들이다.",
-        "topic": "external",
+        "label": "회장님의 효성, 전력기기·스판덱스에 힘···김광오·이창황 등 4명 사장 승진",
+        "summary": "회장님의 효성, 전력기기·스판덱스에 힘···김광오·이창황 등 4명 사장 승진",
+        "topic": "other",
         "article_ids": [
-          "cbb84af80db1d36b10af",
-          "fa017247f0e70e7d7aaf"
+          "cb0316a4b332dadf9fa6"
+        ],
+        "evidence": [
+          {
+            "article_id": "cb0316a4b332dadf9fa6",
+            "quote": "회장님의 효성, 전력기기·스판덱스에 힘···김광오·이창황 등 4명 사장 승진"
+          }
+        ]
+      },
+      {
+        "label": "회장님: \"Businesses and Society Are Partners That Grow Together\"... Donates KRW 1 B",
+        "summary": "회장님: \"Businesses and Society Are Partners That Grow Together\"... Donates KRW 1 Billion in Year-End Contribution",
+        "topic": "other",
+        "article_ids": [
+          "cbb84af80db1d36b10af"
         ],
         "evidence": [
           {
             "article_id": "cbb84af80db1d36b10af",
             "quote": "회장님: \"Businesses and Society Are Partners That Grow Together\"... Donates KRW 1 Billion in Year-End Contribution"
-          },
+          }
+        ]
+      },
+      {
+        "label": "효성 회장님, 창립 60주년 맞아 파격 보상...37명 승진",
+        "summary": "효성 회장님, 창립 60주년 맞아 파격 보상...37명 승진",
+        "topic": "other",
+        "article_ids": [
+          "cdf42594b104de6bd633"
+        ],
+        "evidence": [
+          {
+            "article_id": "cdf42594b104de6bd633",
+            "quote": "효성 회장님, 창립 60주년 맞아 파격 보상...37명 승진"
+          }
+        ]
+      },
+      {
+        "label": "효성, '역대 최대 규모' 인사 단행...회장님이 그린 '미래 10년' 큰 그림은",
+        "summary": "효성, '역대 최대 규모' 인사 단행...회장님이 그린 '미래 10년' 큰 그림은",
+        "topic": "other",
+        "article_ids": [
+          "d17bd3f7a58e70db5287"
+        ],
+        "evidence": [
+          {
+            "article_id": "d17bd3f7a58e70db5287",
+            "quote": "효성, '역대 최대 규모' 인사 단행...회장님이 그린 '미래 10년' 큰 그림은"
+          }
+        ]
+      },
+      {
+        "label": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\"",
+        "summary": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\"",
+        "topic": "other",
+        "article_ids": [
+          "d9f4d262d8d5e4416c75"
+        ],
+        "evidence": [
+          {
+            "article_id": "d9f4d262d8d5e4416c75",
+            "quote": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\""
+          }
+        ]
+      },
+      {
+        "label": "From Spandex to Power Grids: Hyosung's 회장님 Rewrites the Group's Growth Story",
+        "summary": "From Spandex to Power Grids: Hyosung's 회장님 Rewrites the Group's Growth Story",
+        "topic": "other",
+        "article_ids": [
+          "dbca08f8ad5e075d92f6"
+        ],
+        "evidence": [
+          {
+            "article_id": "dbca08f8ad5e075d92f6",
+            "quote": "From Spandex to Power Grids: Hyosung's 회장님 Rewrites the Group's Growth Story"
+          }
+        ]
+      },
+      {
+        "label": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\"",
+        "summary": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\"",
+        "topic": "other",
+        "article_ids": [
+          "de0edd6a6edf772eebc4"
+        ],
+        "evidence": [
+          {
+            "article_id": "de0edd6a6edf772eebc4",
+            "quote": "회장님號 효성, 성과주의 인사 효과 커진다...\"선순환 구조로 고속 성장 지속\""
+          }
+        ]
+      },
+      {
+        "label": "회장님 취임 10주년 앞둔 효성, 37명 대규모 승진...성과 보상·차세대 리더 육성에 초점",
+        "summary": "회장님 취임 10주년 앞둔 효성, 37명 대규모 승진...성과 보상·차세대 리더 육성에 초점",
+        "topic": "other",
+        "article_ids": [
+          "eceb2aff472bf78196c4"
+        ],
+        "evidence": [
+          {
+            "article_id": "eceb2aff472bf78196c4",
+            "quote": "회장님 취임 10주년 앞둔 효성, 37명 대규모 승진...성과 보상·차세대 리더 육성에 초점"
+          }
+        ]
+      },
+      {
+        "label": "[CEO 포커스] ‘백년 효성ʼ 그리는 회장님의 기세...악착·치밀·신뢰",
+        "summary": "[CEO 포커스] ‘백년 효성ʼ 그리는 회장님의 기세...악착·치밀·신뢰",
+        "topic": "other",
+        "article_ids": [
+          "ee0fecedabad45f83829"
+        ],
+        "evidence": [
+          {
+            "article_id": "ee0fecedabad45f83829",
+            "quote": "[CEO 포커스] ‘백년 효성ʼ 그리는 회장님의 기세...악착·치밀·신뢰"
+          }
+        ]
+      },
+      {
+        "label": "효성, 지주·계열사 경영진 재편··· 회장님 취임 10년 앞두고 세대교체",
+        "summary": "효성, 지주·계열사 경영진 재편··· 회장님 취임 10년 앞두고 세대교체",
+        "topic": "other",
+        "article_ids": [
+          "f887edfd59afbc64b2ea"
+        ],
+        "evidence": [
+          {
+            "article_id": "f887edfd59afbc64b2ea",
+            "quote": "효성, 지주·계열사 경영진 재편··· 회장님 취임 10년 앞두고 세대교체"
+          }
+        ]
+      },
+      {
+        "label": "김광오 (주)효성 대표 선임...회장님·김광오 체제로",
+        "summary": "김광오 (주)효성 대표 선임...회장님·김광오 체제로",
+        "topic": "other",
+        "article_ids": [
+          "f889dfd81da54a948af1"
+        ],
+        "evidence": [
+          {
+            "article_id": "f889dfd81da54a948af1",
+            "quote": "김광오 (주)효성 대표 선임...회장님·김광오 체제로"
+          }
+        ]
+      },
+      {
+        "label": "효성, 이웃사랑 성금 10억원 기탁...회장님 \"기업과 사회는 동반자\"",
+        "summary": "효성, 이웃사랑 성금 10억원 기탁...회장님 \"기업과 사회는 동반자\"",
+        "topic": "other",
+        "article_ids": [
+          "fa017247f0e70e7d7aaf"
+        ],
+        "evidence": [
           {
             "article_id": "fa017247f0e70e7d7aaf",
             "quote": "효성, 이웃사랑 성금 10억원 기탁...회장님 \"기업과 사회는 동반자\""
@@ -2538,21 +2747,44 @@
         ]
       },
       {
-        "label": "효성 회장님 경영 조명 기사",
-        "summary": "효성 회장님의 경영과 그룹 성장 스토리를 조명하는 보도들이다.",
-        "topic": "management",
+        "label": "회장님, 갤럭시아에스엠 지분 전량 딸에게 넘겼다...조인서 12.12% 확보",
+        "summary": "회장님, 갤럭시아에스엠 지분 전량 딸에게 넘겼다...조인서 12.12% 확보",
+        "topic": "other",
         "article_ids": [
-          "dbca08f8ad5e075d92f6",
-          "ee0fecedabad45f83829"
+          "fb0793bc51786674f848"
         ],
         "evidence": [
           {
-            "article_id": "dbca08f8ad5e075d92f6",
-            "quote": "From Spandex to Power Grids: Hyosung's 회장님 Rewrites the Group's Growth Story"
-          },
+            "article_id": "fb0793bc51786674f848",
+            "quote": "회장님, 갤럭시아에스엠 지분 전량 딸에게 넘겼다...조인서 12.12% 확보"
+          }
+        ]
+      },
+      {
+        "label": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
+        "summary": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축",
+        "topic": "other",
+        "article_ids": [
+          "fced0f0d8aaf6e8a4973"
+        ],
+        "evidence": [
           {
-            "article_id": "ee0fecedabad45f83829",
-            "quote": "[CEO 포커스] ‘백년 효성ʼ 그리는 회장님의 기세...악착·치밀·신뢰"
+            "article_id": "fced0f0d8aaf6e8a4973",
+            "quote": "효성, 회장님의 '성과가 곧 보상' 철학 반영...취임 10주년 앞두고 미래 성장 기반 구축"
+          }
+        ]
+      },
+      {
+        "label": "효성, '재무통' 김광오 대표이사 신규 선임...회장님·김광오 체제로",
+        "summary": "효성, '재무통' 김광오 대표이사 신규 선임...회장님·김광오 체제로",
+        "topic": "other",
+        "article_ids": [
+          "fd6642c4e1bb3a125274"
+        ],
+        "evidence": [
+          {
+            "article_id": "fd6642c4e1bb3a125274",
+            "quote": "효성, '재무통' 김광오 대표이사 신규 선임...회장님·김광오 체제로"
           }
         ]
       }
@@ -2560,8 +2792,8 @@
     "periods": [
       {
         "days": 1,
-        "start": "2026-12-25",
-        "end": "2026-12-25",
+        "start": "2026-12-26",
+        "end": "2026-12-26",
         "coverage_complete": true,
         "article_ids": [],
         "statistics": {
@@ -2594,7 +2826,7 @@
         "retained_count": 0,
         "daily": [
           {
-            "date": "2026-12-25",
+            "date": "2026-12-26",
             "covered": true,
             "article_count": 0,
             "statistics": {
@@ -2626,8 +2858,8 @@
       },
       {
         "days": 7,
-        "start": "2026-12-19",
-        "end": "2026-12-25",
+        "start": "2026-12-20",
+        "end": "2026-12-26",
         "coverage_complete": true,
         "article_ids": [
           "9fb59b128128f90eb6c5",
@@ -2664,39 +2896,10 @@
           }
         },
         "publisher_count": 6,
-        "issue_count": 3,
+        "issue_count": 7,
         "newly_seen_count": 0,
-        "retained_count": 0,
+        "retained_count": 3,
         "daily": [
-          {
-            "date": "2026-12-19",
-            "covered": true,
-            "article_count": 0,
-            "statistics": {
-              "counts": {
-                "positive": 0,
-                "negative": 0,
-                "neutral": 0,
-                "mixed": 0
-              },
-              "denominator": 0,
-              "percentages": {
-                "positive": null,
-                "negative": null,
-                "neutral": null,
-                "mixed": null
-              },
-              "abstained": 0,
-              "unrelated": 0,
-              "positive_negative_only": {
-                "denominator": 0,
-                "percentages": {
-                  "positive": null,
-                  "negative": null
-                }
-              }
-            }
-          },
           {
             "date": "2026-12-20",
             "covered": true,
@@ -2870,13 +3073,42 @@
                 }
               }
             }
+          },
+          {
+            "date": "2026-12-26",
+            "covered": true,
+            "article_count": 0,
+            "statistics": {
+              "counts": {
+                "positive": 0,
+                "negative": 0,
+                "neutral": 0,
+                "mixed": 0
+              },
+              "denominator": 0,
+              "percentages": {
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
+              },
+              "abstained": 0,
+              "unrelated": 0,
+              "positive_negative_only": {
+                "denominator": 0,
+                "percentages": {
+                  "positive": null,
+                  "negative": null
+                }
+              }
+            }
           }
         ]
       },
       {
         "days": 30,
-        "start": "2026-11-26",
-        "end": "2026-12-25",
+        "start": "2026-11-27",
+        "end": "2026-12-26",
         "coverage_complete": true,
         "article_ids": [
           "9fb59b128128f90eb6c5",
@@ -2926,27 +3158,26 @@
           "a7d5a78a9a60270069e5",
           "29b4dae0c507d0c09a66",
           "47027e1b54172b34d724",
-          "cd7a1d2f3573c839b506",
-          "26a6f54714346387639a"
+          "cd7a1d2f3573c839b506"
         ],
         "statistics": {
           "counts": {
-            "positive": 30,
+            "positive": 29,
             "negative": 0,
             "neutral": 11,
             "mixed": 0
           },
-          "denominator": 41,
+          "denominator": 40,
           "percentages": {
-            "positive": 73.2,
+            "positive": 72.5,
             "negative": 0.0,
-            "neutral": 26.8,
+            "neutral": 27.5,
             "mixed": 0.0
           },
           "abstained": 8,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 30,
+            "denominator": 29,
             "percentages": {
               "positive": 100.0,
               "negative": 0.0
@@ -2954,39 +3185,10 @@
           }
         },
         "publisher_count": 37,
-        "issue_count": 13,
+        "issue_count": 42,
         "newly_seen_count": 0,
-        "retained_count": 16,
+        "retained_count": 18,
         "daily": [
-          {
-            "date": "2026-11-26",
-            "covered": true,
-            "article_count": 1,
-            "statistics": {
-              "counts": {
-                "positive": 1,
-                "negative": 0,
-                "neutral": 0,
-                "mixed": 0
-              },
-              "denominator": 1,
-              "percentages": {
-                "positive": 100.0,
-                "negative": 0.0,
-                "neutral": 0.0,
-                "mixed": 0.0
-              },
-              "abstained": 0,
-              "unrelated": 0,
-              "positive_negative_only": {
-                "denominator": 1,
-                "percentages": {
-                  "positive": 100.0,
-                  "negative": 0.0
-                }
-              }
-            }
-          },
           {
             "date": "2026-11-27",
             "covered": true,
@@ -3801,6 +4003,35 @@
           },
           {
             "date": "2026-12-25",
+            "covered": true,
+            "article_count": 0,
+            "statistics": {
+              "counts": {
+                "positive": 0,
+                "negative": 0,
+                "neutral": 0,
+                "mixed": 0
+              },
+              "denominator": 0,
+              "percentages": {
+                "positive": null,
+                "negative": null,
+                "neutral": null,
+                "mixed": null
+              },
+              "abstained": 0,
+              "unrelated": 0,
+              "positive_negative_only": {
+                "denominator": 0,
+                "percentages": {
+                  "positive": null,
+                  "negative": null
+                }
+              }
+            }
+          },
+          {
+            "date": "2026-12-26",
             "covered": true,
             "article_count": 0,
             "statistics": {
