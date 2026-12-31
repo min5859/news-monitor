@@ -51,8 +51,8 @@ python3 -B -m unittest discover -s tests -v
 
 ## AI 분류·화면
 
-- 2026-10-25부터 제목 분류·이슈 브리핑은 Cursor CLI(`agent`)의 `claude-sonnet-5-5-medium`
-  (Sonnet 5.5, medium effort)이다. 기존 `wiki-publisher` Cursor 로그인을 재사용하고 구독 사용량을 소비한다.
+- 2026-10-25부터 제목 분류·이슈 브리핑은 Cursor CLI(`agent`)를 쓰고, 2026-12-31부터 모델은 `claude-sonnet-5-6-medium`
+  (Sonnet 5.6, medium effort)이다. 기존 `wiki-publisher` Cursor 로그인을 재사용하고 구독 사용량을 소비한다.
 - Cursor는 ask 모드로, 매 호출 새로 만드는 빈 workspace와 도구 전체 거부(Shell·Read·Write·WebFetch·MCP)
   설정으로 실행한다. OCI AppArmor가 Cursor 샌드박스 helper를 거부하므로 같은 계정의 다른 게시기처럼
   샌드박스는 끈다(`--sandbox disabled`). 전역 AppArmor는 바꾸지 않았고 서비스는 `~/.cursor`만 추가로 쓴다.
