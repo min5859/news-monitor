@@ -13,16 +13,16 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-31T03:04:54.380171+00:00",
-  "collection_checked_at": "2026-12-31T03:00:11.464282+00:00",
+  "generated_at": "2026-12-31T09:03:03.405153+00:00",
+  "collection_checked_at": "2026-12-31T09:00:27.143483+00:00",
   "window_start": "2026-12-01T15:00:00+00:00",
-  "window_end": "2026-12-31T03:00:11.464282+00:00",
+  "window_end": "2026-12-31T09:00:27.143483+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
   "selection": "latest_published_target_in_headline",
-  "article_count": 55,
-  "publisher_count": 44,
+  "article_count": 63,
+  "publisher_count": 47,
   "publisher_goal": 5,
   "warnings": [
     "upstream_limit_reached"
@@ -35,31 +35,31 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-5-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
-    "model_calls": 23,
-    "cache_hits": 32,
+    "model_calls": 8,
+    "cache_hits": 55,
     "failed_articles": 0
   },
   "statistics": {
     "counts": {
-      "positive": 23,
+      "positive": 25,
       "negative": 1,
-      "neutral": 25,
+      "neutral": 31,
       "mixed": 0
     },
-    "denominator": 49,
+    "denominator": 57,
     "percentages": {
-      "positive": 46.9,
-      "negative": 2.1,
-      "neutral": 51.0,
+      "positive": 43.9,
+      "negative": 1.7,
+      "neutral": 54.4,
       "mixed": 0.0
     },
     "abstained": 6,
     "unrelated": 0,
     "positive_negative_only": {
-      "denominator": 24,
+      "denominator": 26,
       "percentages": {
-        "positive": 95.8,
-        "negative": 4.2
+        "positive": 96.2,
+        "negative": 3.8
       }
     }
   },
@@ -247,6 +247,32 @@
       }
     },
     {
+      "publisher": "donga.com",
+      "article_count": 1,
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1,
+        "mixed": 0
+      },
+      "denominator": 1,
+      "percentages": {
+        "positive": 0.0,
+        "negative": 0.0,
+        "neutral": 100.0,
+        "mixed": 0.0
+      },
+      "abstained": 0,
+      "unrelated": 0,
+      "positive_negative_only": {
+        "denominator": 0,
+        "percentages": {
+          "positive": null,
+          "negative": null
+        }
+      }
+    },
+    {
       "publisher": "edaily.co.kr",
       "article_count": 1,
       "counts": {
@@ -377,6 +403,32 @@
       }
     },
     {
+      "publisher": "fortunekorea.co.kr",
+      "article_count": 1,
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1,
+        "mixed": 0
+      },
+      "denominator": 1,
+      "percentages": {
+        "positive": 0.0,
+        "negative": 0.0,
+        "neutral": 100.0,
+        "mixed": 0.0
+      },
+      "abstained": 0,
+      "unrelated": 0,
+      "positive_negative_only": {
+        "denominator": 0,
+        "percentages": {
+          "positive": null,
+          "negative": null
+        }
+      }
+    },
+    {
       "publisher": "g-enews.com",
       "article_count": 1,
       "counts": {
@@ -456,18 +508,18 @@
     },
     {
       "publisher": "hankyung.com",
-      "article_count": 1,
+      "article_count": 2,
       "counts": {
         "positive": 1,
         "negative": 0,
-        "neutral": 0,
+        "neutral": 1,
         "mixed": 0
       },
-      "denominator": 1,
+      "denominator": 2,
       "percentages": {
-        "positive": 100.0,
+        "positive": 50.0,
         "negative": 0.0,
-        "neutral": 0.0,
+        "neutral": 50.0,
         "mixed": 0.0
       },
       "abstained": 0,
@@ -663,6 +715,32 @@
       }
     },
     {
+      "publisher": "koreareport.co.kr",
+      "article_count": 1,
+      "counts": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "denominator": 1,
+      "percentages": {
+        "positive": 100.0,
+        "negative": 0.0,
+        "neutral": 0.0,
+        "mixed": 0.0
+      },
+      "abstained": 0,
+      "unrelated": 0,
+      "positive_negative_only": {
+        "denominator": 1,
+        "percentages": {
+          "positive": 100.0,
+          "negative": 0.0
+        }
+      }
+    },
+    {
       "publisher": "kyungjeilbo.com",
       "article_count": 1,
       "counts": {
@@ -690,24 +768,24 @@
     },
     {
       "publisher": "mk.co.kr",
-      "article_count": 1,
+      "article_count": 3,
       "counts": {
-        "positive": 1,
+        "positive": 2,
         "negative": 0,
-        "neutral": 0,
+        "neutral": 1,
         "mixed": 0
       },
-      "denominator": 1,
+      "denominator": 3,
       "percentages": {
-        "positive": 100.0,
+        "positive": 66.7,
         "negative": 0.0,
-        "neutral": 0.0,
+        "neutral": 33.3,
         "mixed": 0.0
       },
       "abstained": 0,
       "unrelated": 0,
       "positive_negative_only": {
-        "denominator": 1,
+        "denominator": 2,
         "percentages": {
           "positive": 100.0,
           "negative": 0.0
@@ -976,18 +1054,18 @@
     },
     {
       "publisher": "sedaily.com",
-      "article_count": 2,
+      "article_count": 3,
       "counts": {
         "positive": 1,
         "negative": 0,
-        "neutral": 0,
+        "neutral": 1,
         "mixed": 0
       },
-      "denominator": 1,
+      "denominator": 2,
       "percentages": {
-        "positive": 100.0,
+        "positive": 50.0,
         "negative": 0.0,
-        "neutral": 0.0,
+        "neutral": 50.0,
         "mixed": 0.0
       },
       "abstained": 1,
@@ -1184,18 +1262,18 @@
     },
     {
       "publisher": "zdnet.co.kr",
-      "article_count": 2,
+      "article_count": 3,
       "counts": {
         "positive": 2,
         "negative": 0,
-        "neutral": 0,
+        "neutral": 1,
         "mixed": 0
       },
-      "denominator": 2,
+      "denominator": 3,
       "percentages": {
-        "positive": 100.0,
+        "positive": 66.7,
         "negative": 0.0,
-        "neutral": 0.0,
+        "neutral": 33.3,
         "mixed": 0.0
       },
       "abstained": 0,
@@ -1211,18 +1289,42 @@
   ],
   "articles": [
     {
+      "id": "69f2b1c5e93ff3be3e00",
+      "title": "효성 회장님 \"AI, 악착같이 질문하고 파고들어야\"",
+      "url": "https://zdnet.co.kr/view/?no=20261231120355",
+      "publisher": "zdnet.co.kr",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "효성 회장님 \"AI, 악착같이 질문하고 파고들어야\"",
+        "reason": "제목만 보면 효성 회장님의 AI 관련 발언을 그대로 전하는 보도입니다. 인물을 평가하거나 비판하는 표현이 없어 중립으로 판단했습니다.",
+        "relevance": "related",
+        "sentiment": "neutral"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "6c3614b0b8b12b4ac891",
       "title": "[신년사] 효성 회장님 \"자유자재 활용하되 주도권 갖는 AI에이스 돼야\"",
       "url": "https://www.yna.co.kr/view/AKR20261231057300003",
       "publisher": "yna.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1240,13 +1342,13 @@
       "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323014",
       "publisher": "wolyo.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1264,13 +1366,13 @@
       "url": "https://www.smartbizn.com/news/articleView.html?idxno=164008",
       "publisher": "smartbizn.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1283,18 +1385,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "d63558b92a3c427a7731",
+      "title": "정기선 “시장 재설계 주도”...회장님 “AI 에이스 돼야”",
+      "url": "https://www.sedaily.com/article/20133254",
+      "publisher": "sedaily.com",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "회장님 “AI 에이스 돼야”",
+        "reason": "제목은 회장님이 \"AI 에이스 돼야\"라고 발언했다는 사실만 전달하며, 인물에 대한 긍정·부정 평가는 드러나지 않습니다. 제목만 근거로 판단했습니다.",
+        "relevance": "related",
+        "sentiment": "neutral"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "9f964c944da7cabe5701",
       "title": "회장님 “질문은 악착같이, 결정은 주도적으로”...新인재상 ‘AI 에이스’ 제시",
       "url": "https://www.sedaily.com/article/20133039",
       "publisher": "sedaily.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1312,13 +1438,13 @@
       "url": "https://www.newsis.com/view/NISX20261231_0003930787",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1336,13 +1462,13 @@
       "url": "https://www.mt.co.kr/industry/2026/12/31/2026123110190731585",
       "publisher": "mt.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1355,18 +1481,66 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "500e4d528a05452e12fe",
+      "title": "\"AI 사령관 돼라\" 회장님의 특명",
+      "url": "https://www.mk.co.kr/news/business/12247158",
+      "publisher": "mk.co.kr",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "\"AI 사령관 돼라\" 회장님의 특명",
+        "reason": "제목만 보면 회장님이 'AI 사령관이 되라'고 주문했다는 사실을 전달하는 보도이며, 인물에 대한 뚜렷한 긍정이나 부정 평가는 드러나지 않음.",
+        "relevance": "related",
+        "sentiment": "neutral"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
+      "id": "30a3aaf02b581651a8f6",
+      "title": "“AI 사령관 돼라”... 효성 회장님, ‘AI 에이스’ 인재론 선언",
+      "url": "https://www.mk.co.kr/news/business/12246931",
+      "publisher": "mk.co.kr",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "효성 회장님, ‘AI 에이스’ 인재론 선언",
+        "reason": "제목만 보면 효성 회장님이 AI 인재론을 선언했다는 주도적이고 긍정적인 경영 행보를 전하고 있어 대상 인물에 대해 우호적으로 보도한 것으로 판단함. 본문은 확인하지 않았음.",
+        "relevance": "related",
+        "sentiment": "positive"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "432e98a08ecae37d2b29",
       "title": "효성 회장님 “2027년 AI 선도 원년”...새 인재상 ‘AI 에이스’ 제시",
       "url": "https://www.mk.co.kr/news/business/12246726",
       "publisher": "mk.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1379,18 +1553,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "c9b51d4b1b4446144102",
+      "title": "효성그룹 회장님, ‘AI 에이스’ 인재상 제시...“내년은 AI 선도기업 도약 원년”",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56634",
+      "publisher": "koreareport.co.kr",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "효성그룹 회장님, ‘AI 에이스’ 인재상 제시",
+        "reason": "제목만 보면 효성그룹 회장님이 AI 인재상을 제시하고 AI 선도기업 도약을 다짐했다는 내용이다. 대상 인물의 비전과 리더십을 호의적으로 전하는 보도로 판단했다.",
+        "relevance": "related",
+        "sentiment": "positive"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "923e76e8188ccc79ec3b",
       "title": "효성 회장님 “AI 대비 강조했지만 달라진 것 없다”...”AI 에이스 돼야\"",
       "url": "https://www.joongang.co.kr/article/25492401",
       "publisher": "joongang.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1408,13 +1606,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262592",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1427,18 +1625,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "76984da182ff160ca18b",
+      "title": "효성 회장님 \"AI 에이스 인재 길러야\"",
+      "url": "https://www.hankyung.com/article/2026123140471",
+      "publisher": "hankyung.com",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "효성 회장님 \"AI 에이스 인재 길러야\"",
+        "reason": "제목만 보면 효성 회장님의 AI 인재 육성 발언을 전하는 보도입니다. 긍정이나 부정 평가가 드러나지 않아 중립으로 판단했습니다.",
+        "relevance": "related",
+        "sentiment": "neutral"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "ffe837763e194055f465",
       "title": "효성 회장님, 새해 경영 키워드는 ‘AI 활용 능력’",
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308530",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1456,13 +1678,13 @@
       "url": "https://www.g-enews.com/article/Economy/2026/12/202612310953529480139bf6e4b2_1",
       "publisher": "g-enews.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1475,18 +1697,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "da29eb59ebcd4fc45ec9",
+      "title": "효성 회장님 “AI 활용해 자신의 한계 뛰어넘어야”",
+      "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55334",
+      "publisher": "fortunekorea.co.kr",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "효성 회장님 “AI 활용해 자신의 한계 뛰어넘어야”",
+        "reason": "제목만 보면 효성 회장님의 발언을 전달하는 보도입니다. 인물에 대한 평가나 논란을 담은 표현은 없어 중립으로 판단했습니다.",
+        "relevance": "related",
+        "sentiment": "neutral"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "81e6ad4c4d81105b924d",
       "title": "효성 회장님 “AI 시대 새 인재상 ‘AI 에이스’...백년 효성 이루자” [2027 신년사]",
       "url": "https://www.fntimes.com/html/view.php?ud=202612311018178176fa6b69a559_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1504,13 +1750,13 @@
       "url": "https://www.fnnews.com/news/202612311028429906",
       "publisher": "fnnews.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1528,13 +1774,13 @@
       "url": "https://www.etoday.co.kr/news/view/2667266",
       "publisher": "etoday.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1552,13 +1798,13 @@
       "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02394406645684096",
       "publisher": "edaily.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1571,18 +1817,42 @@
       "evidence_omitted_for_display": false
     },
     {
+      "id": "a6ff9c523f45637d62c4",
+      "title": "효성 회장님 “정작 우리는 달라지지 않았다”...새 인재상 ‘AI 에이스’ 제시",
+      "url": "https://www.donga.com/news/article/all/20261231/135298419/1",
+      "publisher": "donga.com",
+      "language": "ko",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
+      "published_at": "2026-12-31",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "효성 회장님 “정작 우리는 달라지지 않았다”...새 인재상 ‘AI 에이스’ 제시",
+        "reason": "제목에 효성 회장님이 직접 언급되고, 그가 한 발언과 새 인재상 제시를 전달하는 보도다. 제목만으로는 인물에 대한 뚜렷한 긍정이나 부정 평가를 확인할 수 없어 중립으로 판단했다.",
+        "relevance": "related",
+        "sentiment": "neutral"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
       "id": "79fb59efad826c804501",
       "title": "효성 회장님 “2027년 AI 선도기업 도약 원년...모두 AI 에이스 돼야”",
       "url": "https://www.ddaily.co.kr/page/view/2026123110391922950",
       "publisher": "ddaily.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1600,13 +1870,13 @@
       "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771705",
       "publisher": "consumernews.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1624,13 +1894,13 @@
       "url": "https://news.bizwatch.co.kr/article/industry/2026/12/31/0004",
       "publisher": "bizwatch.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1648,13 +1918,13 @@
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150076.html",
       "publisher": "newdaily.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1672,13 +1942,13 @@
       "url": "https://biz.heraldcorp.com/article/10985071",
       "publisher": "heraldcorp.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1696,13 +1966,13 @@
       "url": "https://www.numbers.co.kr/news/articleView.html?idxno=23551",
       "publisher": "numbers.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-28",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-30T09:00:27.122358+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1720,13 +1990,13 @@
       "url": "https://magazine.hankyung.com/business/article/202612224043b",
       "publisher": "hankyung.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-28",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-28T22:00:41.455023+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1744,13 +2014,13 @@
       "url": "https://www.newstopkorea.com/ko-kr/articles/49964",
       "publisher": "newstopkorea.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-24",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-27T03:00:21.463580+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1768,13 +2038,13 @@
       "url": "https://www.newstopkorea.com/en-us/articles/49964",
       "publisher": "newstopkorea.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-24",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-27T03:00:21.463580+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1792,13 +2062,13 @@
       "url": "https://zdnet.co.kr/view?no=20261223090254",
       "publisher": "zdnet.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-23",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1912,13 +2182,13 @@
       "url": "https://realecononews.com/View.aspx?No=4370756",
       "publisher": "realecononews.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-22",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1936,13 +2206,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612210814154094141825007d_18",
       "publisher": "fntimes.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-21T03:00:27.136980+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1960,13 +2230,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612182338237901dd55077bc2_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-20T22:00:27.131365+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -1984,13 +2254,13 @@
       "url": "https://www.dailyinvest.kr/news/articleView.html?idxno=73077",
       "publisher": "dailyinvest.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2008,13 +2278,13 @@
       "url": "https://www.youtube.com/watch?v=bGH4NqkUqdI",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-30T22:00:01.470198+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2032,13 +2302,13 @@
       "url": "https://www.youtube.com/watch?v=RuF0t7kIsMc",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-29T22:00:41.461818+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2056,13 +2326,13 @@
       "url": "https://ceoworld.biz/wealth-rankings/cho-hyun-joon",
       "publisher": "ceoworld.biz",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2080,13 +2350,13 @@
       "url": "https://en.sedaily.com/atlas/person-hyosung.html",
       "publisher": "sedaily.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-18",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2128,13 +2398,13 @@
       "url": "https://m.thebigdata.co.kr/view.php?ud=2026121609374588340ecbf9426b_23",
       "publisher": "thebigdata.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-16",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2200,13 +2470,13 @@
       "url": "https://www.instagram.com/p/Dg8lb5_EiS3",
       "publisher": "instagram.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-15",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2224,13 +2494,13 @@
       "url": "https://www.newspost.kr/news/articleView.html?idxno=228455",
       "publisher": "newspost.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-14",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2248,13 +2518,13 @@
       "url": "https://www.kyungjeilbo.com/view/20261214155238462",
       "publisher": "kyungjeilbo.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-14",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-28T03:00:27.128456+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2296,13 +2566,13 @@
       "url": "https://view.asiae.co.kr/article/2026121410391921010",
       "publisher": "asiae.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-14",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2344,13 +2614,13 @@
       "url": "http://www.newskr.kr/news/articleView.html?idxno=108818",
       "publisher": "newskr.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-11",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-11T09:00:25.035542+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2368,13 +2638,13 @@
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305509",
       "publisher": "financialpost.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2392,13 +2662,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2412,17 +2682,17 @@
     },
     {
       "id": "2f7626d46e4f1441214d",
-      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, 회장님, Cho Hyun...",
+      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, Cho 회장님 Hyun...",
       "url": "https://www.youtube.com/watch?v=vvmOuFOxLZw",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-10T03:00:27.130523+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2440,13 +2710,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2464,13 +2734,13 @@
       "url": "http://newsji.com/wp?p=38439",
       "publisher": "newsji.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-04",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2512,13 +2782,13 @@
       "url": "https://www.gurufocus.com/insider/305375/hyun-joon-cho",
       "publisher": "gurufocus.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T03:00:11.464282+00:00",
+      "indexed_at": "2026-12-31T09:00:27.143483+00:00",
       "published_at": "2026-12-02",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
-        "last_seen_at": "2026-12-31T03:00:11.464282+00:00",
+        "last_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "reused": false
       },
       "classification": {
@@ -2551,32 +2821,22 @@
     "available_start": "2026-12-02",
     "groups": [
       {
-        "label": "효성 회장 스판덱스에서 전력으로 성장 스토리",
-        "summary": "효성 회장이 스판덱스에서 전력망으로 그룹 성장 스토리를 새로 쓴다는 영문 기사들이다.",
+        "label": "전력기기 사업 강화 종목 소개",
+        "summary": "효성 회장님이 전력기기 사업에 힘을 싣는다는 영문 제목의 기사이다.",
         "topic": "management",
         "article_ids": [
-          "04c144924f8b80ff2f30",
-          "be449b8e07e81a864223",
-          "dbca08f8ad5e075d92f6"
+          "04c144924f8b80ff2f30"
         ],
         "evidence": [
           {
             "article_id": "04c144924f8b80ff2f30",
             "quote": "[Stock Pick] ⚡Hyosung Chairman Puts Muscle Behind Power Equipment Business: The New..."
-          },
-          {
-            "article_id": "be449b8e07e81a864223",
-            "quote": "[KFT Topic] From Spandex to Power Grids_Hyosung's 회장님 Rewrites the Group's Growth Story"
-          },
-          {
-            "article_id": "dbca08f8ad5e075d92f6",
-            "quote": "From Spandex to Power Grids: Hyosung's 회장님 Rewrites the Group's Growth Story"
           }
         ]
       },
       {
-        "label": "효성중공업 미국 생산 확대와 변압기 세액공제",
-        "summary": "효성중공업의 미국 생산역량 확대와 현지 생산 변압기 세액공제 발의를 다룬 보도이다.",
+        "label": "효성중공업 미국 생산 확대와 세액공제 발의",
+        "summary": "효성중공업의 미국 생산역량 확대와 현지 생산 변압기 세액공제 발의를 다룬 기사이다.",
         "topic": "management",
         "article_ids": [
           "0cb1498f943f59bf37d4"
@@ -2589,8 +2849,8 @@
         ]
       },
       {
-        "label": "효성 진흥기업 매각",
-        "summary": "효성이 18년 만에 진흥기업 매각에 나서며 전력기기에 집중한다는 보도들이다.",
+        "label": "효성 진흥기업 매각과 전력기기 집중",
+        "summary": "효성이 18년 만에 진흥기업 매각에 나서며 전력기기에 집중한다는 제목의 보도들이다.",
         "topic": "management",
         "article_ids": [
           "1040df9352eda8516770",
@@ -2609,7 +2869,7 @@
       },
       {
         "label": "갤럭시아에스엠 지분 딸에게 증여",
-        "summary": "회장이 갤럭시아에스엠 지분을 딸 조인서에게 넘겼다는 보도들이다.",
+        "summary": "회장님이 갤럭시아에스엠 지분을 딸 조인서에게 넘겼다는 보도들이다.",
         "topic": "governance",
         "article_ids": [
           "2514d908f4a9d0210ac2",
@@ -2627,16 +2887,20 @@
         ]
       },
       {
-        "label": "효성 회장 신년사 'AI 에이스' 인재상",
-        "summary": "효성 회장이 2027년 신년사에서 AI 선도 원년과 새 인재상 'AI 에이스'를 제시했다는 보도들이다.",
+        "label": "효성 회장님 신년사 'AI 에이스' 인재상 제시",
+        "summary": "신년사에서 2027년을 AI 선도 원년으로 삼고 새 인재상으로 'AI 에이스'를 제시했다는 보도들이다.",
         "topic": "management",
         "article_ids": [
           "2bb2e70e3b46847f51d9",
           "2f1ce7540b8058187855",
+          "30a3aaf02b581651a8f6",
           "3e6db15b9c75c5bad1f0",
           "432e98a08ecae37d2b29",
+          "500e4d528a05452e12fe",
           "62d6ff2a1522995367d0",
+          "69f2b1c5e93ff3be3e00",
           "6c3614b0b8b12b4ac891",
+          "76984da182ff160ca18b",
           "76d0c9a2a7a325053b65",
           "79fb59efad826c804501",
           "7afd0e15d641ca4cd5eb",
@@ -2644,9 +2908,13 @@
           "845ec300077570b2e8ed",
           "923e76e8188ccc79ec3b",
           "9f964c944da7cabe5701",
+          "a6ff9c523f45637d62c4",
           "aae768df69371f421def",
           "abc8401201c18c728f98",
+          "c9b51d4b1b4446144102",
           "d5b143df974e8da51634",
+          "d63558b92a3c427a7731",
+          "da29eb59ebcd4fc45ec9",
           "eda222d51c2e36ef8056",
           "fae2b521fb46fb3659bb",
           "fef5e2231545923d8e59",
@@ -2662,6 +2930,10 @@
             "quote": "효성 회장님 “판단·결정 쥔 AI 사령관 돼야”"
           },
           {
+            "article_id": "30a3aaf02b581651a8f6",
+            "quote": "“AI 사령관 돼라”... 효성 회장님, ‘AI 에이스’ 인재론 선언"
+          },
+          {
             "article_id": "3e6db15b9c75c5bad1f0",
             "quote": "효성 회장님 \"AI에 악착같이 질문하고 파고들어야\""
           },
@@ -2670,12 +2942,24 @@
             "quote": "효성 회장님 “2027년 AI 선도 원년”...새 인재상 ‘AI 에이스’ 제시"
           },
           {
+            "article_id": "500e4d528a05452e12fe",
+            "quote": "\"AI 사령관 돼라\" 회장님의 특명"
+          },
+          {
             "article_id": "62d6ff2a1522995367d0",
             "quote": "효성 회장님 “우리의 인재상은 바로 AI 에이스”"
           },
           {
+            "article_id": "69f2b1c5e93ff3be3e00",
+            "quote": "효성 회장님 \"AI, 악착같이 질문하고 파고들어야\""
+          },
+          {
             "article_id": "6c3614b0b8b12b4ac891",
             "quote": "[신년사] 효성 회장님 \"자유자재 활용하되 주도권 갖는 AI에이스 돼야\""
+          },
+          {
+            "article_id": "76984da182ff160ca18b",
+            "quote": "효성 회장님 \"AI 에이스 인재 길러야\""
           },
           {
             "article_id": "76d0c9a2a7a325053b65",
@@ -2706,6 +2990,10 @@
             "quote": "회장님 “질문은 악착같이, 결정은 주도적으로”...新인재상 ‘AI 에이스’ 제시"
           },
           {
+            "article_id": "a6ff9c523f45637d62c4",
+            "quote": "효성 회장님 “정작 우리는 달라지지 않았다”...새 인재상 ‘AI 에이스’ 제시"
+          },
+          {
             "article_id": "aae768df69371f421def",
             "quote": "효성 회장님 “AI에 악착같이 질문해야...판단 주도권은 가져야”"
           },
@@ -2714,8 +3002,20 @@
             "quote": "효성 회장님 \"모든 업무에 AI 접목...새 인재상은 AI 에이스\""
           },
           {
+            "article_id": "c9b51d4b1b4446144102",
+            "quote": "효성그룹 회장님, ‘AI 에이스’ 인재상 제시...“내년은 AI 선도기업 도약 원년”"
+          },
+          {
             "article_id": "d5b143df974e8da51634",
             "quote": "회장님 “AI에 휘둘리지 않는 사령관 돼야” [신년사]"
+          },
+          {
+            "article_id": "d63558b92a3c427a7731",
+            "quote": "정기선 “시장 재설계 주도”...회장님 “AI 에이스 돼야”"
+          },
+          {
+            "article_id": "da29eb59ebcd4fc45ec9",
+            "quote": "효성 회장님 “AI 활용해 자신의 한계 뛰어넘어야”"
           },
           {
             "article_id": "eda222d51c2e36ef8056",
@@ -2736,8 +3036,8 @@
         ]
       },
       {
-        "label": "김광오 효성 대표이사 선임",
-        "summary": "효성이 김광오 신임 대표이사를 선임해 회장과 2인 체제가 됐다는 보도들이다.",
+        "label": "김광오 효성 신임 대표이사 선임",
+        "summary": "김광오 대표 선임으로 회장님과 함께하는 체제가 된다는 보도들이다.",
         "topic": "governance",
         "article_ids": [
           "34afc8190dd23a9e36aa",
@@ -2765,8 +3065,8 @@
         ]
       },
       {
-        "label": "효성 회장 미국 전력망 투자와 올해의 CEO",
-        "summary": "효성 회장이 미국 전력망에 베팅했다는 내용의 올해의 CEO 소개 기사이다.",
+        "label": "올해의 CEO 미국 전력망 투자",
+        "summary": "회장님이 미국 전력망에 베팅했다며 올해의 CEO로 소개한 기사이다.",
         "topic": "management",
         "article_ids": [
           "4734a898d0b831fe85e5"
@@ -2779,8 +3079,8 @@
         ]
       },
       {
-        "label": "효성 창립 60주년 회장 투자",
-        "summary": "선택된 기사 제목: 회장님 '뚝심 투자' 10년··· '첨단' 변신한 효성 60주년",
+        "label": "효성 뚝심 투자 10년 60주년",
+        "summary": "회장님의 뚝심 투자 10년과 효성 60주년을 다룬 기사이다.",
         "topic": "management",
         "article_ids": [
           "4f30e9d05e5c324417f5"
@@ -2793,8 +3093,8 @@
         ]
       },
       {
-        "label": "효성그룹 계열사 성과와 기술·친환경 경영",
-        "summary": "회장의 기술·친환경 경영 결실로 효성그룹 계열사가 퀀텀점프했다는 보도들이다.",
+        "label": "기술·친환경 경영 계열사 퀀텀점프",
+        "summary": "회장님의 기술·친환경 경영 결실로 효성그룹 계열사가 퀀텀점프했다는 제목의 기사들이다.",
         "topic": "management",
         "article_ids": [
           "61f4b0f7152a213fa4f1",
@@ -2812,8 +3112,8 @@
         ]
       },
       {
-        "label": "주식부호 순위 효성 회장 톱10 진입",
-        "summary": "주식부호 순위에서 효성 회장이 10위권에 진입했다는 보도들이다.",
+        "label": "주식부호 순위 톱10 진입",
+        "summary": "주식부호 순위에서 회장님이 10위권에 진입했다는 보도들이다.",
         "topic": "other",
         "article_ids": [
           "6f99d7e27a92b055c48b",
@@ -2846,8 +3146,8 @@
         ]
       },
       {
-        "label": "회장 빌딩과 효성중공업 이사회 관련 칼럼",
-        "summary": "회장 빌딩과 관련해 효성중공업 이사회가 'NO'라고 할 수 있는지를 다룬 칼럼이다.",
+        "label": "회장님 빌딩과 효성중공업 이사회 칼럼",
+        "summary": "회장님 빌딩과 관련해 효성중공업 이사회의 역할을 묻는 제목의 기사이다.",
         "topic": "governance",
         "article_ids": [
           "811aa128ca20c5bf707e"
@@ -2861,7 +3161,7 @@
       },
       {
         "label": "효성그룹 경영진 연봉 SNS 게시물",
-        "summary": "효성그룹 경영진 연봉 순위를 소개한 인스타그램 게시물이다.",
+        "summary": "효성그룹 경영진 연봉을 소개하는 인스타그램 게시물 제목이다.",
         "topic": "other",
         "article_ids": [
           "880324dcfb34bd9591da"
@@ -2874,8 +3174,8 @@
         ]
       },
       {
-        "label": "창립 60주년 모닝 스타 발언",
-        "summary": "창립 60주년을 맞아 회장이 새로운 100년을 밝힐 모닝 스타가 되겠다고 했다는 보도이다.",
+        "label": "효성 창립 60주년 모닝 스타 메시지",
+        "summary": "창립 60주년을 맞아 회장님이 새로운 100년을 밝힐 모닝 스타를 언급했다는 기사이다.",
         "topic": "management",
         "article_ids": [
           "ba73062786cacf362a78"
@@ -2888,8 +3188,27 @@
         ]
       },
       {
+        "label": "스판덱스에서 전력망으로 성장 스토리",
+        "summary": "회장님이 그룹의 성장 스토리를 스판덱스에서 전력망으로 새로 쓴다는 제목의 기사들이다.",
+        "topic": "management",
+        "article_ids": [
+          "be449b8e07e81a864223",
+          "dbca08f8ad5e075d92f6"
+        ],
+        "evidence": [
+          {
+            "article_id": "be449b8e07e81a864223",
+            "quote": "[KFT Topic] From Spandex to Power Grids_Hyosung's 회장님 Rewrites the Group's Growth Story"
+          },
+          {
+            "article_id": "dbca08f8ad5e075d92f6",
+            "quote": "From Spandex to Power Grids: Hyosung's 회장님 Rewrites the Group's Growth Story"
+          }
+        ]
+      },
+      {
         "label": "효성 이웃사랑 성금 10억원 기탁",
-        "summary": "효성이 이웃사랑 성금 10억원을 기탁하며 회장이 기업과 사회는 동반자라고 말했다는 보도들이다.",
+        "summary": "효성이 이웃사랑 성금 10억원을 기탁했고 회장님이 기업과 사회는 동반자라고 언급했다는 보도들이다.",
         "topic": "external",
         "article_ids": [
           "bed03f91dfed05b086cd",
@@ -2918,7 +3237,7 @@
       },
       {
         "label": "최대주주 보유주식 계약 변경",
-        "summary": "회장(최대주주)의 효성 보유주식 계약 변경 공시성 기사이다.",
+        "summary": "회장님(최대주주)의 효성 보유주식 계약 변경 공시성 제목이다.",
         "topic": "governance",
         "article_ids": [
           "c36ba8a230232bbc2bc9"
@@ -2932,8 +3251,8 @@
       },
       {
         "label": "부산 해링턴 마레 공사비 증액",
-        "summary": "효성중공업의 부산 해링턴 마레 준공을 앞두고 공사비가 857억 증액됐다는 보도이다.",
-        "topic": "governance",
+        "summary": "효성중공업이 부산 해링턴 마레 준공을 앞두고 공사비를 증액했다는 제목의 기사이다.",
+        "topic": "management",
         "article_ids": [
           "da7c9c67878857cbc4cd"
         ],
@@ -2945,8 +3264,8 @@
         ]
       },
       {
-        "label": "백년 효성 회장 CEO 포커스",
-        "summary": "백년 효성을 그리는 회장의 기세를 다룬 CEO 포커스 기사이다.",
+        "label": "백년 효성 CEO 포커스",
+        "summary": "백년 효성을 그리는 회장님의 기세를 다룬 기사이다.",
         "topic": "management",
         "article_ids": [
           "ee0fecedabad45f83829"
@@ -2966,21 +3285,29 @@
         "end": "2026-12-31",
         "coverage_complete": true,
         "article_ids": [
+          "69f2b1c5e93ff3be3e00",
           "6c3614b0b8b12b4ac891",
           "845ec300077570b2e8ed",
           "eda222d51c2e36ef8056",
+          "d63558b92a3c427a7731",
           "9f964c944da7cabe5701",
           "fef5e2231545923d8e59",
           "fae2b521fb46fb3659bb",
+          "500e4d528a05452e12fe",
+          "30a3aaf02b581651a8f6",
           "432e98a08ecae37d2b29",
+          "c9b51d4b1b4446144102",
           "923e76e8188ccc79ec3b",
           "76d0c9a2a7a325053b65",
+          "76984da182ff160ca18b",
           "ffe837763e194055f465",
           "7afd0e15d641ca4cd5eb",
+          "da29eb59ebcd4fc45ec9",
           "81e6ad4c4d81105b924d",
           "abc8401201c18c728f98",
           "d5b143df974e8da51634",
           "aae768df69371f421def",
+          "a6ff9c523f45637d62c4",
           "79fb59efad826c804501",
           "2bb2e70e3b46847f51d9",
           "3e6db15b9c75c5bad1f0",
@@ -2989,55 +3316,55 @@
         ],
         "statistics": {
           "counts": {
-            "positive": 6,
+            "positive": 8,
             "negative": 0,
-            "neutral": 14,
+            "neutral": 20,
             "mixed": 0
           },
-          "denominator": 20,
+          "denominator": 28,
           "percentages": {
-            "positive": 30.0,
+            "positive": 28.6,
             "negative": 0.0,
-            "neutral": 70.0,
+            "neutral": 71.4,
             "mixed": 0.0
           },
           "abstained": 0,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 6,
+            "denominator": 8,
             "percentages": {
               "positive": 100.0,
               "negative": 0.0
             }
           }
         },
-        "publisher_count": 20,
+        "publisher_count": 25,
         "issue_count": 1,
-        "newly_seen_count": 20,
+        "newly_seen_count": 28,
         "retained_count": 0,
         "daily": [
           {
             "date": "2026-12-31",
             "covered": true,
-            "article_count": 20,
+            "article_count": 28,
             "statistics": {
               "counts": {
-                "positive": 6,
+                "positive": 8,
                 "negative": 0,
-                "neutral": 14,
+                "neutral": 20,
                 "mixed": 0
               },
-              "denominator": 20,
+              "denominator": 28,
               "percentages": {
-                "positive": 30.0,
+                "positive": 28.6,
                 "negative": 0.0,
-                "neutral": 70.0,
+                "neutral": 71.4,
                 "mixed": 0.0
               },
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 6,
+                "denominator": 8,
                 "percentages": {
                   "positive": 100.0,
                   "negative": 0.0
@@ -3053,21 +3380,29 @@
         "end": "2026-12-31",
         "coverage_complete": true,
         "article_ids": [
+          "69f2b1c5e93ff3be3e00",
           "6c3614b0b8b12b4ac891",
           "845ec300077570b2e8ed",
           "eda222d51c2e36ef8056",
+          "d63558b92a3c427a7731",
           "9f964c944da7cabe5701",
           "fef5e2231545923d8e59",
           "fae2b521fb46fb3659bb",
+          "500e4d528a05452e12fe",
+          "30a3aaf02b581651a8f6",
           "432e98a08ecae37d2b29",
+          "c9b51d4b1b4446144102",
           "923e76e8188ccc79ec3b",
           "76d0c9a2a7a325053b65",
+          "76984da182ff160ca18b",
           "ffe837763e194055f465",
           "7afd0e15d641ca4cd5eb",
+          "da29eb59ebcd4fc45ec9",
           "81e6ad4c4d81105b924d",
           "abc8401201c18c728f98",
           "d5b143df974e8da51634",
           "aae768df69371f421def",
+          "a6ff9c523f45637d62c4",
           "79fb59efad826c804501",
           "2bb2e70e3b46847f51d9",
           "3e6db15b9c75c5bad1f0",
@@ -3078,31 +3413,31 @@
         ],
         "statistics": {
           "counts": {
-            "positive": 7,
+            "positive": 9,
             "negative": 0,
-            "neutral": 14,
+            "neutral": 20,
             "mixed": 0
           },
-          "denominator": 21,
+          "denominator": 29,
           "percentages": {
-            "positive": 33.3,
+            "positive": 31.0,
             "negative": 0.0,
-            "neutral": 66.7,
+            "neutral": 69.0,
             "mixed": 0.0
           },
           "abstained": 1,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 7,
+            "denominator": 9,
             "percentages": {
               "positive": 100.0,
               "negative": 0.0
             }
           }
         },
-        "publisher_count": 22,
+        "publisher_count": 26,
         "issue_count": 3,
-        "newly_seen_count": 20,
+        "newly_seen_count": 28,
         "retained_count": 0,
         "daily": [
           {
@@ -3282,25 +3617,25 @@
           {
             "date": "2026-12-31",
             "covered": true,
-            "article_count": 20,
+            "article_count": 28,
             "statistics": {
               "counts": {
-                "positive": 6,
+                "positive": 8,
                 "negative": 0,
-                "neutral": 14,
+                "neutral": 20,
                 "mixed": 0
               },
-              "denominator": 20,
+              "denominator": 28,
               "percentages": {
-                "positive": 30.0,
+                "positive": 28.6,
                 "negative": 0.0,
-                "neutral": 70.0,
+                "neutral": 71.4,
                 "mixed": 0.0
               },
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 6,
+                "denominator": 8,
                 "percentages": {
                   "positive": 100.0,
                   "negative": 0.0
@@ -3316,21 +3651,29 @@
         "end": "2026-12-31",
         "coverage_complete": true,
         "article_ids": [
+          "69f2b1c5e93ff3be3e00",
           "6c3614b0b8b12b4ac891",
           "845ec300077570b2e8ed",
           "eda222d51c2e36ef8056",
+          "d63558b92a3c427a7731",
           "9f964c944da7cabe5701",
           "fef5e2231545923d8e59",
           "fae2b521fb46fb3659bb",
+          "500e4d528a05452e12fe",
+          "30a3aaf02b581651a8f6",
           "432e98a08ecae37d2b29",
+          "c9b51d4b1b4446144102",
           "923e76e8188ccc79ec3b",
           "76d0c9a2a7a325053b65",
+          "76984da182ff160ca18b",
           "ffe837763e194055f465",
           "7afd0e15d641ca4cd5eb",
+          "da29eb59ebcd4fc45ec9",
           "81e6ad4c4d81105b924d",
           "abc8401201c18c728f98",
           "d5b143df974e8da51634",
           "aae768df69371f421def",
+          "a6ff9c523f45637d62c4",
           "79fb59efad826c804501",
           "2bb2e70e3b46847f51d9",
           "3e6db15b9c75c5bad1f0",
@@ -3374,31 +3717,31 @@
         ],
         "statistics": {
           "counts": {
-            "positive": 23,
+            "positive": 25,
             "negative": 1,
-            "neutral": 25,
+            "neutral": 31,
             "mixed": 0
           },
-          "denominator": 49,
+          "denominator": 57,
           "percentages": {
-            "positive": 46.9,
-            "negative": 2.1,
-            "neutral": 51.0,
+            "positive": 43.9,
+            "negative": 1.7,
+            "neutral": 54.4,
             "mixed": 0.0
           },
           "abstained": 6,
           "unrelated": 0,
           "positive_negative_only": {
-            "denominator": 24,
+            "denominator": 26,
             "percentages": {
-              "positive": 95.8,
-              "negative": 4.2
+              "positive": 96.2,
+              "negative": 3.8
             }
           }
         },
-        "publisher_count": 44,
-        "issue_count": 17,
-        "newly_seen_count": 24,
+        "publisher_count": 47,
+        "issue_count": 18,
+        "newly_seen_count": 32,
         "retained_count": 10,
         "daily": [
           {
@@ -4245,25 +4588,25 @@
           {
             "date": "2026-12-31",
             "covered": true,
-            "article_count": 20,
+            "article_count": 28,
             "statistics": {
               "counts": {
-                "positive": 6,
+                "positive": 8,
                 "negative": 0,
-                "neutral": 14,
+                "neutral": 20,
                 "mixed": 0
               },
-              "denominator": 20,
+              "denominator": 28,
               "percentages": {
-                "positive": 30.0,
+                "positive": 28.6,
                 "negative": 0.0,
-                "neutral": 70.0,
+                "neutral": 71.4,
                 "mixed": 0.0
               },
               "abstained": 0,
               "unrelated": 0,
               "positive_negative_only": {
-                "denominator": 6,
+                "denominator": 8,
                 "percentages": {
                   "positive": 100.0,
                   "negative": 0.0
