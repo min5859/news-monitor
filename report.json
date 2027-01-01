@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2026-12-31T22:01:48.225664+00:00",
-  "collection_checked_at": "2026-12-31T22:00:08.843524+00:00",
+  "generated_at": "2027-01-01T03:02:06.634179+00:00",
+  "collection_checked_at": "2027-01-01T03:00:27.136505+00:00",
   "window_start": "2026-12-02T15:00:00+00:00",
-  "window_end": "2026-12-31T22:00:08.843524+00:00",
+  "window_end": "2027-01-01T03:00:27.136505+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -1264,22 +1264,22 @@
   "articles": [
     {
       "id": "59393fb6ae6dec5ef224",
-      "title": "회장님 “모든 업무에 AI 융합...생존-성장할 기업체력 길러야”",
+      "title": "회장님 “모든 업무에 AI 융합... 생존-성장할 기업체력 길러야”",
       "url": "https://www.donga.com/news/Economy/article/all/20261231/135300086/2",
       "publisher": "donga.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2027-01-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T22:00:08.843524+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
-        "evidence": "회장님 “모든 업무에 AI 융합...생존-성장할 기업체력 길러야”",
-        "reason": "제목에 대상 인물의 이름과 기업 경영 관련 발언이 나와 관련 보도로 판단했습니다. AI 융합과 기업체력 강화 필요성을 전하는 발언 인용이며, 제목상 인물에 대한 뚜렷한 긍정·부정 평가는 없습니다.",
+        "evidence": "회장님 “모든 업무에 AI 융합... 생존-성장할 기업체력 길러야”",
+        "reason": "제목에 대상 이름이 있고 기업 경영 관련 발언이 인용되어 관련 보도로 판단했습니다. 효성은 제목에 명시되지 않았습니다. AI 융합과 기업체력 강화를 주문하는 발언을 전달할 뿐, 대상 인물에 대한 긍정·부정 평가는 드러나지 않습니다.",
         "relevance": "related",
         "sentiment": "neutral"
       },
@@ -1292,13 +1292,13 @@
       "url": "https://zdnet.co.kr/view/?no=20261231120355",
       "publisher": "zdnet.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1316,13 +1316,13 @@
       "url": "https://www.yna.co.kr/view/AKR20261231057300003",
       "publisher": "yna.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1340,13 +1340,13 @@
       "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323014",
       "publisher": "wolyo.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1364,13 +1364,13 @@
       "url": "https://www.smartbizn.com/news/articleView.html?idxno=164008",
       "publisher": "smartbizn.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1436,13 +1436,13 @@
       "url": "https://www.newsis.com/view/NISX20261231_0003930787",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1460,13 +1460,13 @@
       "url": "https://www.mt.co.kr/industry/2026/12/31/2026123110190731585",
       "publisher": "mt.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1484,13 +1484,13 @@
       "url": "https://www.mk.co.kr/news/business/12247158",
       "publisher": "mk.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1508,13 +1508,13 @@
       "url": "https://www.mk.co.kr/news/business/12246931",
       "publisher": "mk.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1532,13 +1532,13 @@
       "url": "https://www.mk.co.kr/news/business/12246726",
       "publisher": "mk.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1556,13 +1556,13 @@
       "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56634",
       "publisher": "koreareport.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1587,7 +1587,7 @@
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
         "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님 “AI 대비 강조했지만 달라진 것 없다”",
@@ -1604,13 +1604,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262592",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1628,13 +1628,13 @@
       "url": "https://www.hankyung.com/article/2026123140471",
       "publisher": "hankyung.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1652,13 +1652,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308530",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1676,13 +1676,13 @@
       "url": "https://www.g-enews.com/article/Economy/2026/12/202612310953529480139bf6e4b2_1",
       "publisher": "g-enews.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1700,13 +1700,13 @@
       "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55334",
       "publisher": "fortunekorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1724,13 +1724,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612311018178176fa6b69a559_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1748,13 +1748,13 @@
       "url": "https://www.fnnews.com/news/202612311028429906",
       "publisher": "fnnews.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1772,13 +1772,13 @@
       "url": "https://www.etoday.co.kr/news/view/2667266",
       "publisher": "etoday.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1796,13 +1796,13 @@
       "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02394406645684096",
       "publisher": "edaily.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1820,13 +1820,13 @@
       "url": "https://www.donga.com/news/article/all/20261231/135298419/1",
       "publisher": "donga.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1844,13 +1844,13 @@
       "url": "https://www.ddaily.co.kr/page/view/2026123110391922950",
       "publisher": "ddaily.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1868,13 +1868,13 @@
       "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771705",
       "publisher": "consumernews.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1892,13 +1892,13 @@
       "url": "https://news.bizwatch.co.kr/article/industry/2026/12/31/0004",
       "publisher": "bizwatch.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1940,13 +1940,13 @@
       "url": "https://biz.heraldcorp.com/article/10985071",
       "publisher": "heraldcorp.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1964,13 +1964,13 @@
       "url": "https://www.numbers.co.kr/news/articleView.html?idxno=23551",
       "publisher": "numbers.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-28",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-30T09:00:27.122358+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -1988,13 +1988,13 @@
       "url": "https://magazine.hankyung.com/business/article/202612224043b",
       "publisher": "hankyung.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-28",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-28T22:00:41.455023+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2012,13 +2012,13 @@
       "url": "https://www.newstopkorea.com/ko-kr/articles/49964",
       "publisher": "newstopkorea.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-24",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-27T03:00:21.463580+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2036,13 +2036,13 @@
       "url": "https://www.newstopkorea.com/en-us/articles/49964",
       "publisher": "newstopkorea.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-24",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-27T03:00:21.463580+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2060,13 +2060,13 @@
       "url": "https://zdnet.co.kr/view?no=20261223090254",
       "publisher": "zdnet.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-23",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-23T03:00:11.453165+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2180,13 +2180,13 @@
       "url": "https://realecononews.com/View.aspx?No=4370756",
       "publisher": "realecononews.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-22",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2204,13 +2204,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612210814154094141825007d_18",
       "publisher": "fntimes.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-21T03:00:27.136980+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2228,13 +2228,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612182338237901dd55077bc2_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-20T22:00:27.131365+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2252,13 +2252,13 @@
       "url": "https://www.dailyinvest.kr/news/articleView.html?idxno=73077",
       "publisher": "dailyinvest.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2276,13 +2276,13 @@
       "url": "https://www.youtube.com/watch?v=bGH4NqkUqdI",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-30T22:00:01.470198+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2300,13 +2300,13 @@
       "url": "https://www.youtube.com/watch?v=RuF0t7kIsMc",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-29T22:00:41.461818+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2324,13 +2324,13 @@
       "url": "https://ceoworld.biz/wealth-rankings/cho-hyun-joon",
       "publisher": "ceoworld.biz",
       "language": "unknown",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2348,13 +2348,13 @@
       "url": "https://en.sedaily.com/atlas/person-hyosung.html",
       "publisher": "sedaily.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-18",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2396,13 +2396,13 @@
       "url": "https://m.thebigdata.co.kr/view.php?ud=2026121609374588340ecbf9426b_23",
       "publisher": "thebigdata.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-16",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-18T03:00:27.138180+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2468,13 +2468,13 @@
       "url": "https://www.instagram.com/p/Dg8lb5_EiS3",
       "publisher": "instagram.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-15",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2492,42 +2492,18 @@
       "url": "https://www.newspost.kr/news/articleView.html?idxno=228455",
       "publisher": "newspost.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-14",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
         "evidence": "효성, 이웃사랑 성금 10억원 기탁...회장님 \"기업과 사회는 동반자\"",
         "reason": "제목에서 효성의 성금 기탁 소식과 함께 회장님의 사회 동반자 발언을 전하고 있어, 대상 인물을 나눔 활동과 연결한 긍정적 논조로 판단했습니다.",
-        "relevance": "related",
-        "sentiment": "positive"
-      },
-      "analysis_failed": false,
-      "evidence_omitted_for_display": false
-    },
-    {
-      "id": "d706fdd666ab6594c5b2",
-      "title": "효성 회장님 기업과 사회는 동반자...이웃사랑 성금 10억원 기탁",
-      "url": "https://www.kyungjeilbo.com/view/20261214155238462",
-      "publisher": "kyungjeilbo.com",
-      "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
-      "published_at": "2026-12-14",
-      "analysis_scope": "headline_only",
-      "source": "tavily_feeds",
-      "observation": {
-        "first_seen_at": "2026-12-28T03:00:27.128456+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
-        "reused": false
-      },
-      "classification": {
-        "evidence": "효성 회장님 기업과 사회는 동반자...이웃사랑 성금 10억원 기탁",
-        "reason": "제목에 대상 인물과 소속이 함께 나오며, 이웃사랑 성금 10억원 기탁이라는 우호적인 활동이 그의 발언으로 보이는 문구와 함께 전해지므로 제목만으로 긍정 논조로 판단했습니다.",
         "relevance": "related",
         "sentiment": "positive"
       },
@@ -2571,11 +2547,35 @@
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
         "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "연말 성금 10억원 기탁",
         "reason": "제목에서 회장님이 상생을 언급하고 연말 성금 10억원을 기탁한 것으로 전해져, 인물에 대해 긍정적인 논조로 판단했습니다.",
+        "relevance": "related",
+        "sentiment": "positive"
+      },
+      "analysis_failed": false,
+      "evidence_omitted_for_display": false
+    },
+    {
+      "id": "c254fd4d93dbb153627c",
+      "title": "효성 회장님 기업과 사회는 동반자...이웃사랑 성금 10억원 기탁",
+      "url": "https://m.kyungjeilbo.com/view/20261214155238462",
+      "publisher": "kyungjeilbo.com",
+      "language": "ko",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
+      "published_at": "2026-12-14",
+      "analysis_scope": "headline_only",
+      "source": "tavily_feeds",
+      "observation": {
+        "first_seen_at": "2026-12-28T03:00:27.128456+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
+        "reused": false
+      },
+      "classification": {
+        "evidence": "효성 회장님 기업과 사회는 동반자...이웃사랑 성금 10억원 기탁",
+        "reason": "제목에 대상 인물과 소속이 함께 나오며, 이웃사랑 성금 10억원 기탁이라는 우호적인 활동이 그의 발언으로 보이는 문구와 함께 전해지므로 제목만으로 긍정 논조로 판단했습니다.",
         "relevance": "related",
         "sentiment": "positive"
       },
@@ -2612,13 +2612,13 @@
       "url": "http://www.newskr.kr/news/articleView.html?idxno=108818",
       "publisher": "newskr.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-11",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-11T09:00:25.035542+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2636,13 +2636,13 @@
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305509",
       "publisher": "financialpost.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2660,13 +2660,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2684,13 +2684,13 @@
       "url": "https://www.youtube.com/watch?v=vvmOuFOxLZw",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-10T03:00:27.130523+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2708,13 +2708,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2732,13 +2732,13 @@
       "url": "http://newsji.com/wp?p=38439",
       "publisher": "newsji.com",
       "language": "ko",
-      "indexed_at": "2026-12-31T22:00:08.843524+00:00",
+      "indexed_at": "2027-01-01T03:00:27.136505+00:00",
       "published_at": "2026-12-04",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2026-12-31T22:00:08.843524+00:00",
+        "last_seen_at": "2027-01-01T03:00:27.136505+00:00",
         "reused": false
       },
       "classification": {
@@ -2795,7 +2795,7 @@
     "available_start": "2026-12-03",
     "groups": [
       {
-        "label": "효성 회장의 전력기기 사업 집중 조명",
+        "label": "효성 회장의 전력기기 사업 강화",
         "summary": "효성 회장이 전력기기 사업에 힘을 싣고 있다는 보도입니다.",
         "topic": "management",
         "article_ids": [
@@ -2809,8 +2809,8 @@
         ]
       },
       {
-        "label": "효성중공업 미국 변압기 생산 확대 여건",
-        "summary": "효성중공업의 미국 생산 확대와 관련해 현지 생산 변압기 세액공제 발의 및 송전망 건설 가속을 다룬 보도입니다.",
+        "label": "효성중공업 미국 변압기 생산 역량 확대",
+        "summary": "효성중공업의 미국 생산역량 확대 판단이 세액공제 발의 및 송전망 건설과 맞물려 주목된다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "0cb1498f943f59bf37d4"
@@ -2842,8 +2842,8 @@
         ]
       },
       {
-        "label": "갤럭시아에스엠 지분의 조인서 증여",
-        "summary": "회장님의 갤럭시아에스엠 지분이 딸 조인서에게 증여됐다는 보도입니다.",
+        "label": "갤럭시아에스엠 지분의 딸 증여",
+        "summary": "회장의 갤럭시아에스엠 지분이 딸 조인서에게 넘어갔다는 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "2514d908f4a9d0210ac2",
@@ -2861,8 +2861,8 @@
         ]
       },
       {
-        "label": "효성 회장님 신년사와 'AI 에이스' 인재상",
-        "summary": "효성 회장님이 신년사 등을 통해 업무의 AI 활용을 강조하고 새 인재상으로 'AI 에이스'를 제시했다는 보도입니다.",
+        "label": "효성 회장 신년사: AI 활용과 'AI 에이스' 인재상",
+        "summary": "회장이 신년 메시지에서 업무 전반의 AI 활용과 주도적인 판단을 강조하고 'AI 에이스' 인재상을 제시했다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "2bb2e70e3b46847f51d9",
@@ -2921,7 +2921,7 @@
           },
           {
             "article_id": "59393fb6ae6dec5ef224",
-            "quote": "회장님 “모든 업무에 AI 융합...생존-성장할 기업체력 길러야”"
+            "quote": "회장님 “모든 업무에 AI 융합... 생존-성장할 기업체력 길러야”"
           },
           {
             "article_id": "62d6ff2a1522995367d0",
@@ -3010,8 +3010,8 @@
         ]
       },
       {
-        "label": "효성과 한국타이어의 형제 갈등 콘텐츠",
-        "summary": "효성과 한국타이어를 대비하며 형제 간 갈등을 다룬 콘텐츠입니다.",
+        "label": "효성과 한국타이어 일가의 형제 갈등 콘텐츠",
+        "summary": "효성과 한국타이어를 대비하며 형제간 갈등을 다룬 콘텐츠입니다.",
         "topic": "other",
         "article_ids": [
           "2f7626d46e4f1441214d"
@@ -3024,8 +3024,8 @@
         ]
       },
       {
-        "label": "김광오 효성 대표이사 신규 선임",
-        "summary": "효성이 김광오 대표이사를 새로 선임해 회장님과의 2인 대표 체제를 구성한다는 보도입니다.",
+        "label": "김광오 효성 대표이사 선임",
+        "summary": "효성이 김광오 대표이사를 새로 선임해 회장과의 대표 체제를 구성한다는 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "34afc8190dd23a9e36aa",
@@ -3053,8 +3053,8 @@
         ]
       },
       {
-        "label": "회장님의 미국 전력망 투자 조명",
-        "summary": "회장님의 미국 전력망 베팅과 백년효성의 초석을 조명한 보도입니다.",
+        "label": "회장의 미국 전력망 베팅 조명",
+        "summary": "회장의 미국 전력망 베팅과 '백년효성'의 초석을 조명한 보도입니다.",
         "topic": "management",
         "article_ids": [
           "4734a898d0b831fe85e5"
@@ -3067,8 +3067,8 @@
         ]
       },
       {
-        "label": "효성 60주년과 회장님의 투자 조명",
-        "summary": "회장님의 10년 투자와 '첨단' 기업으로 변신한 효성 60주년을 다룬 보도입니다.",
+        "label": "효성 60주년과 회장의 투자 조명",
+        "summary": "회장의 '뚝심 투자'와 효성의 '첨단' 분야 변화를 60주년과 함께 조명한 보도입니다.",
         "topic": "management",
         "article_ids": [
           "4f30e9d05e5c324417f5"
@@ -3081,8 +3081,8 @@
         ]
       },
       {
-        "label": "회장님의 '기술·친환경 경영' 조명",
-        "summary": "회장님의 '기술·친환경 경영' 결실과 효성그룹 계열사의 '퀀텀점프'를 다룬 보도입니다.",
+        "label": "회장의 기술·친환경 경영 조명",
+        "summary": "회장의 기술·친환경 경영이 효성그룹 전 계열사의 '퀀텀점프'로 결실을 냈다고 조명한 보도입니다.",
         "topic": "management",
         "article_ids": [
           "61f4b0f7152a213fa4f1",
@@ -3100,8 +3100,8 @@
         ]
       },
       {
-        "label": "회장님의 주식부호 상위 10위권 진입",
-        "summary": "회장님이 주식부호 상위 10위권에 진입했다는 보도입니다.",
+        "label": "주식부호 순위와 회장의 10위권 진입",
+        "summary": "주식부호 순위에서 회장이 10위권에 진입했다는 보도입니다.",
         "topic": "other",
         "article_ids": [
           "6f99d7e27a92b055c48b",
@@ -3134,8 +3134,8 @@
         ]
       },
       {
-        "label": "회장님 빌딩 관련 효성중공업 이사회 칼럼",
-        "summary": "회장님 빌딩과 관련해 효성중공업 이사회의 거부 가능성을 묻는 칼럼입니다.",
+        "label": "효성중공업 이사회와 회장 빌딩 관련 칼럼",
+        "summary": "회장 빌딩과 관련해 효성중공업 이사회가 반대할 수 있는지를 묻는 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "811aa128ca20c5bf707e"
@@ -3149,7 +3149,7 @@
       },
       {
         "label": "효성그룹 경영진 연봉 게시물",
-        "summary": "회장님 등 효성그룹 경영진의 연봉을 소개한 게시물입니다.",
+        "summary": "효성그룹 경영진의 연봉 규모를 소개하는 게시물입니다.",
         "topic": "other",
         "article_ids": [
           "880324dcfb34bd9591da"
@@ -3163,7 +3163,7 @@
       },
       {
         "label": "효성 창립 60주년 회장 메시지",
-        "summary": "창립 60주년을 맞아 회장님이 새로운 100년을 밝힐 '모닝 스타'가 되겠다는 뜻을 밝혔다는 보도입니다.",
+        "summary": "창립 60주년을 맞아 회장이 새로운 100년을 밝힐 '모닝 스타'가 되겠다는 메시지를 냈다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "ba73062786cacf362a78"
@@ -3176,8 +3176,8 @@
         ]
       },
       {
-        "label": "스판덱스에서 전력망으로의 성장 전략 조명",
-        "summary": "회장님이 스판덱스에서 전력망으로 이어지는 효성의 성장 이야기를 새로 쓰고 있다는 보도입니다.",
+        "label": "스판덱스에서 전력망으로 이어지는 효성 성장 전략",
+        "summary": "효성 회장이 스판덱스에서 전력망으로 그룹의 성장 서사를 새로 쓰고 있다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "be449b8e07e81a864223",
@@ -3195,13 +3195,13 @@
         ]
       },
       {
-        "label": "효성의 연말 이웃사랑 성금 기탁",
-        "summary": "효성이 이웃사랑 성금 10억원을 기탁하며 회장님이 기업과 사회의 동반 관계를 강조했다는 보도입니다.",
+        "label": "효성 이웃사랑 성금 기탁",
+        "summary": "효성이 성금 10억원을 기탁했으며 회장이 기업과 사회의 동반 관계를 강조했다는 보도입니다.",
         "topic": "external",
         "article_ids": [
           "bed03f91dfed05b086cd",
+          "c254fd4d93dbb153627c",
           "cbb84af80db1d36b10af",
-          "d706fdd666ab6594c5b2",
           "fa017247f0e70e7d7aaf"
         ],
         "evidence": [
@@ -3210,12 +3210,12 @@
             "quote": "회장님 \"기업과 사회 함께 성장하는 동반자\"...연말 성금 10억원 기탁"
           },
           {
-            "article_id": "cbb84af80db1d36b10af",
-            "quote": "회장님: \"Businesses and Society Are Partners That Grow Together\"... Donates KRW 1 Billion in Year-End Contribution"
+            "article_id": "c254fd4d93dbb153627c",
+            "quote": "효성 회장님 기업과 사회는 동반자...이웃사랑 성금 10억원 기탁"
           },
           {
-            "article_id": "d706fdd666ab6594c5b2",
-            "quote": "효성 회장님 기업과 사회는 동반자...이웃사랑 성금 10억원 기탁"
+            "article_id": "cbb84af80db1d36b10af",
+            "quote": "회장님: \"Businesses and Society Are Partners That Grow Together\"... Donates KRW 1 Billion in Year-End Contribution"
           },
           {
             "article_id": "fa017247f0e70e7d7aaf",
@@ -3224,8 +3224,8 @@
         ]
       },
       {
-        "label": "회장님의 효성 보유주식 계약 변경",
-        "summary": "최대주주인 회장님의 효성 보유주식 계약이 변경됐다는 보도입니다.",
+        "label": "회장의 효성 보유주식 계약 변경",
+        "summary": "최대주주인 회장의 효성 보유주식 관련 계약이 변경됐다는 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "c36ba8a230232bbc2bc9"
@@ -3238,8 +3238,8 @@
         ]
       },
       {
-        "label": "'백년 효성'을 그리는 회장님 조명",
-        "summary": "'백년 효성'을 그리는 회장님의 기세를 다룬 CEO 기사입니다.",
+        "label": "CEO 포커스: 회장의 '백년 효성' 구상",
+        "summary": "'백년 효성'을 그리는 회장의 기세를 악착·치밀·신뢰라는 키워드로 조명한 보도입니다.",
         "topic": "management",
         "article_ids": [
           "ee0fecedabad45f83829"
@@ -3386,7 +3386,7 @@
         "publisher_count": 26,
         "issue_count": 3,
         "newly_seen_count": 1,
-        "retained_count": 3,
+        "retained_count": 4,
         "daily": [
           {
             "date": "2026-12-26",
@@ -3651,9 +3651,9 @@
           "fd6642c4e1bb3a125274",
           "880324dcfb34bd9591da",
           "fa017247f0e70e7d7aaf",
-          "d706fdd666ab6594c5b2",
           "cbb84af80db1d36b10af",
           "bed03f91dfed05b086cd",
+          "c254fd4d93dbb153627c",
           "2514d908f4a9d0210ac2",
           "fb0793bc51786674f848",
           "61f4b0f7152a213fa4f1",
@@ -3690,7 +3690,7 @@
         "publisher_count": 46,
         "issue_count": 18,
         "newly_seen_count": 1,
-        "retained_count": 13,
+        "retained_count": 15,
         "daily": [
           {
             "date": "2026-12-03",
