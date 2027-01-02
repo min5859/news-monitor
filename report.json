@@ -13,10 +13,10 @@
     "article_titles_modified": true,
     "evidence_may_be_omitted": true
   },
-  "generated_at": "2027-01-02T03:02:55.360578+00:00",
-  "collection_checked_at": "2027-01-02T03:00:27.141915+00:00",
+  "generated_at": "2027-01-02T09:01:51.815343+00:00",
+  "collection_checked_at": "2027-01-02T09:00:27.129378+00:00",
   "window_start": "2026-12-03T15:00:00+00:00",
-  "window_end": "2027-01-02T03:00:27.141915+00:00",
+  "window_end": "2027-01-02T09:00:27.129378+00:00",
   "analysis_scope": "headline_only",
   "date_basis": "reported_publication_date",
   "coverage": "search_sample_not_exhaustive",
@@ -35,8 +35,8 @@
     "provider": "cursor",
     "model": "claude-sonnet-5-6-medium",
     "prompt_sha256": "577fb8d45a5b68cdf1276b241a66a8c5c9d9f40961bfeba35f6243ceccac4389",
-    "model_calls": 7,
-    "cache_hits": 79,
+    "model_calls": 0,
+    "cache_hits": 86,
     "failed_articles": 0
   },
   "statistics": {
@@ -1814,13 +1814,13 @@
       "url": "https://www.donga.com/news/Economy/article/all/20261231/135300086/2",
       "publisher": "donga.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2027-01-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T22:00:08.843524+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -1838,13 +1838,13 @@
       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004625",
       "publisher": "chosun.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2027-01-01",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -1862,13 +1862,13 @@
       "url": "https://zdnet.co.kr/view/?no=20261231120355",
       "publisher": "zdnet.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -1886,13 +1886,13 @@
       "url": "https://www.yna.co.kr/view/AKR20261231057300003",
       "publisher": "yna.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -1910,13 +1910,13 @@
       "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=109296",
       "publisher": "womentimes.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -1934,13 +1934,13 @@
       "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323014",
       "publisher": "wolyo.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -1958,13 +1958,13 @@
       "url": "https://www.smartbizn.com/news/articleView.html?idxno=164008",
       "publisher": "smartbizn.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2030,13 +2030,13 @@
       "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46945",
       "publisher": "s-journal.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2054,13 +2054,13 @@
       "url": "https://www.nongaek.com/news/articleView.html?idxno=98107",
       "publisher": "nongaek.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2078,13 +2078,13 @@
       "url": "https://www.newswatch.kr/news/articleView.html?idxno=82541",
       "publisher": "newswatch.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2102,13 +2102,13 @@
       "url": "https://www.newsis.com/view/NISX20261231_0003930787",
       "publisher": "newsis.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2126,13 +2126,13 @@
       "url": "https://www.newscj.com/news/articleView.html?idxno=3462368",
       "publisher": "newscj.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2150,13 +2150,13 @@
       "url": "https://www.mt.co.kr/industry/2026/12/31/2026123110190731585",
       "publisher": "mt.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2174,13 +2174,13 @@
       "url": "https://www.mk.co.kr/news/business/12247158",
       "publisher": "mk.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2198,13 +2198,13 @@
       "url": "https://www.mk.co.kr/news/business/12246931",
       "publisher": "mk.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2222,13 +2222,13 @@
       "url": "https://www.mk.co.kr/news/business/12246726",
       "publisher": "mk.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2246,13 +2246,13 @@
       "url": "https://www.mk.co.kr/en/business/12246931",
       "publisher": "mk.co.kr",
       "language": "unknown",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2270,13 +2270,13 @@
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2037305",
       "publisher": "m-i.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2294,13 +2294,13 @@
       "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56634",
       "publisher": "koreareport.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2366,13 +2366,13 @@
       "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10875",
       "publisher": "jabon.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2390,13 +2390,13 @@
       "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001394",
       "publisher": "intn.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2414,13 +2414,13 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262592",
       "publisher": "insightkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2438,13 +2438,13 @@
       "url": "https://www.insidevina.com/news/articleView.html?idxno=44880",
       "publisher": "insidevina.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2462,13 +2462,13 @@
       "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80354",
       "publisher": "hanyangeconomy.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2493,7 +2493,7 @@
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
         "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "reused": false
+        "reused": true
       },
       "classification": {
         "evidence": "효성 회장님 \"AI 에이스 인재 길러야\"",
@@ -2510,13 +2510,13 @@
       "url": "https://www.hankooki.com/news/articleView.html?idxno=351877",
       "publisher": "hankooki.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2534,13 +2534,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308530",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2558,13 +2558,13 @@
       "url": "https://www.g-enews.com/article/Economy/2026/12/202612310953529480139bf6e4b2_1",
       "publisher": "g-enews.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2582,13 +2582,13 @@
       "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55334",
       "publisher": "fortunekorea.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T09:00:27.143483+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2606,13 +2606,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612311018178176fa6b69a559_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2654,13 +2654,13 @@
       "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316262",
       "publisher": "fetv.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2678,13 +2678,13 @@
       "url": "https://www.etoday.co.kr/news/view/2667266",
       "publisher": "etoday.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2798,13 +2798,13 @@
       "url": "https://www.dailypop.kr/news/articleView.html?idxno=106538",
       "publisher": "dailypop.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2822,13 +2822,13 @@
       "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771705",
       "publisher": "consumernews.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2846,13 +2846,13 @@
       "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285098",
       "publisher": "businesskorea.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2870,13 +2870,13 @@
       "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=365428",
       "publisher": "biztribune.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2966,13 +2966,13 @@
       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004586",
       "publisher": "chosun.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -2990,13 +2990,13 @@
       "url": "https://finance.biggo.com/news/bfebc245-aa0b-4915-99f3-201f2d765a84",
       "publisher": "biggo.com",
       "language": "unknown",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-01T22:00:20.052781+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3062,13 +3062,13 @@
       "url": "http://www.sisacast.kr/news/articleView.html?idxno=103864",
       "publisher": "sisacast.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-31",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2027-01-02T03:00:27.141915+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3086,13 +3086,13 @@
       "url": "https://www.numbers.co.kr/news/articleView.html?idxno=23551",
       "publisher": "numbers.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-28",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-30T09:00:27.122358+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3110,13 +3110,13 @@
       "url": "https://magazine.hankyung.com/business/article/202612224043b",
       "publisher": "hankyung.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-28",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-28T22:00:41.455023+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3134,13 +3134,13 @@
       "url": "https://www.newstopkorea.com/ko-kr/articles/49964",
       "publisher": "newstopkorea.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-24",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-27T03:00:21.463580+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3158,13 +3158,13 @@
       "url": "https://www.newstopkorea.com/en-us/articles/49964",
       "publisher": "newstopkorea.com",
       "language": "unknown",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-24",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-27T03:00:21.463580+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3302,13 +3302,13 @@
       "url": "https://realecononews.com/View.aspx?No=4370756",
       "publisher": "realecononews.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-22",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3326,13 +3326,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612210814154094141825007d_18",
       "publisher": "fntimes.com",
       "language": "unknown",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-21T03:00:27.136980+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3350,13 +3350,13 @@
       "url": "https://www.fntimes.com/html/view.php?ud=202612182338237901dd55077bc2_18",
       "publisher": "fntimes.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-20T22:00:27.131365+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3374,13 +3374,13 @@
       "url": "https://www.dailyinvest.kr/news/articleView.html?idxno=73077",
       "publisher": "dailyinvest.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-21",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3398,13 +3398,13 @@
       "url": "https://www.youtube.com/watch?v=bGH4NqkUqdI",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-30T22:00:01.470198+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3422,13 +3422,13 @@
       "url": "https://www.youtube.com/watch?v=RuF0t7kIsMc",
       "publisher": "youtube.com",
       "language": "unknown",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-29T22:00:41.461818+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3446,13 +3446,13 @@
       "url": "https://ceoworld.biz/wealth-rankings/cho-hyun-joon",
       "publisher": "ceoworld.biz",
       "language": "unknown",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-20",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-09T22:00:27.128336+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3590,13 +3590,13 @@
       "url": "https://www.instagram.com/p/Dg8lb5_EiS3",
       "publisher": "instagram.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-15",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-31T03:00:11.464282+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3758,13 +3758,13 @@
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305509",
       "publisher": "financialpost.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-24T03:00:23.547069+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3782,13 +3782,13 @@
       "url": "https://kr.investing.com/news/stock-market-news/article-2202162",
       "publisher": "investing.com",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-08",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-08T03:00:11.456010+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3802,7 +3802,7 @@
     },
     {
       "id": "2f7626d46e4f1441214d",
-      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, 회장님, Cho Hyun...",
+      "title": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, Cho 회장님 Hyun...",
       "url": "https://www.youtube.com/watch?v=vvmOuFOxLZw",
       "publisher": "youtube.com",
       "language": "unknown",
@@ -3830,13 +3830,13 @@
       "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308270",
       "publisher": "greenpostkorea.co.kr",
       "language": "ko",
-      "indexed_at": "2027-01-02T03:00:27.141915+00:00",
+      "indexed_at": "2027-01-02T09:00:27.129378+00:00",
       "published_at": "2026-12-07",
       "analysis_scope": "headline_only",
       "source": "tavily_feeds",
       "observation": {
         "first_seen_at": "2026-12-07T09:00:21.453790+00:00",
-        "last_seen_at": "2027-01-02T03:00:27.141915+00:00",
+        "last_seen_at": "2027-01-02T09:00:27.129378+00:00",
         "reused": false
       },
       "classification": {
@@ -3893,7 +3893,7 @@
     "available_start": "2026-12-04",
     "groups": [
       {
-        "label": "효성의 전력기기 사업 강화 조명",
+        "label": "효성 회장의 전력기기 사업 강화",
         "summary": "효성 회장이 전력기기 사업에 힘을 싣고 있다는 기사입니다.",
         "topic": "management",
         "article_ids": [
@@ -3907,8 +3907,8 @@
         ]
       },
       {
-        "label": "효성 회장의 AI 관련 신년 메시지",
-        "summary": "효성 회장이 신년 메시지 등에서 AI 활용과 혁신을 강조하고 ‘AI 에이스’ 인재상을 제시했다는 내용의 보도입니다.",
+        "label": "효성 회장의 2027년 신년사와 AI 에이스 인재상",
+        "summary": "효성 회장이 2027년 신년 메시지에서 AI를 활용한 혁신을 강조하고 새 인재상으로 ‘AI 에이스’를 제시했다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "098d3c32ac2daabf4083",
@@ -4172,7 +4172,7 @@
       },
       {
         "label": "효성의 진흥기업 매각 추진",
-        "summary": "효성이 진흥기업 매각에 나서고 회장이 전력기기에 집중한다는 보도입니다.",
+        "summary": "효성이 18년 만에 진흥기업 매각에 나서며 회장이 전력기기에 집중한다는 보도입니다.",
         "topic": "management",
         "article_ids": [
           "1040df9352eda8516770",
@@ -4190,8 +4190,8 @@
         ]
       },
       {
-        "label": "갤럭시아에스엠 지분의 딸 증여",
-        "summary": "회장이 보유한 갤럭시아에스엠 지분을 딸 조인서에게 넘겼다는 보도입니다.",
+        "label": "갤럭시아에스엠 지분의 자녀 증여",
+        "summary": "회장의 갤럭시아에스엠 지분이 딸 조인서에게 넘어갔다는 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "2514d908f4a9d0210ac2",
@@ -4209,7 +4209,7 @@
         ]
       },
       {
-        "label": "효성과 한국타이어의 형제 갈등 조명",
+        "label": "효성과 한국타이어의 형제 갈등 콘텐츠",
         "summary": "효성과 한국타이어를 비교하며 형제 간 갈등을 다룬 콘텐츠입니다.",
         "topic": "other",
         "article_ids": [
@@ -4218,13 +4218,13 @@
         "evidence": [
           {
             "article_id": "2f7626d46e4f1441214d",
-            "quote": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, 회장님, Cho Hyun..."
+            "quote": "Hyosung vs. Hankook Tire: The Brothers' War | Cho Suck-rai, Cho Yang-rai, Cho 회장님 Hyun..."
           }
         ]
       },
       {
         "label": "김광오 효성 대표이사 선임",
-        "summary": "효성이 김광오를 신임 대표이사로 선임해 회장과의 대표 체제를 구성한다는 보도입니다.",
+        "summary": "효성이 김광오 대표이사를 새로 선임해 회장과의 2인 대표 체제를 구성한다는 보도입니다.",
         "topic": "governance",
         "article_ids": [
           "34afc8190dd23a9e36aa",
@@ -4253,7 +4253,7 @@
       },
       {
         "label": "효성 회장의 미국 전력망 투자 조명",
-        "summary": "효성 회장의 미국 전력망 베팅을 올해의 CEO라는 맥락에서 조명한 기사입니다.",
+        "summary": "효성 회장의 미국 전력망 베팅을 올해의 CEO 관점에서 조명한 기사입니다.",
         "topic": "management",
         "article_ids": [
           "4734a898d0b831fe85e5"
@@ -4266,8 +4266,8 @@
         ]
       },
       {
-        "label": "효성 60주년과 회장의 투자 조명",
-        "summary": "효성 60주년을 맞아 회장의 투자와 첨단 분야로의 변화를 조명한 기사입니다.",
+        "label": "효성 60주년과 첨단 투자 조명",
+        "summary": "회장의 투자와 첨단 분야로의 변화를 효성 60주년과 함께 조명한 기사입니다.",
         "topic": "management",
         "article_ids": [
           "4f30e9d05e5c324417f5"
@@ -4280,8 +4280,8 @@
         ]
       },
       {
-        "label": "회장의 기술·친환경 경영 조명",
-        "summary": "회장의 기술·친환경 경영 결실과 효성그룹 계열사의 도약을 다룬 기사입니다.",
+        "label": "기술·친환경 경영 리더십 조명",
+        "summary": "회장의 기술·친환경 경영이 효성그룹 계열사의 도약으로 이어졌다고 조명한 기사입니다.",
         "topic": "management",
         "article_ids": [
           "61f4b0f7152a213fa4f1",
@@ -4299,8 +4299,8 @@
         ]
       },
       {
-        "label": "주식부호 순위와 회장의 10위권 진입",
-        "summary": "주식부호 순위에서 회장이 10위권에 진입했다는 보도입니다.",
+        "label": "효성 회장의 주식부호 10위권 진입",
+        "summary": "주식부호 순위에서 효성 회장이 10위권에 진입했다는 보도입니다.",
         "topic": "other",
         "article_ids": [
           "6f99d7e27a92b055c48b",
@@ -4334,7 +4334,7 @@
       },
       {
         "label": "회장 빌딩 관련 효성중공업 이사회 논평",
-        "summary": "회장의 빌딩과 관련해 효성중공업 이사회가 반대할 수 있는지를 묻는 기사입니다.",
+        "summary": "회장의 빌딩과 관련해 효성중공업 이사회가 반대할 수 있는지 묻는 기사입니다.",
         "topic": "governance",
         "article_ids": [
           "811aa128ca20c5bf707e"
@@ -4348,7 +4348,7 @@
       },
       {
         "label": "효성그룹 경영진 연봉 게시물",
-        "summary": "효성그룹 회장을 비롯한 경영진의 연봉 액수를 다룬 게시물입니다.",
+        "summary": "효성그룹 경영진의 연봉을 소개한 소셜미디어 게시물입니다.",
         "topic": "other",
         "article_ids": [
           "880324dcfb34bd9591da"
@@ -4361,7 +4361,7 @@
         ]
       },
       {
-        "label": "효성 창립 60주년 메시지",
+        "label": "효성 창립 60주년 회장 메시지",
         "summary": "효성 창립 60주년을 맞아 회장이 새로운 100년에 대한 포부를 밝혔다는 보도입니다.",
         "topic": "management",
         "article_ids": [
@@ -4376,7 +4376,7 @@
       },
       {
         "label": "스판덱스에서 전력망으로의 성장 전략 조명",
-        "summary": "효성 회장이 스판덱스에서 전력망으로 이어지는 그룹의 성장 이야기를 새로 쓰고 있다는 기사입니다.",
+        "summary": "효성 회장이 스판덱스에서 전력망으로 그룹의 성장 이야기를 새로 쓰고 있다는 기사입니다.",
         "topic": "management",
         "article_ids": [
           "be449b8e07e81a864223",
@@ -4395,7 +4395,7 @@
       },
       {
         "label": "효성의 연말 이웃사랑 성금 기탁",
-        "summary": "효성이 연말 성금을 기탁하며 회장이 기업과 사회의 동반 관계를 강조했다는 보도입니다.",
+        "summary": "효성이 연말 성금 10억원을 기탁하고 회장이 기업과 사회의 동반자 관계를 강조했다는 보도입니다.",
         "topic": "external",
         "article_ids": [
           "bed03f91dfed05b086cd",
@@ -4451,8 +4451,8 @@
         ]
       },
       {
-        "label": "백년 효성을 향한 회장 조명",
-        "summary": "백년 효성을 그리는 회장의 경영 면모를 조명한 기사입니다.",
+        "label": "백년 효성을 향한 회장 리더십 조명",
+        "summary": "‘백년 효성’을 그리는 효성 회장의 리더십을 다룬 기사입니다.",
         "topic": "management",
         "article_ids": [
           "ee0fecedabad45f83829"
@@ -4621,7 +4621,7 @@
         "publisher_count": 48,
         "issue_count": 4,
         "newly_seen_count": 24,
-        "retained_count": 14,
+        "retained_count": 15,
         "daily": [
           {
             "date": "2026-12-27",
@@ -4948,7 +4948,7 @@
         "publisher_count": 67,
         "issue_count": 18,
         "newly_seen_count": 24,
-        "retained_count": 32,
+        "retained_count": 33,
         "daily": [
           {
             "date": "2026-12-04",
